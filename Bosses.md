@@ -38,3 +38,24 @@ Sword Thrust: The Old Champion will thrust his trusty sword Draugr at the target
 ## The Frenzied Shade
 ![night_shade](https://user-images.githubusercontent.com/125290169/218539249-edfa299b-89b0-44ac-b1b3-6106c412d8a5.png)
 The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It has a simple, but hard hitting move-set nonetheless. It can fly and phases through walls to it's target at high speed, attacking very quickly, and can back off just as quickly after attacking. Killing it will make it drop it's Lord Soul and the Essence of Eventide.
+
+# The Returning Knight & The Fallen Icon
+![returning_knight](https://user-images.githubusercontent.com/125290169/218540264-8b27ad25-4b31-4bb1-974f-6645767412c5.png)
+Once a respected champion of moonlight, turned to a darker power when he threw away his legendary blade, The Moonlight Greatsword. He coated himself in dark runes, making him both impenetrable and reflect any projectile away from his armor, but in doing so, his body and armor merged and his soul was rejected, turning into a dark, twisted creature, a mere husk of raw power, roaming the lands. His armor is now a prison for it's remaining forces of moonlight, a puppet being controlled by the dark power of the underworld the owner coated it with, and now, this behemoth wields the great mace Nightfall.
+
+The Returning Knight is a slow, but hard hitting boss with a few attacks up his sleeve. First of all, all projectiles around him will have no effect on him, and will rather be reflected back in the direction they came from, so be careful with that Hunter Cannon! At half health, he will use his last forces of moonlight to be Unbreakable, slamming his arm on his chest, gaining Resistance. After killing The Returning Knight, he will drop moonstone, Nightfall, a Lord Soul and the Arkenstone.
+
+Attacks:
+
+- Children of the Grave: The Returning Knight slams his mace Nightfall into the ground, summoning a random amount of Remnants and Dark Sorcerers.
+
+- Obliterate: The Returning Knight charges up Nightfall over two seconds, then slams it into the ground on the targets last position when he started charging, dealing massive damage and knocking up all targets hit. This attack takes a while for him to charge up ,so you have plenty of time to evade it. If not, then prepare for ridiculous amounts of damage, even with full protection 4 Netherite armor!
+
+- Blinding Light: The Returning Knight quickly sweeps his left arm on the target, Blinding, Slowing and knocking it back if it hits.
+
+- Mace of Spades: The Returning Knight swiftly swipes away enemies, then follows up with a lighter, but quicker Obliterate attack.
+
+- Eruption: The Returning Knight prepares for an attack that affects all mobs around, slamming his mace Nightfall in the ground three times. The two first are a sign of warning, but the third he will use more force on, smashing Nightfall into the ground causing huge eruptions on all targets around him, even his own minions, dealing damage and knocking them up high in the air.
+
+## The Fallen Icon
+![fallen_icon](https://user-images.githubusercontent.com/125290169/218541592-0b0217cf-6e47-4146-aea4-c9de4dc3eb0e.png)
