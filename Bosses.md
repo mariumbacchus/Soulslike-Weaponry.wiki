@@ -22,3 +22,19 @@ Attacks:
 - Pull: The Decaying King pulls the target into him from afar, a setup for his next attack.
 
 - Magma Burst: The Decaying King smashes the ground, summoning lava around it for the next 3 seconds.
+
+# The Old Champion's Remains & The Frenzied Shade
+![2022-06-08_18 27 22](https://user-images.githubusercontent.com/125290169/218538650-262a777d-328e-4364-8afd-da29a37107d0.png)
+His descendants thought he would rest peacefully here without any interruption... how wrong they were... 
+
+A boss spawning in the Old Champion's Graves, this skeleton figure has been possessed by another being, namely The Frenzied Shade. The Old Champion will go in a defensive state behind his shield after a period of time or if the target wields a ranged weapon, like a bow. When in the defensive state, he is slower, but will take reduced damage from all sources. Additionally, his range has increased and he will use one of two attacks against you: The Shield Bash or The Sword Thrust. If you manage to lure him under the open sky, he will be slowed and weakened. When reaching half health, the Old Champion will stagger, and rise again stronger than before, no longer gaining negative effects under the open sky, and instead gaining Speed and Strength and will be doing more damage on Sword thrust and Shield Bash. After killing the Old Champion, it will drop the Draugr sword, and the Frenzied Shade will spawn. This creature is the one possessing the Lord Soul, so make sure to stay alert when killing the Old Champion!
+
+Attacks:
+
+Shield Bash: The Old Champion will slam his shield at his foe, not dealing much damage, but knocking it back far away.
+
+Sword Thrust: The Old Champion will thrust his trusty sword Draugr at the target with increased range, dealing high damage.
+
+## The Frenzied Shade
+![night_shade](https://user-images.githubusercontent.com/125290169/218539249-edfa299b-89b0-44ac-b1b3-6106c412d8a5.png)
+The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It has a simple, but hard hitting move-set nonetheless. It can fly and phases through walls to it's target at high speed, attacking very quickly, and can back off just as quickly after attacking. Killing it will make it drop it's Lord Soul and the Essence of Eventide.
