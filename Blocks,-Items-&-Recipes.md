@@ -66,31 +66,53 @@ From the game League of Legends, this weapons grants the user stacking Haste for
 
 Based on the legendary greatsword from Berserk, this weapon hits hard, but has low attack speed. Using it grants both Strength and Bloodthirsty status effect for a few seconds, damaging the user each second, while making all hits heal the player, just like the Bloodthirster item. Just like the other greatswords, if the user has Strength (which he will get if he uses the right click charge), he will be rewarded with a Haste buff post hit.
 ## Hunter Cannon
+![cannon](https://user-images.githubusercontent.com/125290169/218561335-4f7c0e3b-bfff-4d3d-aeb4-d7c6ff0c481e.png)
 
+A powerful weapon that uses 10 Silver Bullets to shoot a giant cannon ball at it's targets. It deals heavy damage, at the cost of high cooldown time.
 ## Hunter Pistol
+![pistol](https://user-images.githubusercontent.com/125290169/218561643-5fe33961-6cec-429e-ac87-177bb2d51b8e.png)
 
+One of the simpler guns from the Bloodborne series. It uses Silver Bullets to shoot one bullet at a time with low reload speed.
 ## Leviathan Axe
+![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
 
+From the God of War series, this axe is crafted with Verglas, an ore only found in mountain biomes, just like emeralds. It freezes enemies post hit with a new status effect called Permafrost. It freezes entities as if they were stuck in powdered snow, but when entities affected by Permafrost die, they explode in an ice explosion that freezes and damages all entities close to the explosion. The axe can also be thrown, detonating in a similar explosion where it lands. The axe is not consumed when thrown, only put on cooldown based on the sharpness level it has. It is a hard-hitting weapon, but instead of using it for violence, you may only choose to chop down trees with it if you desire. It is an axe, after all.
 ## Lich Bane
+![lich_bane](https://user-images.githubusercontent.com/125290169/218562247-1bd3e986-4f38-4c5e-954a-605af8ff8472.png)
 
+Based on the purchasable weapon from League of Legends, this weapon has the ability Blazing Blade, an enhanced version of Fire Aspect. Additionally, each hit on a target will do bonus true magic damage based on the Fire Aspect level through armor, but only when the target is above 33% health.
 ## Mjölnir
+![mjolnir](https://user-images.githubusercontent.com/125290169/218562514-378cbbfb-28ba-4536-84a5-b4c9c070a387.png)
 
+As the legendary hammer wielded by the god thunder, it will grant the user the ability to summon lightning and fly (at times). When used, it can be thrown at a target and summon lightning on it. If crouching while using, it will smash the ground, summoning a circle of lightning right after. If used in off hand, it will riptide the user in that direction, but this will set the weapon on cooldown as well. When it is raining, however, the weapon becomes empowered, increasing attack damage, lightning strikes when thrown on foes, and riptiding will no longer put the weapon on cooldown.
 ## Moonlight Greatsword/Shortsword
+![moonlight_greatsword](https://user-images.githubusercontent.com/125290169/218562748-4a3a612e-5f9f-4264-b25d-79964432992c.png)
+![moonlight_shortsword](https://user-images.githubusercontent.com/125290169/218562761-27e36d42-ac8e-4704-9bfa-70cd4c530c7c.png)
 
+Combining the Bluemoon Greatsword/Shortsword with any Lord Soul grants the legendary blades Moonlight Greatsword/Shortsword. Using the greatsword will charge the blade, then shoot out a strong moonlight projectile, while the shortsword will shoot out a smaller moonlight projectile each time the user attacks.
 ## Nightfall
+![nightfall](https://user-images.githubusercontent.com/125290169/218563124-d41dffc4-ca4a-4fed-b00d-6e9737ac3474.png)
 
+Based on the weapon wielded by Mordekaiser from League of Legends, this huge mace has the same effects like the ultra greatswords, having huge attack damage and slow attack speed, while granting Haste each hit if the user has Strength. Right clicking with this item while sneaking uses the ability Unbreakable, granting Absorbtion and Resistence for a period of time. Using the item fully charged in the main-hand will use the ability Obliterate, crushing all entities in the target area. Killing undead with this item also has a chance of summoning friendly Remnants that hunt other mobs with the player. It's just like having a pet wolf... if they were undead and stuff.
 ## Pure Moonlight Greatsword
+![pure_greatsword](https://user-images.githubusercontent.com/125290169/218563326-f149f09b-c07a-456c-862d-40905a440f31.png)
 
+Can be crafted with any Moonlight Sword and the Essence of Luminescence. Will shoot 3 projectiles instead of 1 when charged fully.
 ## Skofnung
+![skofnung](https://user-images.githubusercontent.com/125290169/218563396-c8e2d6c0-26d8-4341-b445-e2833c6a2ceb.png)
 
+Based on the legendary blade from Norse mythology, Skofnung is said to have supernatural sharpness. It will affect targets hit with Cursed Wounds, an effect that disables all healing for a given time. It is indeed sharp, but it seems a bit rusty... If you use the Skofnung Stone while Skofnung is in the other hand, it will empower it for the next 8 attacks, increasing attack damage and applying Bleed status effect on any target hit.
 ## Soul Reaper
+![soul_reaper](https://user-images.githubusercontent.com/125290169/218563651-a9c0b2f8-1925-4357-b159-d60ec10b8609.png)
 
+The Soul Reaper is a scythe that the player dual wields. When killing any mob, it will harvest their souls, adding 1 to a counter on the tooltip. When using this item, it will summon a creature to your aid based on the amount of souls you've harvested. If you have 3 or more, it will summon a Familiar Ghost. If you have 10 or more, it will summon a Forlorn. At 30 souls or more, it will summon the abomination that is the Soulmass.
 ## Whirligig Sawblade
+![sawblade](https://user-images.githubusercontent.com/125290169/218563805-7ccf0e73-84d5-4c17-a1bd-739f807b0006.png)
 
+Based on the weapon from Bloodborne, using this weapon decimates mobs infront of the user and applies Bleed.
 ## Withered Wabbajack
+![wabbajack](https://user-images.githubusercontent.com/125290169/218563871-b40cf086-95ed-4c57-9177-c918c42991d0.png)
+
+Based on the Wabbajack from Skyrim, this chaotic weapon fires a random projectile, ranging from fireballs to XP bottles, having a chance of spawning an enhanced Wither Skull with unique effects. These effects range from creating an explosion with power that is randomly large, dealing random damage, spawning random numbers of random mobs or lightning, granting random status effects at the targets or even random status effects to the user. Beware and try not get the Instant Damage status effects that lasts for 2 minutes... you'll die instantly... just as a warning. All the random effects also scale off of the Luck status effect the user currently has, reducing "bad" rolls and increasing "good" rolls by 20% with each amplifier level of Luck.
 
 # Armor
-
-
-
-# Blocks & Items
