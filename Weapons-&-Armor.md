@@ -106,6 +106,12 @@ Based on the legendary blade from Norse mythology, Skofnung is said to have supe
 ![soul_reaper](https://user-images.githubusercontent.com/125290169/218563651-a9c0b2f8-1925-4357-b159-d60ec10b8609.png)
 
 The Soul Reaper is a scythe that the player dual wields. When killing any mob, it will harvest their souls, adding 1 to a counter on the tooltip. When using this item, it will summon a creature to your aid based on the amount of souls you've harvested. If you have 3 or more, it will summon a Familiar Ghost. If you have 10 or more, it will summon a Forlorn. At 30 souls or more, it will summon the abomination that is the Soulmass.
+## Translucent weapons
+![translucent_glaive](https://user-images.githubusercontent.com/125290169/218567404-7cd5e679-e62c-428f-900e-2e8d46da2c30.png)
+![translucent_greatsword](https://user-images.githubusercontent.com/125290169/218567410-ee416204-66b6-4c32-9770-624a9d4b175a.png)
+![translucent_sword](https://user-images.githubusercontent.com/125290169/218567411-eeb839ab-6bfe-4b40-94da-76c490f1e8aa.png)
+
+Wielded by the Remnants.
 ## Whirligig Sawblade
 ![sawblade](https://user-images.githubusercontent.com/125290169/218563805-7ccf0e73-84d5-4c17-a1bd-739f807b0006.png)
 
@@ -116,3 +122,31 @@ Based on the weapon from Bloodborne, using this weapon decimates mobs infront of
 Based on the Wabbajack from Skyrim, this chaotic weapon fires a random projectile, ranging from fireballs to XP bottles, having a chance of spawning an enhanced Wither Skull with unique effects. These effects range from creating an explosion with power that is randomly large, dealing random damage, spawning random numbers of random mobs or lightning, granting random status effects at the targets or even random status effects to the user. Beware and try not get the Instant Damage status effects that lasts for 2 minutes... you'll die instantly... just as a warning. All the random effects also scale off of the Luck status effect the user currently has, reducing "bad" rolls and increasing "good" rolls by 20% with each amplifier level of Luck.
 
 # Armor
+## Arkenplate
+![arkenplate](https://user-images.githubusercontent.com/125290169/218564344-4a2b7d1b-9e9e-4ff5-8f56-6f47a02b8ef6.png)
+
+The Arkenplate is the result of a successful infusion of the Netherite Chestplate and the accursed Arkenstone. Grants the user Resistance II when under 50% health.
+
+## Chaos Crown
+The Chaos Crown is dropped by the Monarch of Chaos. It will grant the user complete immunity to Decay status effect, Regeneration while having Decay effect and permanent Luck.
+
+## Chaos Helmet
+![chaos_helm](https://user-images.githubusercontent.com/125290169/218564948-1f8b5b5f-3696-43e8-af9e-8335dc0f0cf0.png)
+
+The Chaos Helmet grants the same effects that Chaos Crown does, without the cost of having low defense.
+## Cape of Chaos
+Dropped by the Monarch of Chaos. When worn, will turn all surrounding grass and other vegetation into Withered counterparts that will inflict all mobs with Decay status effect. Having the cape on naturally grants immunity to the de-buff's effect. Flowers will be turned into Hydrangea and large flowers will turn into Oleander.
+## Forlorn Armor set
+Can only be dropped by Forlorn. Grants the same resistance as Diamond armor.
+
+## Soul Robes Armor set
+![soul_robes](https://user-images.githubusercontent.com/125290169/218565350-ec862d53-56d3-4fa2-93d2-c61e13a74d11.png)
+
+Is worn by Dark Sorcerers. Can be crafted by combining any leather armor with a Soul Ingot. Having the full armor set equipped grants permanent Magic Resistance II.
+## Soul Ingot Armor set
+![soul_ingot_boots](https://user-images.githubusercontent.com/125290169/218565628-ba22bfac-d44d-4e38-87c1-7a83e8008c97.png)
+![soul_ingot_chestplate](https://user-images.githubusercontent.com/125290169/218565629-51085fde-5e78-4241-b2c8-65262560a641.png)
+![soul_ingot_helmet](https://user-images.githubusercontent.com/125290169/218565630-d3fd5ab0-6a2d-4f61-a70c-02a993c56d5a.png)
+![soul_ingot_leggings](https://user-images.githubusercontent.com/125290169/218565632-ae75b1e4-e170-41aa-abe7-5ec2f11cc4eb.png)
+
+Worn by Remnants. Can be crafted with Soul Ingots. Grants more resistance than iron armor, but still less than diamond.
