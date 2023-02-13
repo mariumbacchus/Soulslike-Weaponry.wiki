@@ -1,5 +1,5 @@
 # Weapons
-## Bloodthirster
+* ## Bloodthirster
 
 ## Bluemoon Greatsword/Shortsword
 
@@ -42,6 +42,8 @@
 ## Moonlight Greatsword/Shortsword
 
 ## Nightfall
+
+***
 
 ## Pure Moonlight Greatsword
 
