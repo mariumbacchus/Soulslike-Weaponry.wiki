@@ -38,3 +38,58 @@ Will apply Decay status effect to any entity that steps on it or collides with i
 After flowers have been withered, these two types will replace them. After some time, they will turn back into a completely random flower, based on whether it was tall or not. If broken down, picked up and the placed by the player, they will not turn into a normal flower. They can be brewed into Potions of Magical Warding or crafted to colored dye.
 
 # Items
+## Arkenstone
+Dropped by the Returning Knight or Fallen Icon upon their defeat.
+## Big Chungus Music Disc
+![chungus_disc](https://user-images.githubusercontent.com/125290169/218572705-bfe9e9c7-a1ea-4040-bbf5-e7ad4395f296.png)
+
+Crafted with 9 Chungus Emeralds, dropped by Moderately Sized Chungus. Will play the Big Chungus Theme Song by Endigo.
+## Chaos Orb
+![chaos_orb](https://user-images.githubusercontent.com/125290169/218573239-d5e290d8-a4f8-4a28-ac2f-b32a8c8eb3d0.png)
+
+Has no functionality at the moment. Will come later updates.
+## Crimson Ingots
+![molten_demon_heart](https://user-images.githubusercontent.com/125290169/218573460-11faeb65-92ec-4579-af5a-8a2875991542.png)
+![demonite_chunk](https://user-images.githubusercontent.com/125290169/218573483-5ab5acd5-5967-4206-b9d5-0965be9f9017.png)
+![crimson_ingot](https://user-images.githubusercontent.com/125290169/218573494-b3bfdac1-c4d1-4812-b6f2-452495cb0e88.png)
+
+Crafted by combining and smelting Withered Demon Hearts.
+## Essence of Eventide
+Dropped by the Frenzied Shade.
+## Essence of Luminescence
+Dropped by the Fallen Icon. 
+## Lord Souls
+![lord_soul_default](https://user-images.githubusercontent.com/125290169/218572248-ba341923-5ed5-41d8-9291-a068b74dd2cb.png)
+
+Lord Souls can be dropped by the bosses of this mod or from the vanilla minecraft bosses (Ender Dragon and Wither). Is often the main ingredient when crafting the legendary weapons this mod provides.
+## Lost Soul
+![lost_soul](https://user-images.githubusercontent.com/125290169/218572571-9a4dedd3-8da3-42c2-a932-9e849f92732e.png)
+## Lunar Ring
+![lunar_ring](https://user-images.githubusercontent.com/125290169/218574820-7add539e-5b83-46e7-a4e0-73d102982eb2.png)
+
+Using this ring will grant the Lunar Herald status effect. Holding left click (or right click based on config settings) while having Lunar Herald status effect will summon Moonlight beams, as if you were using the Moonlight Shortsword.
+## Moonstone Compass
+![boss_compass](https://user-images.githubusercontent.com/125290169/218574575-176450dd-1111-46b7-af4b-b55b0ae74821.png)
+
+Points to the closest Decaying Kingdom in the Nether or Champion's Graves structures in the overworld.
+## Moonstone & Verglas
+Gathered by mining the ores.
+## Moonstone Tools
+![axe](https://user-images.githubusercontent.com/125290169/218573047-6c1751fc-fe44-4ef6-afc8-428200c080f3.png)
+![hoe](https://user-images.githubusercontent.com/125290169/218573050-c07f0113-c838-4e04-8a04-2a401f5da0e7.png)
+![pickaxe](https://user-images.githubusercontent.com/125290169/218573052-8c7d0fd6-b872-4f58-b55a-8a9adfabf674.png)
+![shovel](https://user-images.githubusercontent.com/125290169/218573055-fef23de6-085a-4b2f-b8c0-d9c6a203550d.png)
+
+Crafted with Moonstone and a single piece of Verglas. Has better efficiency than Diamond, but Netherite is still superior. 
+## Soul Ingots
+![soul_ingot](https://user-images.githubusercontent.com/125290169/218573687-d6de7cc8-6d6b-477f-a18b-bf3967ee7763.png)
+## Skofnung Stone
+![skofnung_stone](https://user-images.githubusercontent.com/125290169/218573731-bfed1b87-14e9-4a8f-81be-0936f8a085fe.png)
+
+Using it will remove Cursed Wounds and empower the Skofnung sword if in hand.
+## Silver Bullets
+![silver_bullets](https://user-images.githubusercontent.com/125290169/218574088-2622cc0f-8f67-4918-b061-22046e56fb7c.png)
+## Shard of Uncertainty
+Dropped by the Wither boss. Used to summon the Monarch of Chaos boss fight by right clicking the Blackstone Pedestal.
+## Withered Demon Heart
+Used to summon the Decaying King if used on Blackstone Pedestal.
