@@ -6,7 +6,7 @@ Enhances Gun Items. Increases the chance Silver Bullet projectiles have to affec
 ## Stagger
 Affects Swords. After attacking a target, there is a chance of Slowing it a moderate amount for a short time, with the chance increasing by enchant level. Heavy weapons, such as The Darkin Blade or Nightfall, have an increased chance by default.
 # Effects
-![effects](https://user-images.githubusercontent.com/125290169/218576449-8b4e7369-d07d-46f2-9233-f989e2142ef5.png)
+![pixil-frame-0 (1)](https://user-images.githubusercontent.com/125290169/218577859-7833b399-d29e-4cd2-9442-8d136cc03208.png)
 ## Bloodthirsty
 The user takes continuous damage (like the Wither effect), but when attacking the user will heal a set amount based on effect level with each attack.
 ## Retribution
