@@ -17,3 +17,7 @@ Intended to be a joke creature, these fierce beings spawn in the forest at night
 # Familiar Ghost
 ![familiar_ghost](https://user-images.githubusercontent.com/125290169/218552298-8ab5487c-fb83-4333-980a-9f437d85f422.png)
 The Familiar Ghost can be summoned with 3 soul charges with the Soul Reaper weapon and will protect it's master, just like the Remnant. It's former life still haunts the creature. It even looks familiar to you... how long ago did you harvest a soul to summon this creature?
+
+# Forlorn
+![forlorn2](https://user-images.githubusercontent.com/125290169/218553165-ffed31dd-1e51-4d07-afac-9fb58077ff81.png)
+The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Soul Sand Valley biome in the Nether.
