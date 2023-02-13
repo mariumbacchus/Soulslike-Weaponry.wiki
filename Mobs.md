@@ -21,3 +21,17 @@ The Familiar Ghost can be summoned with 3 soul charges with the Soul Reaper weap
 # Forlorn
 ![forlorn2](https://user-images.githubusercontent.com/125290169/218553165-ffed31dd-1e51-4d07-afac-9fb58077ff81.png)
 The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Soul Sand Valley biome in the Nether.
+
+# Soulmass
+![soulmass](https://user-images.githubusercontent.com/125290169/218553455-e4d0e7c5-6f56-4253-8bd3-69170ad08364.png)
+The Soulmass is a creature made of clumped together souls beyond recognition. It can be summoned by the Soul Reaper with at least 30 soul charges, and will protect the owner by using different spells.
+
+Attacks:
+
+- Drain: The Soulmass lasers a target with a soul beam, dealing damage and healing itself in the process.
+
+- Jaws: The Soulmass claps his hands together, summoning Evoker fangs.
+
+- Division: It slams the ground, releasing a portion of itself to summon 4 Familiar Ghosts to help fighting.
+
+- Last Resort: When killed, the Soulmass will gather all it's remaining strength and energy to unleash a devastating blast that damages, slows and weakens all hostile mobs in it's chunk.
