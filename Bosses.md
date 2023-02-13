@@ -59,3 +59,30 @@ Attacks:
 
 ## The Fallen Icon
 ![fallen_icon](https://user-images.githubusercontent.com/125290169/218541592-0b0217cf-6e47-4146-aea4-c9de4dc3eb0e.png)
+By using the Essence of Eventide on the Old Moon Altar, you will return the true heir back to it's original body. This will result in the summoning of the Fallen Icon, a fierce empowered version of the Returning Knight with a fast and dangerous second phase. When summoned, Unbreakable will be used right away, affecting all nearby players with Weakness, Nausea and Slowness. The boss does not get any bonus Resistance unlike Returning Knight, and since the true soul has been returned to the vessel, some of the dark power has been slightly suppressed, making the boss unable to reflect projectiles, but it is still immune to them! Upon it's death, it will drop the Essence of Luminescence, the crafting recipe for creating the Pure Moonlight Greatsword.
+
+Changes to Phase 1:
+
+- Blinding Light is changed to a ground slam AOE attack
+
+- Eruption does not target allied summons
+
+- Children of the Grave summons only Netherite Armored Remnants
+
+- Obliterate is slightly faster
+
+- Mace of Spades is unchanged
+
+When entering the second phase, the Icon will go back to ol' reliable, dragging the Moonlight Greatsword out of the ground to fight by his side one last time, he will then become the Harbinger of Moonlight.
+
+- Blinding Light: Just like phase 1, but will also summon a circle of Moonlight Spears that shoots out
+
+- Moonfall: Charges up the greatsword over a long while, before slamming it down on, causing ground ruptures behind the target area
+
+- Moonveil: Gathers the greatsword and all it's strength before penetrating it in the ground, causing an explosion around it, then after a short time, it will push it deeper into the ground, causing a second explosion to happen
+
+- Sword of Light: The Icon readies the sword before swinging it 5 times, each swing shooting out a Moonlight Projectile, with the last swing smashing the ground, summoning a large vertical Moonlight Projectile that deals massive damage.
+
+- Core Beam: The Icon takes a breather, then unleashes a large beam that summons explosions on the target area, before coming to a halt and resting for a second.
+
+- Thrust: The Icon readies his blade, then thrusts it at the target, applying Cursed Wounds if the target was hit.
