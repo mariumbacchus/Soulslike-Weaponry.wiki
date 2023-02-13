@@ -50,13 +50,21 @@ The Forlorn Scythe and the Forlorn armor set is wielded by the Forlorn. It can o
 The Sword of Freyr is a legendary sword from Norse mythology that is said to be able to fight on it's own. By using it, it will be removed from your inventory, will bind itself to you and be summoned. It will stay by your side at all times, attacking all nearby hostile creatures. On either death, right clicking while it has no owner, or if the user presses the keybind to return the sword (R by default) it will despawn and drop the same itemstack. Additionally, you can press (Z by default) keybind to set it to a stationary position. Only one sword may be summoned at a time, and by quitting the game, the connection between the user and the sword will be severed, therefore, it will stand there afk until someone picks it up.
 
 ## Galeforce
+![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
 
+Based on the purchasable item from League of Legends, this bow shoots enhanced projectiles and grants a Speed boost every time an arrow is shot. If the bow is fully charged in off-hand, the user will also dash forwards.
 ## Gatling Gun
+![gatling_gun](https://user-images.githubusercontent.com/125290169/218560822-a9b0d1db-38e2-479f-92c6-4aacc4812987.png)
 
+This gun eats up Silver Bullets very quickly, but unleashes a huge barrage of projectiles if it has the Fast Hands enchantment. It's only downside can quickly disappear when getting the Infinity enchantment!
 ## Guinsoo's Rageblade
+![rageblade](https://user-images.githubusercontent.com/125290169/218561041-8ab18a4b-6ba0-4a44-91ee-f7ad4d163ff2.png)
 
+From the game League of Legends, this weapons grants the user stacking Haste for each hit, with the Haste cap increasing based on Sweeping Edge level. Additionally, being on fire while hitting with this blade grants Strength.
 ## Heap of Raw Iron (Guts' Sword)
+![guts_sword](https://user-images.githubusercontent.com/125290169/218561151-a7e98d59-3412-4af7-9044-23c6495c3842.png)
 
+Based on the legendary greatsword from Berserk, this weapon hits hard, but has low attack speed. Using it grants both Strength and Bloodthirsty status effect for a few seconds, damaging the user each second, while making all hits heal the player, just like the Bloodthirster item. Just like the other greatswords, if the user has Strength (which he will get if he uses the right click charge), he will be rewarded with a Haste buff post hit.
 ## Hunter Cannon
 
 ## Hunter Pistol
@@ -70,8 +78,6 @@ The Sword of Freyr is a legendary sword from Norse mythology that is said to be 
 ## Moonlight Greatsword/Shortsword
 
 ## Nightfall
-
-***
 
 ## Pure Moonlight Greatsword
 
