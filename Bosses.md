@@ -86,3 +86,17 @@ When entering the second phase, the Icon will go back to ol' reliable, dragging 
 - Core Beam: The Icon takes a breather, then unleashes a large beam that summons explosions on the target area, before coming to a halt and resting for a second.
 
 - Thrust: The Icon readies his blade, then thrusts it at the target, applying Cursed Wounds if the target was hit.
+
+# The Monarch of Chaos
+![chaos_monarch](https://user-images.githubusercontent.com/125290169/218543063-cd78db1b-6121-4769-adf5-8e8830030ebc.png)
+The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered Wabbajack. Additionally, it wears both the Crown of Chaos and the Cape of Chaos, two items that that will be dropped upon it's death with the Withered Wabbajack. It can be summoned by using the Shard of Uncertainty (which is dropped by the Wither) on the Blackstone Pedestal block. The Monarch of Chaos is a fast attacking and chaotic boss, hence it's name, having it's attack cooldown reduced lower and lower based on it's missing health. Thanks to the Cape of Chaos, it turns all Grass Blocks around it into Withered Grass Blocks, which will continuously inflict the Decay status effect on all entities standing on them. On non-player entities, they will also take high Wither damage, while players will have their armor quickly deteriorate and fall apart, meanwhile thanks to the Crown of Chaos, the boss itself will heal small amounts on this zone. Only Grass Blocks will be turned into Withered Grass Blocks. Now, onto it's chaotic move-set:
+
+- Cripple: The Monarch of Chaos will swing it's staff left to right, then thrust it's staff forward, with a following smash attack right after. It will deal more and more damage with each combo, while having the hitbox reduced in size.
+
+- Chaos Skulls: The Monarch of Chaos swipes it's staff in the air, shooting continuous Chaos Skulls at the target. These skulls function just like the Withered Wabbajack's own projectile. They will have random amounts of chance to inflict random effects on the target, while dealing random damage, while also having random chances to spawn either explosions, entities, lightning bolts... you get the picture.
+
+- Lightning Call: The Monarch swirls it's staff in the air, then summons lightning bolts around itself, spreading outward three times.
+
+- Barrage: The Monarch points it's staff on to the target, shooting either lots of random projectiles, ranging from tridents, arrows, moonlight beams to even eggs or snowballs, or it will shoot a barrage of the same projectile, which include everything from experience bottles, arrows to a barrage of seeking shulker projectiles.
+
+- Teleportation or Obliteration: The Monarch will channel it's wand, summoning portal particles in a circle around itself, then smashing the ground to either teleport away to a new location, or summon a massive soul explosion that will damage all targets too close.
