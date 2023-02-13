@@ -1,25 +1,53 @@
 # Weapons
-* ## Bloodthirster
+## Bloodthirster
+![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
+A sword made out of Demon Hearts, which can be dropped by the Withered Demons. Every hit restores health based on the attack damage bonus from Enchantments as long as the item is not on cooldown, and will grant a shield instead if the player already has max health. After healing from an attack, the item is put on cooldown.
 
 ## Bluemoon Greatsword/Shortsword
+![bluemoon_greatsword](https://user-images.githubusercontent.com/125290169/218557256-c76325e4-69b1-4b57-a5b6-79c4527ea8b5.png)
+![bluemoon_shortsword](https://user-images.githubusercontent.com/125290169/218557264-2e63b6ad-015e-40de-9229-2882be0c8832.png)
+
+A key ingredient in creating the Moonlight Greatsword/Shortsword. The greatsword has high damage, but lower attack speed compared to normal swords.
 
 ## Blunderbuss
+![blunderbuss](https://user-images.githubusercontent.com/125290169/218557524-732915a4-b9a7-4e13-88b4-b8542657a42a.png)
 
+A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles.
 ## Comet Spear
+![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
+
+Based on the weapon of Pantheon from League of Legends, this weapon can be thrown infinitely like a trident with a cooldown. If the item is in off-hand, the player can Riptide and then gain Calculated Fall effect, an effect that negates the fall damage once before being removed. Distance flown is based on attack damage enchant level, and when landing, the ground will detonate, damaging and knocking up entities in a radius, with every variable scaling off of the distance the user fell after flying.
 
 ## Darkin Blade
+![darkin_blade](https://user-images.githubusercontent.com/125290169/218558285-8957c330-7770-432d-8332-5a3963c60892.png)
 
+Just like the Bloodthirster, The Darkin Blade heals the player post hit based on attack damage enchant level, as long as the item is not on cooldown. Being a heavy greatsword, this has low attack speed, but very high damage, and if the user has Strength, they will be rewarded with a Haste buff each attack. Charging this blade by right clicking can make the user leap into the air and slam the ground, gaining Calculated Fall (an effect that negates all fall damage once before being removed), damaging and knocking up all targets around the user with the radius, damage and knockup scaling off of distance the user fell, just like the Comet Spear ability. Additionally, the user will be healing an amount based on number of targets hit. Right clicking fast will slam the ground without the leap, but will give a longer cooldown. 
 ## Dawnbreaker
+![dawnbreaker_smith](https://user-images.githubusercontent.com/125290169/218559458-f11f0e5d-4d23-4b2f-bb58-9decf32c1804.png)
 
+A weapon from Skyrim. This sword has the Blazing Blade ability, which is an enhanced version of Fire Aspect. Additionally, it has the ability Meridia's Retribution. When attacking an undead, the status effect Retribution will be afflicted, with each hit increasing the level. If the target dies, there is a chance (based on the effect level) that the target detonates an explosion. This explosion damages, fears and sets all nearby undead on fire.
 ## Dragonslayer Swordspear
+![dragonslayer_swordspear](https://user-images.githubusercontent.com/125290169/218559531-c82e2f5f-bf83-4788-a7b4-7dc27c207401.png)
+
+Based on the weapon from Dark Souls III, this weapon can be used like a trident to be thrown at mobs, summoning lightning on hit if they are under open sky, putting the item on cooldown afterwards. If the item is in off-hand, it will summon lightning on all nearby mobs (except tameable mobs), and if the mobs weren't under open sky, they will be damaged and knocked away by the ability Storm Stomp instead. Being a spear, it has high damage, but lower attack speed compared to normal swords.
 
 ## Dragon Staff
+![dragon_staff](https://user-images.githubusercontent.com/125290169/218559878-483ae10c-3939-406c-81a5-b01462ca70a8.png)
+
+Using this item will shoot out a dragon fireball, creating a purple cloud that affects all entities with the Purified Mist status effect, healing all players in the mist while damaging all other mobs. If used while crouching, it will spew out a concentrated mist, damaging and affecting all mobs hit with Purified Mist status effect.
 
 ## Draugr
+![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
+Draugr is a weapon that can only be unsheathed during nighttime, meaning it will have only 1 attack damage, during the day, and 10 during the night.
 ## Forlorn Scythe
+![forlorn_scythe_and_armor](https://user-images.githubusercontent.com/125290169/218560103-cd968444-16fa-478e-9e7e-5ddd9c51e80b.png)
 
+The Forlorn Scythe and the Forlorn armor set is wielded by the Forlorn. It can only be acquired by killing them and hoping lady luck is on your side.
 ## Freyr Sword
+![freyr](https://user-images.githubusercontent.com/125290169/218560182-23c3ddc7-fc9c-4be6-af5c-497d5e725978.png)
+
+The Sword of Freyr is a legendary sword from Norse mythology that is said to be able to fight on it's own. By using it, it will be removed from your inventory, will bind itself to you and be summoned. It will stay by your side at all times, attacking all nearby hostile creatures. On either death, right clicking while it has no owner, or if the user presses the keybind to return the sword (R by default) it will despawn and drop the same itemstack. Additionally, you can press (Z by default) keybind to set it to a stationary position. Only one sword may be summoned at a time, and by quitting the game, the connection between the user and the sword will be severed, therefore, it will stand there afk until someone picks it up.
 
 ## Galeforce
 
