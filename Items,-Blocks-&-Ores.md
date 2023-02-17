@@ -31,7 +31,7 @@ Has the same functionality as Magma blocks.
 ## Verglas Ore
 ![verglas_ore](https://user-images.githubusercontent.com/125290169/218570453-5752083c-1bc2-4532-ad8a-444b0dbac5e2.png)
 
-Found in mountain biomes only between Y level 100 and -60 and are just as rare as emeralds.
+Found in mountain biomes only between Y level 100 and -60 and are just as rare as emeralds. In 1.19.3, they can be found everywhere bewteen Y 120 and -80.
 ## Withered Grass, Dirt and Flowers
 Will apply Decay status effect to any entity that steps on it or collides with it.
 ### Hydrangea & Oleander
