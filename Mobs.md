@@ -8,7 +8,7 @@ Remnants are lost souls of the underworld, spawning with random equipment of Sou
 
 # Dark Sorcerer
 ![dark_sorcerer_2](https://user-images.githubusercontent.com/125290169/218551969-3a3868d3-31e0-4b8a-b7eb-1648d56ea654.png)
-Originally healing priests part of the Moonlight Champion's congregant, something twisted their minds along with their master. They can be summoned by The Returning Knight, spawning with the full Soul Robes armor set. They will do anything in their power to heal the great Returning Knight, but if the boss is not present, they will relentlessly attack the player with their beam of magic, dealing damage each second. Killing them will sometimes make them drop their equipment and some Lost Souls. They will also naturally spawn in the Cathedral of Resurrection structure.
+Originally healing priests part of the Moonlight Champion's congregant, something twisted their minds along with their master. They can be summoned by The Returning Knight, spawning with the full Soul Robes armor set. They will do anything in their power to heal the great Returning Knight, but if the boss is not present, they will relentlessly attack the player with their beam of magic, dealing damage each second. Killing them will sometimes make them drop their equipment and some Lost Souls. They will also naturally spawn in the Cathedral of Resurrection structure (excluding 1.19.3).
 
 # Moderately Sized Chungus
 ![chungus](https://user-images.githubusercontent.com/125290169/218552104-613b373c-b2f8-4e17-86fe-a407133f9562.png)
