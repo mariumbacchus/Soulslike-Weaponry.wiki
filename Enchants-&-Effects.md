@@ -8,7 +8,7 @@ Affects Swords. After attacking a target, there is a chance of Slowing it a mode
 # Effects
 ![pixil-frame-0 (1)](https://user-images.githubusercontent.com/125290169/218577859-7833b399-d29e-4cd2-9442-8d136cc03208.png)
 ## Bloodthirsty
-The user takes continuous damage (like the Wither effect), but when attacking the user will heal a set amount based on effect level with each attack.
+The user takes continuous damage (like the Wither effect), but when the user is attacking, it will heal a set amount based on effect level with each attack.
 ## Retribution
 Determines if the Dawnbreaker explosion should detonate or not based on the effect level. Each hit with the Dawnbreaker will apply this effect to undead.
 ## Decay
