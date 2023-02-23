@@ -4,7 +4,7 @@ The Withered Demon, is a slow, but hard hitting creature, with every attack knoc
 
 # Remnant
 ![remnant](https://user-images.githubusercontent.com/125290169/218551346-337476c2-8d0d-48b7-a436-ff2166e4304b.png)
-Remnants are lost souls of the underworld, spawning with random equipment of Soul Ingot Armor and the Translucent Weapons Set. These mobs will spawn as an Evil version from The Returning Knight, only attacking players. They can also be randomly summoned by Nightfall if a player kills an undead with it. It will then be the player's guardian, seeking out other mobs and protecting the player. Killing it will make it drop some of it's equipment and some Soul Ingots.
+Remnants are lost souls of the underworld, spawning with random equipment of Soul Ingot Armor and the Translucent Weapons Set. These mobs will spawn as an Evil version from The Returning Knight, only attacking players. They can also be randomly summoned by Nightfall if a player kills an undead with it. It will then be the player's guardian, seeking out other mobs and protecting the player. Killing it will make it drop some of it's equipment and some Soul Ingots. It can be right clicked to make them stationary on that position.
 
 # Dark Sorcerer
 ![dark_sorcerer_2](https://user-images.githubusercontent.com/125290169/218551969-3a3868d3-31e0-4b8a-b7eb-1648d56ea654.png)
@@ -16,15 +16,15 @@ Intended to be a joke creature, these fierce beings spawn in the forest at night
 
 # Familiar Ghost
 ![familiar_ghost](https://user-images.githubusercontent.com/125290169/218552298-8ab5487c-fb83-4333-980a-9f437d85f422.png)
-The Familiar Ghost can be summoned with 3 soul charges with the Soul Reaper weapon and will protect it's master, just like the Remnant. It's former life still haunts the creature. It even looks familiar to you... how long ago did you harvest a soul to summon this creature?
+The Familiar Ghost can be summoned with 3 soul charges with the Soul Reaper weapon and will protect it's master, just like the Remnant. It can be right clicked to make them stationary on that position. It's former life still haunts the creature. It even looks familiar to you... how long ago did you harvest a soul to summon this creature?
 
 # Forlorn
 ![forlorn2](https://user-images.githubusercontent.com/125290169/218553165-ffed31dd-1e51-4d07-afac-9fb58077ff81.png)
-The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Soul Sand Valley biome in the Nether.
+The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. It can be right clicked to make them stationary on that position. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Soul Sand Valley biome in the Nether.
 
 # Soulmass
 ![soulmass](https://user-images.githubusercontent.com/125290169/218553455-e4d0e7c5-6f56-4253-8bd3-69170ad08364.png)
-The Soulmass is a creature made of clumped together souls beyond recognition. It can be summoned by the Soul Reaper with at least 30 soul charges, and will protect the owner by using different spells.
+The Soulmass is a creature made of clumped together souls beyond recognition. It can be summoned by the Soul Reaper with at least 30 soul charges, and will protect the owner by using different spells. It can be right clicked to make them stationary on that position, summoning a soul circle above their head that heals it.
 
 Attacks:
 
