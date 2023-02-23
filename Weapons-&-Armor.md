@@ -43,7 +43,7 @@ Draugr is a weapon that can only be unsheathed during nighttime, meaning it will
 ## Forlorn Scythe
 ![forlorn_scythe_and_armor](https://user-images.githubusercontent.com/125290169/218560103-cd968444-16fa-478e-9e7e-5ddd9c51e80b.png)
 
-The Forlorn Scythe and the Forlorn armor set is wielded by the Forlorn. It can only be acquired by killing them and hoping lady luck is on your side.
+The Forlorn Scythe and the Forlorn armor set is wielded by the Forlorn. It can only be acquired by killing them and hoping lady luck is on your side. As of version 0.9.8.2, the Forlorn Scythe has a few abilites at it's side. Just like Soul Reaper, it can harvest the souls of the mobs killed with this in hand, adding 1 to a counter on the tooltip, and 50 if the target was a boss. You can use these souls to summon Wither Skulls, with every 3rd being a Charged one. When shooting a skull, the previous one will explode if it has not hit any entities yet. It can also collect the souls of your summons, ranging from Remnants to Soulmasses, by pressing V as the default key.
 ## Freyr Sword
 ![freyr](https://user-images.githubusercontent.com/125290169/218560182-23c3ddc7-fc9c-4be6-af5c-497d5e725978.png)
 
@@ -76,7 +76,7 @@ One of the simpler guns from the Bloodborne series. It uses Silver Bullets to sh
 ## Leviathan Axe
 ![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
 
-From the God of War series, this axe is crafted with Verglas, a rare and delicate ore said to contain the essence of winter and spring. It freezes enemies post hit with a new status effect called Permafrost, freezing them as if they were stuck in powdered snow, but when entities affected by Permafrost die, they explode in an ice explosion that freezes and damages all entities close to the explosion. The axe can also be thrown, detonating in a similar explosion where it lands. As of version 0.9.8.2, the axe will return to the player, but for earlier versions, the axe is not consumed when thrown, only put on cooldown based on the sharpness level it has. It is a hard-hitting weapon, but instead of using it for violence, you may only choose to chop down trees with it if you desire. It is an axe, after all. Its is also said to have an unstoppable force when thrown, so make sure not to make Mjölnir and Leviathan Axe collide, unless you want to see what really happens when an unstoppable force meets and immovable object.
+From the God of War series, this axe is crafted with Verglas, a rare and delicate ore said to contain the essence of winter and spring. It freezes enemies post hit with a new status effect called Permafrost, freezing them as if they were stuck in powdered snow, but when entities affected by Permafrost die, they explode in an ice explosion that freezes and damages all entities close to the explosion. The axe can also be thrown, detonating in a similar explosion where it lands. As of version 0.9.8.2, the axe will return to the player, but for earlier versions, the axe is not consumed when thrown, only put on cooldown based on the sharpness level it has. It is a hard-hitting weapon, but instead of using it for violence, you may only choose to chop down trees with it if you desire. It is an axe, after all. It is also said to have an unstoppable force when thrown, so make sure not to make Mjölnir and Leviathan Axe collide, unless you want to see what really happens when an unstoppable force meets and immovable object.
 ## Lich Bane
 ![lich_bane](https://user-images.githubusercontent.com/125290169/218562247-1bd3e986-4f38-4c5e-954a-605af8ff8472.png)
 
@@ -105,7 +105,7 @@ Based on the legendary blade from Norse mythology, Skofnung is said to have supe
 ## Soul Reaper
 ![soul_reaper](https://user-images.githubusercontent.com/125290169/218563651-a9c0b2f8-1925-4357-b159-d60ec10b8609.png)
 
-The Soul Reaper is a scythe that the player dual wields. When killing any mob, it will harvest their souls, adding 1 to a counter on the tooltip. When using this item, it will summon a creature to your aid based on the amount of souls you've harvested. If you have 3 or more, it will summon a Familiar Ghost. If you have 10 or more, it will summon a Forlorn. At 30 souls or more, it will summon the abomination that is the Soulmass.
+The Soul Reaper is a scythe that the player dual wields. When killing any mob, it will harvest their souls, adding 1 to a counter on the tooltip, and 50 if the target was a boss. When using this item, it will summon a creature to your aid based on the amount of souls you've harvested. If you have 3 or more, it will summon a Familiar Ghost. If you have 10 or more, it will summon a Forlorn. At 30 souls or more, it will summon the abomination that is the Soulmass. It can also collect the souls of your summons, ranging from Remnants to Soulmasses, by pressing V as the default key. Summons can be right clicked to make them stationary on that position.
 ## Translucent weapons
 ![translucent_glaive](https://user-images.githubusercontent.com/125290169/218567404-7cd5e679-e62c-428f-900e-2e8d46da2c30.png)
 ![translucent_greatsword](https://user-images.githubusercontent.com/125290169/218567410-ee416204-66b6-4c32-9770-624a9d4b175a.png)
