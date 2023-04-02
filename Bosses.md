@@ -5,7 +5,8 @@ Bosses the mod provides.
 
 Once a powerful ruler who attempted to make order in the chaos lands that is The Nether, was cursed by what he thought was his allies. His kingdom was sieged and fell under the lava sea, and the King could only watch helplessly while his mind and body was slowly withering away.
 
-The Decaying King spawns in the remnants of the Decaying Kingdom in the nether. This cursed monstrosity wields The Darkin Blade, and has many deadly attacks to look out for. Killing it makes it drop the Darkin Blade, a Lord Soul and the Withered Demon Heart. He can be re-summoned by right clicking the Blackstone Pedestal with the Withered Demon Heart in hand.
+The Decaying King spawns in the remnants of the Decaying Kingdom in the nether. This cursed monstrosity wields The Darkin Blade, and has many deadly attacks to look out for. Killing it makes it drop the Darkin Blade, a Lord Soul and the Withered Demon Heart. 
+He can be re-summoned by right clicking the Blackstone Pedestal with the Withered Demon Heart in hand.
 
 Attacks:
 
@@ -28,6 +29,7 @@ Attacks:
 His descendants thought he would rest peacefully here without any interruption... how wrong they were... 
 
 A boss spawning in the Old Champion's Graves, this skeleton figure has been possessed by another being, namely The Frenzied Shade. The Old Champion will go in a defensive state behind his shield after a period of time or if the target wields a ranged weapon, like a bow. When in the defensive state, he is slower, but will take reduced damage from all sources. Additionally, his range has increased and he will use one of two attacks against you: The Shield Bash or The Sword Thrust. If you manage to lure him under the open sky, he will be slowed and weakened. When reaching half health, the Old Champion will stagger, and rise again stronger than before, no longer gaining negative effects under the open sky, and instead gaining Speed and Strength and will be doing more damage on Sword thrust and Shield Bash. After killing the Old Champion, it will drop the Draugr sword, and the Frenzied Shade will spawn. This creature is the one possessing the Lord Soul, so make sure to stay alert when killing the Old Champion!
+He can be re-summoned by right clicking the Old Moon Altar with the Draugr sword, this will not consume the weapon.
 
 Attacks:
 
@@ -44,6 +46,7 @@ The Frenzied Shade is a cursed and powerful soul, banished from it's former body
 Once a respected champion of moonlight, turned to a darker power when he threw away his legendary blade, The Moonlight Greatsword. He coated himself in dark runes, making him both impenetrable and reflect any projectile away from his armor, but in doing so, his body and armor merged and his soul was rejected, turning into a dark, twisted creature, a mere husk of raw power, roaming the lands. His armor is now a prison for it's remaining forces of moonlight, a puppet being controlled by the dark power of the underworld the owner coated it with, and now, this behemoth wields the great mace Nightfall.
 
 The Returning Knight is a slow, but hard hitting boss with a few attacks up his sleeve. First of all, all projectiles around him will have no effect on him, and will rather be reflected back in the direction they came from, so be careful with that Hunter Cannon! At half health, he will use his last forces of moonlight to be Unbreakable, slamming his arm on his chest, gaining Resistance. After killing The Returning Knight, he will drop moonstone, Nightfall, a Lord Soul and the Arkenstone.
+He can be summoned by using a Lost Soul on the Old Moon Altar.
 
 Attacks:
 
