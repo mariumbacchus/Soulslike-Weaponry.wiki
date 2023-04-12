@@ -106,6 +106,10 @@ Based on the legendary blade from Norse mythology, Skofnung is said to have supe
 ![soul_reaper](https://user-images.githubusercontent.com/125290169/218563651-a9c0b2f8-1925-4357-b159-d60ec10b8609.png)
 
 The Soul Reaper is a scythe that the player dual wields. When killing any mob, it will harvest their souls, adding 1 to a counter on the tooltip, and 50 if the target was a boss. When using this item, it will summon a creature to your aid based on the amount of souls you've harvested. If you have 3 or more, it will summon a Familiar Ghost. If you have 10 or more, it will summon a Forlorn. At 30 souls or more, it will summon the abomination that is the Soulmass. It can also collect the souls of your summons, ranging from Remnants to Soulmasses, by pressing V as the default key. Summons can be right clicked to make them stationary on that position.
+## Sting
+![sting](https://user-images.githubusercontent.com/125290169/231569265-ae332cb6-92f5-41de-b49f-b50e7ca73224.png)
+
+Based on the sword from the Tolkien universe, Sting deals bonus damage against arthropods, as well as lighting up when enemies are nearby.
 ## Translucent weapons
 ![translucent_glaive](https://user-images.githubusercontent.com/125290169/218567404-7cd5e679-e62c-428f-900e-2e8d46da2c30.png)
 ![translucent_greatsword](https://user-images.githubusercontent.com/125290169/218567410-ee416204-66b6-4c32-9770-624a9d4b175a.png)
