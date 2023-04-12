@@ -44,6 +44,7 @@ Shield Up Attacks:
 - Sword Leap: The champion lunges at the target with his sword, dealing large amounts of damage.
 - Ground Decimation: The champion smashes the ground with his shield, knocking away enemies while lowering his guard afterwards.
 - Parry: The champion parries the target, then follows up with a counter attack.
+
 Shield Down Attacks:
 - Rush Down: The champion runs a small distance while charging up his thrust attack.
 - Fearsome Swipes: The champion swipes his sword left to right, then follows up with a thrust.
