@@ -30,9 +30,9 @@ His descendants thought he would rest peacefully here without any interruption..
 
 A boss spawning in the Old Champion's Graves, this skeleton figure has been possessed by another being, namely The Frenzied Shade. His attacks revolve around if he is guarded or not with the shield, switching between the shielding stances with the attacks. When in the defensive state, he is slower, but will take reduced damage from all sources. Additionally, it has other passive effects, both good and bad.
 
-Adaptive Force: Make sure not to whack at it with the same weapon either, because after a set number of attacks from the same weapon, the champion will turn resistant and exponentially reduce the damage of the next attacks (Tip! Trickweapons work great against this), you will hear a metal sound when hitting the boss if he is starting to get resistant.
+- Adaptive Force: Make sure not to whack at it with the same weapon either, because after a set number of attacks from the same weapon, the champion will turn resistant and exponentially reduce the damage of the next attacks (Tip! Trickweapons work great against this), you will hear a metal sound when hitting the boss if he is starting to get resistant.
 
-Frost Moon: If you manage to lure him under the open sky, he will be slowed and weakened. When reaching half health, the Old Champion will stagger, and rise again stronger than before, no longer gaining negative effects under the open sky, and instead gaining Speed and Strength.
+- Frost Moon: If you manage to lure him under the open sky, he will be slowed and weakened. When reaching half health, the Old Champion will stagger, and rise again stronger than before, no longer gaining negative effects under the open sky, and instead gaining Speed and Strength.
 
 After killing the Old Champion, it will drop the Draugr sword, and the Frenzied Shade will spawn. This creature is the one possessing the Lord Soul, so make sure to stay alert when killing the Old Champion!
 He can be re-summoned by right clicking the Old Moon Altar with the Draugr sword, this will not consume the weapon.
