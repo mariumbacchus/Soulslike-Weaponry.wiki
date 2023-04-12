@@ -53,7 +53,13 @@ Shield Down Attacks:
 - Battle Cry: The champion slams his sword against his shield, affecting all nearby mobs with Slowness and Weakness, then brings up his guard.
 ## The Frenzied Shade
 ![night_shade](https://user-images.githubusercontent.com/125290169/218539249-edfa299b-89b0-44ac-b1b3-6106c412d8a5.png)
-The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It has a simple, but hard hitting move-set nonetheless. It can fly and phases through walls to it's target at high speed, attacking very quickly, and can back off just as quickly after attacking. Killing it will make it drop it's Lord Soul and the Essence of Eventide.
+The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It flies and can move through any block. At half health the shade splits itself in 5, summoning 4 other Frenzied Shades with 1/4th of the originals health and lower damage, but other than the stats, their attacks and looks will still be the same.
+Attacks:
+- Lunar Swipes: The Frenzied Shade charges up and swipes twice, dealing hefty damage and slowing the target.
+- Moon Wave: The shade throws a large vertical moonlight projectile at the target.
+- Shadow & Moonlight: The shade shoots a barrage of shadow orbs, some applying darkness, while other applies wither and decay. At the last second of the attack, the shade swipes swiftly, shooting a horisontal moonlight projectile.
+- Soul Outbreak: The shade flies into the air, then swiftly strikes down at a target area, creating a soul explosion, dealing heavy damage.
+- Charge: The shade charges at the main target, damaging anything in it's path, along with a harder hitting swipe at the end.
 
 # The Returning Knight & The Fallen Icon
 ![returning_knight](https://user-images.githubusercontent.com/125290169/218540264-8b27ad25-4b31-4bb1-974f-6645767412c5.png)
