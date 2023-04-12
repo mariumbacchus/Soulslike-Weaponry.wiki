@@ -40,6 +40,10 @@ Using this item will shoot out a dragon fireball, creating a purple cloud that a
 ![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
 Draugr is a weapon that can only be unsheathed during nighttime, meaning it will have only 1 attack damage, during the day, and 10 during the night.
+## Featherlight
+![featherlight](https://user-images.githubusercontent.com/125290169/231571744-ff784e1b-238d-4c98-8d57-3640a921320a.png)
+
+Featherlight may be a large greatsword made with the hard material obsidian, but thanks to it's inscribed runes, it is naturally lighter while retaining the benefits of being a heavy greatsword, such as gaining Haste while having Strength effect.
 ## Forlorn Scythe
 ![forlorn_scythe_and_armor](https://user-images.githubusercontent.com/125290169/218560103-cd968444-16fa-478e-9e7e-5ddd9c51e80b.png)
 
