@@ -51,6 +51,10 @@ Using this item will shoot out a dragon fireball, creating a purple cloud that a
 ![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
 Draugr is a weapon that can only be unsheathed during nighttime, meaning it will have only 1 attack damage, during the day, and 10 during the night.
+## Draupnir Spear
+![draupnir_spear](https://user-images.githubusercontent.com/125290169/231582484-3eeb9430-05c9-4b2a-800b-cf3c4ca6a27f.png)
+
+From the God of War series, this spear can be thrown infinitely. Upon the press of a keybind, all previous thrown Draupnir Spears will explode, with radius and power increasing based on damage enchant level. At a certain damage enchant level, all targets hit will also be weakened.
 ## Featherlight
 ![featherlight](https://user-images.githubusercontent.com/125290169/231571744-ff784e1b-238d-4c98-8d57-3640a921320a.png)
 
