@@ -140,6 +140,23 @@ Based on the weapon from Bloodborne, using this weapon decimates mobs infront of
 
 Based on the Wabbajack from Skyrim, this chaotic weapon fires a random projectile, ranging from fireballs to XP bottles, having a chance of spawning an enhanced Wither Skull with unique effects. These effects range from creating an explosion with power that is randomly large, dealing random damage, spawning random numbers of random mobs or lightning, granting random status effects at the targets or even random status effects to the user. Beware and try not get the Instant Damage status effects that lasts for 2 minutes... you'll die instantly... just as a warning. All the random effects also scale off of the Luck status effect the user currently has, reducing "bad" rolls and increasing "good" rolls by 20% with each amplifier level of Luck.
 
+# Trick-weapons
+Based on the unique weapons from Bloodborne, trickweapons are weapons that can transform into other types of weapons with the press of a keybind.
+## Kirkhammer
+![kirkhammer](https://user-images.githubusercontent.com/125290169/231579122-705d236a-165a-44ac-b886-224a42c8e5d1.png)
+
+Kirkhammer is a heavy blunt weapon that can switch into the swift and light Silver Sword.
+## Silver Sword
+The Silver Sword cannot be crafted, rather only switched to by other trickweapons. It has increased damage against undead.
+## Ludwig's Holy Blade
+![holy_greatsword](https://user-images.githubusercontent.com/125290169/231580635-0fd16a79-f28d-42ed-a593-f7eb1ca2691c.png)
+
+Ludwig's Holy Blade is a greatsword that deals increased damage against undead and can be switched into the Silver Sword.
+## Holy Moonlight Sword
+![holy_moonlight_sword](https://user-images.githubusercontent.com/125290169/231580810-8aa39f3e-6f24-46d2-aa29-cf43a7d28ae5.png)
+
+The Holy Moonlight Sword is a trickweapon that deals increased damage against undead. It will also gather charges with each hit. It can transform into the Holy Mooblight Greatsword.
+The Holy Moonlight Greatsword deals increased damage against undead just like the sword, and will gather reduced charge compared to the sword. At full charge, it can consume all charge to unleash a giant eruption down a path.
 # Armor
 ## Arkenplate
 ![arkenplate](https://user-images.githubusercontent.com/125290169/218564344-4a2b7d1b-9e9e-4ff5-8f56-6f47a02b8ef6.png)
