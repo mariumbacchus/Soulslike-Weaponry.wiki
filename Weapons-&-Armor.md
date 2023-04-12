@@ -155,7 +155,8 @@ Ludwig's Holy Blade is a greatsword that deals increased damage against undead a
 ## Holy Moonlight Sword
 ![holy_moonlight_sword](https://user-images.githubusercontent.com/125290169/231580810-8aa39f3e-6f24-46d2-aa29-cf43a7d28ae5.png)
 
-The Holy Moonlight Sword is a trickweapon that deals increased damage against undead. It will also gather charges with each hit. It can transform into the Holy Mooblight Greatsword.
+The Holy Moonlight Sword is a trickweapon that deals increased damage against undead. It will also gather charges with each hit. It can transform into the Holy Moonlight Greatsword.
+## Holy Moonlight Greatsword
 The Holy Moonlight Greatsword deals increased damage against undead just like the sword, and will gather reduced charge compared to the sword. At full charge, it can consume all charge to unleash a giant eruption down a path.
 # Armor
 ## Arkenplate
