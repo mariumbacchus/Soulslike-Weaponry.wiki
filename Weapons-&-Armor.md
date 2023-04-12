@@ -24,7 +24,15 @@ Based on the weapon from the Doom franchise, this weapon gains insane amounts of
 ## Darkin Blade
 ![darkin_blade](https://user-images.githubusercontent.com/125290169/218558285-8957c330-7770-432d-8332-5a3963c60892.png)
 
-Just like the Bloodthirster, The Darkin Blade heals the player post hit based on attack damage enchant level, as long as the item is not on cooldown. Being a heavy greatsword, this has low attack speed, but very high damage, and if the user has Strength, they will be rewarded with a Haste buff each attack. Charging this blade by right clicking can make the user leap into the air and slam the ground, gaining Calculated Fall (an effect that negates all fall damage once before being removed), damaging and knocking up all targets around the user with the radius, damage and knockup scaling off of distance the user fell, just like the Comet Spear ability. Additionally, the user will be healing an amount based on number of targets hit. Right clicking fast will slam the ground without the leap, but will give a longer cooldown. 
+Just like the Bloodthirster, The Darkin Blade heals the player post hit based on attack damage enchant level, as long as the item is not on cooldown. Being a heavy greatsword, this has low attack speed, but very high damage, and if the user has Strength, they will be rewarded with a Haste buff each attack. Charging this blade by right clicking can make the user leap into the air and slam the ground, gaining Calculated Fall (an effect that negates all fall damage once before being removed), damaging and knocking up all targets around the user with the radius, damage and knockup scaling off of distance the user fell, just like the Comet Spear ability. Additionally, the user will be healing an amount based on number of targets hit. Right clicking fast will slam the ground without the leap, but will give a longer cooldown.
+## Darkin Scythe
+![darkin_scythe](https://user-images.githubusercontent.com/125290169/231573207-18f7d3a1-737a-44c6-ba00-9cde5c09b635.png)
+
+The Darkin Scythe is a soul harvesting scythe that distinguishes the slain mobs between hostile, ranged and non-hostile. Hostile mobs count as Red souls, while ranged or non-hostile mobs count as Blue souls. When reaching the max amount of souls, this weapon transforms into either the prime Darkin Scythe or the Shadow Assasin Scythe. Additionally, the new scythe has the ability Umbral Tresspass, enabling the user to possess the target, entering a state in which the user cannot be harmed. Upon dismount, the target takes damage based on which scythe was used.
+
+The prime Darkin Scythe has the Omnivamp ability, just like the Darkin Blade, healing the user post hit from normal attacks and abilities as long as the weapon is not on cooldown. Additionally, the damage on Umbral Tresspass scales off of the targets max health.
+
+The Shadow Assassin Scythe has the Shadow Step ability, gaining bonus attack damage and movement speed post hit for a few seconds. The damage on Umbral Tresspass is flat, but increased.
 ## Dawnbreaker
 ![dawnbreaker_smith](https://user-images.githubusercontent.com/125290169/218559458-f11f0e5d-4d23-4b2f-bb58-9decf32c1804.png)
 
