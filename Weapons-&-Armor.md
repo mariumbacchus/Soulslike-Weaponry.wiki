@@ -17,7 +17,10 @@ A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles.
 ![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
 
 Based on the weapon of Pantheon from League of Legends, this weapon can be thrown infinitely like a trident with a cooldown. If the item is in off-hand, the player can Riptide and then gain Calculated Fall effect, an effect that negates the fall damage once before being removed. Distance flown is based on attack damage enchant level, and when landing, the ground will detonate, damaging and knocking up entities in a radius, with every variable scaling off of the distance the user fell after flying.
+## Crucible Sword
+![crucible_sword](https://user-images.githubusercontent.com/125290169/231572856-bbfe1180-b68a-43e7-be16-6f09d5e662b8.png)
 
+Based on the weapon from the Doom franchise, this weapon gains insane amounts of attack damage for the first swing before going on cooldown.
 ## Darkin Blade
 ![darkin_blade](https://user-images.githubusercontent.com/125290169/218558285-8957c330-7770-432d-8332-5a3963c60892.png)
 
