@@ -1,6 +1,6 @@
 Bosses the mod provides.
 
-# The Decaying King
+# - The Decaying King
 ![2022-06-08_18 17 28](https://user-images.githubusercontent.com/125290169/218537780-26f44af4-8e53-439e-a563-30620d84ee64.png)
 
 Once a powerful ruler who attempted to make order in the chaos lands that is The Nether, was cursed by what he thought was his allies. His kingdom was sieged and fell under the lava sea, and the King could only watch helplessly while his mind and body was slowly withering away.
