@@ -1,6 +1,6 @@
 Bosses the mod provides.
 
-# * The Decaying King
+# The Decaying King
 ![2022-06-08_18 17 28](https://user-images.githubusercontent.com/125290169/218537780-26f44af4-8e53-439e-a563-30620d84ee64.png)
 
 Once a powerful ruler who attempted to make order in the chaos lands that is The Nether, was cursed by what he thought was his allies. His kingdom was sieged and fell under the lava sea, and the King could only watch helplessly while his mind and body was slowly withering away.
@@ -29,6 +29,8 @@ Attacks:
 His descendants thought he would rest peacefully here without any interruption... how wrong they were... 
 
 A boss spawning in the Old Champion's Graves, this skeleton figure has been possessed by another being, namely The Frenzied Shade. His attacks revolve around if he is guarded or not with the shield, switching between the shielding stances with the attacks. When in the defensive state, he is slower, but will take reduced damage from all sources. Additionally, it has other passive effects, both good and bad.
+
+- Responsive Aggression: If the user attempts to heal through eating or drinking mid-battle, the champions attack cooldown will be set to 0, and it will use the most optimal distance-closing attack, like Shield Vault or Rush Down, so be wary of how close you are to the boss when healing!
 
 - Adaptive Force: Make sure not to whack at it with the same weapon either, because after a set number of attacks from the same weapon, the champion will turn resistant and exponentially reduce the damage of the next attacks (Tip! Trickweapons work great against this), you will hear a metal sound when hitting the boss if he is starting to get resistant.
 
