@@ -10,21 +10,17 @@ He can be re-summoned by right clicking the Blackstone Pedestal with the Withere
 
 Attacks:
 
-- Sword Slam: The Decaying King quickly charges up his blade and slams it into the ground, dealing damage to all targets where the last target stood. This is one of his main close range attacks, and will do this quite frequently.
--> `Damage: 30`
+- Sword Slam: The Decaying King quickly charges up his blade and slams it into the ground, dealing damage to all targets where the last target stood. This is one of his main close range attacks, and will do this quite frequently. `Damage: 30`
 
 - Fire Barrage: The Decaying King charges up, then unleashes a mass of fire balls at the target from it's mouth.
 
 - Wither Barrage: Just like Fire Barrage, it charges up and unleashes a horde of Shadow Orbs at the target, applying Wither and Decay on targets hit.
 
-- Detonation: The Decaying King folds his arms together, charging up for an explosion around him, knocking away and damaging all nearby mobs.
--> Damage: 50
+- Detonation: The Decaying King folds his arms together, charging up for an explosion around him, knocking away and damaging all nearby mobs. `Damage: 50`
 
-- Spin: The Decaying King spins his arms around, knocking away anything in it's path far away. Be careful not to get hit into the lava! 
--> Damage: 10
+- Spin: The Decaying King spins his arms around, knocking away anything in it's path far away. Be careful not to get hit into the lava! `Damage: 10`
 
-- Pull: The Decaying King pulls the target into him from afar, a setup for his next attack.
--> Damage: 5
+- Pull: The Decaying King pulls the target into him from afar, a setup for his next attack. `Damage: 5`
 
 - Magma Burst: The Decaying King smashes the ground, summoning lava around it for the next 3 seconds.
 
