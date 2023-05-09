@@ -55,7 +55,7 @@ Shield Down Attacks:
 - Battle Cry: The champion slams his sword against his shield, affecting all nearby mobs with Slowness and Weakness, then brings up his guard.
 ## The Frenzied Shade
 ![night_shade](https://user-images.githubusercontent.com/125290169/218539249-edfa299b-89b0-44ac-b1b3-6106c412d8a5.png)
-The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It flies and can move through any block. At half health the shade duplicates itself, summoning 4 other Frenzied Shades with 1/4th of the originals health and lower damage, but other than the stats, their attacks and looks will still be the same.
+The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It flies and can move through any block. At half health the shade duplicates itself, summoning 4 other Frenzied Shades with 1/4th of the originals health and only 35% damage, but other than the stats, their attacks and looks will still be the same.
 Attacks:
 - Lunar Swipes: The Frenzied Shade charges up and swipes twice, dealing hefty damage and slowing the target. `Damage: 20, Slowness: IV (2 seconds)`
 - Moon Wave: The shade throws a large vertical moonlight projectile at the target. `Damage: 25`
