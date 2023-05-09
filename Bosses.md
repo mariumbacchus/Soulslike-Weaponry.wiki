@@ -40,17 +40,17 @@ After killing the Old Champion, it will drop the Draugr sword, and the Frenzied 
 He can be re-summoned by right clicking the Old Moon Altar with the Draugr sword, this will not consume the weapon.
 
 Shield Up Attacks:
-- Shield Bash: The Old Champion will slam his shield at his foe, not dealing much damage, but knocking it back far away.
-- Sword Thrust: The Old Champion will thrust his trusty sword Draugr at the target with increased range, dealing high damage.
-- Shield Vault: The champion jumps at the target, crippling it for a few seconds, then lowers his shield.
-- Sword Leap: The champion lunges at the target with his sword, dealing large amounts of damage.
-- Ground Decimation: The champion smashes the ground with his shield, knocking away enemies while lowering his guard afterwards.
-- Parry: The champion parries the target, then follows up with a counter attack.
+- Shield Bash: The Old Champion will slam his shield at his foe, not dealing much damage, but knocking it back far away. `Damage: 10`
+- Sword Thrust: The Old Champion will thrust his trusty sword Draugr at the target with increased range, dealing high damage. `Damage: 20`
+- Shield Vault: The champion jumps at the target, crippling it for a few seconds, then lowers his shield. `Damage: 10`
+- Sword Leap: The champion lunges at the target with his sword, dealing large amounts of damage. `Damage: 20`
+- Ground Decimation: The champion smashes the ground with his shield, knocking away enemies while lowering his guard afterwards. `Damage: 8`
+- Parry: The champion parries the target, then follows up with a counter attack. `Damage: 18 (without Posture Break damage)`
 
 Shield Down Attacks:
-- Rush Down: The champion runs a small distance while charging up his thrust attack.
-- Fearsome Swipes: The champion swipes his sword left to right, then follows up with a thrust.
-- Heavy Blow: The champion charges his sword back before slamming it into the ground, dealing heavy AOE damage.
+- Rush Down: The champion runs a small distance while charging up his thrust attack. `Damage: 16, 5 seconds Bleed`
+- Fearsome Swipes: The champion swipes his sword left to right, then follows up with a thrust. `Damage: 16 each swipe`
+- Heavy Blow: The champion charges his sword back before slamming it into the ground, dealing heavy AOE damage. `Damage: 25`
 - Backstep: The champion jumps backwards, lifting his shield up afterwards. He is more willing to do this if the opponent is wielding a ranged weapon.
 - Battle Cry: The champion slams his sword against his shield, affecting all nearby mobs with Slowness and Weakness, then brings up his guard.
 ## The Frenzied Shade
