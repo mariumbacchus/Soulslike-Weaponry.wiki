@@ -89,28 +89,38 @@ By using the Essence of Eventide on the Old Moon Altar, you will return the true
 Changes to Phase 1:
 
 - Blinding Light is changed to a ground slam AOE attack
+-> Damage: 20
 
 - Eruption does not target allied summons
+-> Damage: 35
 
-- Children of the Grave summons only Netherite Armored Remnants
+- Children of the Grave summons only Netherite Armored Remnants with Protection II
 
 - Obliterate is slightly faster
+-> Damage: 50
 
 - Mace of Spades is unchanged
+-> Damage: 20 first hit, 25 second hit
 
 When entering the second phase, the Icon will go back to ol' reliable, dragging the Moonlight Greatsword out of the ground to fight by his side one last time, he will then become the Harbinger of Moonlight.
 
-- Blinding Light: Just like phase 1, but will also summon a circle of Moonlight Spears that shoots out
+- Blinding Light: Just like phase 1, but will also summon a circle of Moonlight Spears that shoots out.
+-> Damage: 20 for aoe blast, 15 for projectiles
 
 - Moonfall: Charges up the greatsword over a long while, before slamming it down on, causing ground ruptures behind the target area
+-> Damage: 65 where sword lands, 30 for each erruption
 
 - Moonveil: Gathers the greatsword and all it's strength before penetrating it in the ground, causing an explosion around it, then after a short time, it will push it deeper into the ground, causing a second explosion to happen
+-> Damage: 50
 
 - Sword of Light: The Icon readies the sword before swinging it 5 times, each swing shooting out a Moonlight Projectile, with the last swing smashing the ground, summoning a large vertical Moonlight Projectile that deals massive damage.
+-> Damage: 25 for both sword swipes and projectiles
 
 - Core Beam: The Icon takes a breather, then unleashes a large beam that summons explosions on the target area, before coming to a halt and resting for a second.
+-> Damage: 20 (not including explosion)
 
 - Thrust: The Icon readies his blade, then thrusts it at the target, applying Cursed Wounds if the target was hit.
+-> Damage: 50
 
 # The Monarch of Chaos
 ![chaos_monarch](https://user-images.githubusercontent.com/125290169/218543063-cd78db1b-6121-4769-adf5-8e8830030ebc.png)
