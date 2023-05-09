@@ -32,7 +32,7 @@ A boss spawning in the Old Champion's Graves, this skeleton figure has been poss
 
 - Responsive Aggression: If the user attempts to heal through eating or drinking mid-battle, the champions attack cooldown will be set to 0, and it will use the most optimal distance-closing attack, like Shield Vault or Rush Down, so be wary of how close you are to the boss when healing!
 
-- Adaptive Force: Make sure not to whack at it with the same weapon either, because after a set number of attacks from the same weapon, the champion will turn resistant and exponentially reduce the damage of the next attacks (Tip! Trickweapons work great against this), you will hear a metal sound when hitting the boss if he is starting to get resistant.
+- Adaptive Force: Make sure not to whack at it with the same weapon either, because after a set number of attacks from the same weapon, the champion will turn resistant and exponentially reduce the damage of the next attacks (Tip! Trickweapons work great against this), you will hear a metal sound when hitting the boss if he is starting to get resistant. The damage reduction is equal to: `damage amount * (1f / 1.07f)^(hits taken from same weapon)`
 
 - Frost Moon: If you manage to lure him under the open sky, he will be slowed and weakened. When reaching half health, the Old Champion will stagger, and rise again stronger than before, no longer gaining negative effects under the open sky, and instead gaining Speed and Strength.
 
