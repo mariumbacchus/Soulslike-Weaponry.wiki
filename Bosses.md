@@ -126,4 +126,4 @@ The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered
 
 - Barrage: The Monarch points it's staff on to the target, shooting either lots of random projectiles, ranging from tridents, arrows, moonlight beams to even eggs or snowballs, or it will shoot a barrage of the same projectile, which include everything from experience bottles, arrows to a barrage of seeking shulker projectiles.
 
-- Teleportation or Obliteration: The Monarch will channel it's wand, summoning portal particles in a circle around itself, then smashing the ground to either teleport away to a new location, or summon a massive soul explosion that will damage all targets too close.
+- Teleportation or Obliteration: The Monarch will channel it's wand, summoning portal particles in a circle around itself, then smashing the ground to either teleport away to a new location, or summon a massive soul explosion that will damage all targets too close. `Damage: 30`
