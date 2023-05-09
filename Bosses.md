@@ -11,7 +11,7 @@ He can be re-summoned by right clicking the Blackstone Pedestal with the Withere
 Attacks:
 
 - Sword Slam: The Decaying King quickly charges up his blade and slams it into the ground, dealing damage to all targets where the last target stood. This is one of his main close range attacks, and will do this quite frequently.
--> Damage: 30
+-> `Damage: 30`
 
 - Fire Barrage: The Decaying King charges up, then unleashes a mass of fire balls at the target from it's mouth.
 
