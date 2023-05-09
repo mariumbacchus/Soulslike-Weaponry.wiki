@@ -57,11 +57,11 @@ Shield Down Attacks:
 ![night_shade](https://user-images.githubusercontent.com/125290169/218539249-edfa299b-89b0-44ac-b1b3-6106c412d8a5.png)
 The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It flies and can move through any block. At half health the shade duplicates itself, summoning 4 other Frenzied Shades with 1/4th of the originals health and lower damage, but other than the stats, their attacks and looks will still be the same.
 Attacks:
-- Lunar Swipes: The Frenzied Shade charges up and swipes twice, dealing hefty damage and slowing the target.
-- Moon Wave: The shade throws a large vertical moonlight projectile at the target.
-- Shadow & Moonlight: The shade shoots a barrage of shadow orbs, some applying darkness, while other applies wither and decay. At the last second of the attack, the shade swipes swiftly, shooting a horisontal moonlight projectile.
-- Soul Outbreak: The shade flies into the air, then swiftly strikes down at a target area, creating a soul explosion, dealing heavy damage.
-- Charge: The shade charges at the main target, damaging anything in it's path, along with a harder hitting swipe at the end.
+- Lunar Swipes: The Frenzied Shade charges up and swipes twice, dealing hefty damage and slowing the target. `Damage: 20, Slowness: IV (2 seconds)`
+- Moon Wave: The shade throws a large vertical moonlight projectile at the target. `Damage: 25`
+- Shadow & Moonlight: The shade shoots a barrage of shadow orbs, some applying darkness, while other applies wither and decay. At the last second of the attack, the shade swipes swiftly, shooting a horisontal moonlight projectile. `Moonlight Damage: 18`
+- Soul Outbreak: The shade flies into the air, then swiftly strikes down at a target area, creating a soul explosion, dealing heavy damage. `Damage: 25`
+- Charge: The shade charges at the main target, damaging anything in it's path, along with a harder hitting swipe at the end. `Damage: 12, 18 for last swipe`
 
 # The Returning Knight & The Fallen Icon
 ![returning_knight](https://user-images.githubusercontent.com/125290169/218540264-8b27ad25-4b31-4bb1-974f-6645767412c5.png)
@@ -108,7 +108,7 @@ When entering the second phase, the Icon will go back to ol' reliable, dragging 
 
 - Sword of Light: The Icon readies the sword before swinging it 5 times, each swing shooting out a Moonlight Projectile, with the last swing smashing the ground, summoning a large vertical Moonlight Projectile that deals massive damage. `Damage: 25 for both sword swipes and projectiles`
 
-- Core Beam: The Icon takes a breather, then unleashes a large beam that summons explosions on the target area, before coming to a halt and resting for a second. `Damage: 20 (not including explosion`
+- Core Beam: The Icon takes a breather, then unleashes a large beam that summons explosions on the target area, before coming to a halt and resting for a second. `Damage: 20 (not including explosion)`
 
 - Thrust: The Icon readies his blade, then thrusts it at the target, applying Cursed Wounds if the target was hit. `Damage: 50`
 
