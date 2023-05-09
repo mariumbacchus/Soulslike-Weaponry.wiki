@@ -74,13 +74,13 @@ Attacks:
 
 - Children of the Grave: The Returning Knight slams his mace Nightfall into the ground, summoning a random amount of Remnants and Dark Sorcerers.
 
-- Obliterate: The Returning Knight charges up Nightfall over two seconds, then slams it into the ground on the targets last position when he started charging, dealing massive damage and knocking up all targets hit. This attack takes a while for him to charge up ,so you have plenty of time to evade it. If not, then prepare for ridiculous amounts of damage, even with full protection 4 Netherite armor!
+- Obliterate: The Returning Knight charges up Nightfall over two seconds, then slams it into the ground on the targets last position when he started charging, dealing massive damage and knocking up all targets hit. This attack takes a while for him to charge up ,so you have plenty of time to evade it. If not, then prepare for ridiculous amounts of damage, even with full protection 4 Netherite armor! `Damage: 60`
 
-- Blinding Light: The Returning Knight quickly sweeps his left arm on the target, Blinding, Slowing and knocking it back if it hits.
+- Blinding Light: The Returning Knight quickly sweeps his left arm on the target, Blinding, Slowing and knocking it back if it hits. `Damage: 10`
 
-- Mace of Spades: The Returning Knight swiftly swipes away enemies, then follows up with a lighter, but quicker Obliterate attack.
+- Mace of Spades: The Returning Knight swiftly swipes away enemies, then follows up with a lighter, but quicker Obliterate attack. `Damage: 20 first strike, 25 second strike`
 
-- Eruption: The Returning Knight prepares for an attack that affects all mobs around, slamming his mace Nightfall in the ground three times. The two first are a sign of warning, but the third he will use more force on, smashing Nightfall into the ground causing huge eruptions on all targets around him, even his own minions, dealing damage and knocking them up high in the air.
+- Eruption: The Returning Knight prepares for an attack that affects all mobs around, slamming his mace Nightfall in the ground three times. The two first are a sign of warning, but the third he will use more force on, smashing Nightfall into the ground causing huge eruptions on all targets around him, even his own minions, dealing damage and knocking them up high in the air. `Damage: 30`
 
 ## The Fallen Icon
 ![fallen_icon](https://user-images.githubusercontent.com/125290169/218541592-0b0217cf-6e47-4146-aea4-c9de4dc3eb0e.png)
