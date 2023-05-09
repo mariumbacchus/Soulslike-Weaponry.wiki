@@ -5,7 +5,7 @@ Bosses the mod provides.
 
 Once a powerful ruler who attempted to make order in the chaos lands that is The Nether, was cursed by what he thought was his allies. His kingdom was sieged and fell under the lava sea, and the King could only watch helplessly while his mind and body was slowly withering away.
 
-The Decaying King spawns in the remnants of the Decaying Kingdom in the nether. This cursed monstrosity wields The Darkin Blade, and has many deadly attacks to look out for. It will heal when his non-projectile attacks land, equal to damage/5 + 2 * number of nearby attackers. Killing it makes it drop the Darkin Blade, a Lord Soul and the Withered Demon Heart. 
+The Decaying King spawns in the remnants of the Decaying Kingdom in the nether. This cursed monstrosity wields The Darkin Blade, and has many deadly attacks to look out for. It will heal when his non-projectile attacks land, equal to: damage dealt / 5 + 2 * number of nearby attackers. Killing it makes it drop the Darkin Blade, a Lord Soul and the Withered Demon Heart. 
 He can be re-summoned by right clicking the Blackstone Pedestal with the Withered Demon Heart in hand.
 
 Attacks:
