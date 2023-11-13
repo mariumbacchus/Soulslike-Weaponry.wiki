@@ -130,7 +130,7 @@ The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered
 
 # Day Stalker & Night Prowler (Under Construction)
 ![](https://cdn.discordapp.com/attachments/918590726936363019/1173732282532647012/duo.png?ex=6565065f&is=6552915f&hm=67724b3c5662f19b22badc10b2c15f683ba108b0d08b17d9acade8d77987c11d&)
-Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered and entering phase two. They can be summoned bu throwing the Chaos Orb into the sky.
+Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered, entering phase two and gaining new attacks. They can be summoned by throwing the Chaos Orb into the sky.
 
 ***
 
@@ -143,3 +143,13 @@ Empowered effects:
 - Takes 20% reduced damage from projectiles (40% in phase two)
 
 **Attacks:**
+- Decimate: Spins swiftly as she charges Dawnbreaker across the ground, then swipes it up in the air, launching the target if it was it range.
+- Dawnbreaker: Swings Dawnbreaker left, right then from above cross down.
+- Chaos Storm (Special): Charges up her hand, then slams it into the ground, summoning random flame pillars around herself for several seconds.
+- Blaze Barrage: Shoots tons of randomly places blaze fireballs from her body and wings.
+- Air Combustion: Points her sword at a location while readying to snap her fingers. Upon snapping, detonate a small fire explosion on that location.
+- Stream of Heat/Flamethrower: Charges up her fist before spraying out a continuous stream of fire that deals magic damage and sets targets on fire.
+- Sunfire Rush: Readies Dawnbreaker by lifting it into the air, then swipes the sword 5 times, each time shooting out a sunlight wave.
+- Conflagration: Lifts her hand above her head, summoning 5 Ghast fireballs that cannot be redirected.
+- Flame's Edge: Charges up for a heavy spin, summoning flame particles at the edges that marks the damaging area, then spins.
+- Flame's Reach: Hurls Dawnbreaker at the target, dragging it closer and following up with an explosion.
