@@ -132,9 +132,11 @@ The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered
 ![](https://cdn.discordapp.com/attachments/918590726936363019/1173732282532647012/duo.png?ex=6565065f&is=6552915f&hm=67724b3c5662f19b22badc10b2c15f683ba108b0d08b17d9acade8d77987c11d&)
 Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered and entering phase two. They can be summoned bu throwing the Chaos Orb into the sky.
 ## Day Stalker
-Wielding the Dawnbreaker, this goddess is empowered during the day and has many fire based attacks.
+Wielding the Dawnbreaker, this goddess is empowered during the day and is slower, but more tankier than her other counterpart.
 Empowered effects:
 - Attacks set target in flames
 - Has Resistance 2
 - Regenerates 1 HP each half second (only in phase two)
 - Takes 20% reduced damage from projectiles (40% in phase two)
+Attacks:
+> d
