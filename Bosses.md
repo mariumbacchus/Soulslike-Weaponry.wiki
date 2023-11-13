@@ -143,13 +143,28 @@ Empowered effects:
 - Takes 20% reduced damage from projectiles (40% in phase two)
 
 **Attacks:**
-- Decimate: Spins swiftly as she charges Dawnbreaker across the ground, then swipes it up in the air, launching the target if it was it range.
-- Dawnbreaker: Swings Dawnbreaker left, right then from above cross down.
-- Chaos Storm (Special): Charges up her hand, then slams it into the ground, summoning random flame pillars around herself for several seconds.
+- Decimate: Spins swiftly as she charges Dawnbreaker across the ground, then swipes it up in the air, launching the target if it was it range and dealing `30` damage, then spins back, shooting a sunlight projectile that deals `15` damage.
+- Dawnbreaker: Swings Dawnbreaker left, right then from above cross down, dealing `15, 20 and 25` damage for each swing.
+- Chaos Storm (Special): Charges up her hand, then slams it into the ground, summoning random flame pillars around herself for several seconds that deal `48` damage.
 - Blaze Barrage: Shoots tons of randomly places blaze fireballs from her body and wings.
-- Air Combustion: Points her sword at a location while readying to snap her fingers. Upon snapping, detonate a small fire explosion on that location.
-- Stream of Heat/Flamethrower: Charges up her fist before spraying out a continuous stream of fire that deals magic damage and sets targets on fire.
-- Sunfire Rush: Readies Dawnbreaker by lifting it into the air, then swipes the sword 5 times, each time shooting out a sunlight wave.
+- Air Combustion: Points her sword at a location while readying to snap her fingers. Upon snapping, detonate a small fire explosion on that location, dealing `35` damage.
+- Stream of Heat/Flamethrower: Charges up her fist before spraying out a continuous stream of fire that deals `1` magic damage each 4th tick `(= 5 damage a second)` and sets targets on fire.
+- Sunfire Rush: Readies Dawnbreaker by lifting it into the air, then swipes the sword 5 times, each time shooting out a sunlight wave, each dealing `15, 15, 20, 20 and 25` damage
 - Conflagration: Lifts her hand above her head, summoning 5 Ghast fireballs that cannot be redirected.
-- Flame's Edge: Charges up for a heavy spin, summoning flame particles at the edges that marks the damaging area, then spins.
-- Flame's Reach: Hurls Dawnbreaker at the target, dragging it closer and following up with an explosion.
+- Flame's Edge: Charges up for a heavy spin, summoning flame particles at the edges that marks the damaging area, then spins, dealing `35` damage and knocking back targets hit.
+- Flame's Reach: Hurls Dawnbreaker at the target, dragging it closer, dealing `20` damage, then follows up with an explosion that deals `25` damage.
+
+**Phase 2 (one dot is new attack, two dots means additions to previous attacks):**
+* - Decimate: Is quicker and unleashes a flame path when knocking up. Damage for the projectile is increased from `15 -> 25`
+* - Dawnbreaker: Will always shoot a sunlight projectile, each dealing `30` damage.
+* - Chaos Storm: No longer special ability, and will spawn flame pillars twice as often.
+* - Blaze Barrage: More fireballs.
+* - Air Combustion: Bigger explosion range.
+* - Stream of Heat/Flamethrower: Magic damage increased from `1 -> 2` damage per 4th tick `(= 10 each second)`. She also slashes her sword at the same time multiple times, dealing `15` damage each swing.
+* - Conflagration: Changed to **Ultimate** attack. Summons a small fireball that slowly grows in size, explosion range and damage, before throwing it at the target.
+* - Flame's Edge: Is slower, but has bigger range and more damage, dealing `40` damage instead and slightly more knockback.
++ Radiance (Special): Charges up, then unleashes an explosion around her, knocking away nearby entities and dealing `60` damage. This is executed when transforming to phase two as well.
++ Warmth (Special): Summons 4 randomly places Warmth entities, stationary creatures of fire that shoot fire at players and applies buffs to nearby hostile entities, namely Strength, Regeneration, Resistance and Fire Resistance.
++ Overheat: Lifts her sword slowly above her head, taking 40% reduced damage in this state, warning nearby players with a sound. As she charges up, the sword grows bigger, and upon slamming the ground, a long and wide blast of multiple flame pillars erupt at one, dealing `40` damage to targets hit.
++ Inferno: Flies into the air, circling above the target, then crashes down with the sword piercing the ground, causing a generic explosion, then triggers another explosion after a small delay.
++ Sky High (Special): Fly high into the air for a while, then comes crashing down, causing a massive explosion that deals damage equal to `20 + blocks fallen`, with range also increasing based on the distance she fell.
