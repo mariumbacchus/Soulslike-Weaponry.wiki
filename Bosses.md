@@ -186,14 +186,27 @@ Empowered effects:
 - Trinity: Spins her scythe above her head, then hurls it down into the ground, creating an explosion in that area dealing `40` damage. She can do this to exit her flight phase, meaning she will come soaring down from the skies.
 - Reaping Slash: Spins while dashing forwards towards the target, damaging everything in it's path by `25` damage.
 - Night's Embrace (Special): Spins the Soul Reaper ahead of herself, then summoning 8 [Familiar Ghosts](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#familiar-ghost) around her sister, or herself based on who is on the ground and who is flying.
-- Ripple Fang: Charges her hand and lifts it upwards, summoning Evoker Fangs outwards from the center of herself in a circle in a total of 3 times. Evoker Fangs deal `6 Magic Damage`.
+- Ripple Fang: Charges her hand and lifts it upwards, summoning Evoker Fangs outwards from the center of herself in a circle in a total of 5 times. Evoker Fangs deal `6 Magic Damage`.
 - Blade's Reach: She charges the Soul Reaper through the ground upwards, summoning Evoker Fangs down a straight path. Evoker Fangs deal `6 Magic Damage`.
 - Soul Reaper: Swings her scythe to the right, left, then follows up with two spin strikes with each attack knocking targets back slightly and dealing `20 + 5 * swing number` damage, meaning the first attack will deal `20` damage and the last will deal `30`.
 - Diminishing Light: Shoots 5 split moonlight projectiles that each deal `20` damage.
-- Darkness Rise: She screams as she summons a black magic aura around herself that will constantly apply [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay), deal `1 Magic Damage` each 4th tick `(= 5 Magic Damage each second)`. She will also have Speed 2 in this phase.
+- Darkness Rise: She screams as she summons a black magic aura around herself that will constantly apply [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay), deal `1 Magic Damage` each 4th tick `(= 5 Magic Damage each second)`. She will also have Speed 2 in this phase. The aura will last `6 seconds`.
 - Engulf: Shoots out a rectangular smoke cloud that passes through blocks, applying Blindness for `5 seconds` to every target hit.
 - Blackflame Snake: Charges her hand through the ground, summoning a homing blackflame snake entity towards the target, spawning on herself or her sister based on who is on the ground. The blackflame snake will explode when it reaches the target or when it's timer runs out, launching targets hit in the air and dealing `30` damage.
 - Deathbringer's Grasp: If her target is just out of melee range, she will attempt to hook the target inwards, dealing only `10` damage if it was successfull.
 
 **Phase 2 (one dot is new attack, two dots means additions to previous attacks):**
-* - d
+* - Trinity: Now will always fly up before striking down, additionally emitting a shockwave out from the center, dealing `20` damage.
+* - Reaping Slash: Removed.
+* - Night's Embrace: Summons `4` [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn) with Protection 2 and Curse of Vanishing armor around herself instead. She will only do this if her previous summons are not alive.
+* - Ripple Fang: Fangs are turned into Edges of Night, empowered Evoker Fangs which are bigger and sharper, each dealing `15.69` damage.
+* - Blade's Reach: Fangs are turned into Edges of Night, empowered Evoker Fangs which are bigger and sharper, each dealing `15.69` damage.
+* - Soul Reaper & The Forlorn Scythe: New combo set. Swings to the right, left, spins around, swinging back Forlorn Scythe, shooting 3 Wither Skulls in split directions, following up with a small ground explosion due to the scythe piercing the ground, then she spins back, swinging Soul Reaper back as well, shooting 3 split moonlight projectiles, then ends with a charged up, massive X-shaped cross cut. Moonlight projectiles will deal `20` damage, Wither Skulls deal `8`. The first swing will deal `20` damage, increasing by `3` for each swing instead of 5, up to a total of `41` damage on the last attack.
+* - Diminishing Light: Will swipe her scythes 3 times, shooting 5 projectiles with every odd projectile being either moonlight or Wither Skull, determined by how many times she has shot already. Moonlight projectiles will deal `20` damage, Wither Skulls deal `8`.
+* - Darkness Rise: The aura lasts `10 seconds`, and she deals 25% increased damage while it is up.
+* - Engulf: She will teleport behind the target she shot at, charging up a ground slam that deals `30` damage.
+* - Blackflame Snake: She will fly up and charge up before crashing down, creating 2 eruptions (not entities) that swiftly detonate towards from her left and right towards the targets last position when she landed, as well as shooting a homing blackflame snake entity towards the target. The non-entity eruptions deal `35` damage. 
+* - Deathbringer's Grasp: After the hook, she will blind the target for `3 seconds`, teleport closer or away from the target, then shoot 3 split Wither Skulls that deal each `8` damage. 
++ Eclipse (Ultimate): Rises in the air, as a massive particle sphere appears around her. After a short delay, every single entity within 35 block radius will be blasted with Night Skulls, empowered Wither Skulls that deal `10` damage, applying Wither and [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay) for `4 and 3 seconds`, leaving behind a cloud of dark energy for `4 seconds` that will apply the same effects continuously to targets inside. She will also heal `3 HP` for each dying entity withing range. The whole attack lasts around `8 seconds`.
++ Lunar Displacement: She covers herself in her wings, screaming at the targets location before teleporting behind it, causing an explosion that deals `35` damage.
+ 
