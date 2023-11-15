@@ -128,11 +128,11 @@ The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered
 
 - Teleportation or Obliteration: The Monarch will channel it's wand, summoning portal particles in a circle around itself, then smashing the ground to either teleport away to a new location, or summon a massive soul explosion that will damage all targets too close. `Damage: 30`
 
-# Day Stalker & Night Prowler (Under Construction)
+# Day Stalker & Night Prowler
 ![](https://cdn.discordapp.com/attachments/918590726936363019/1173732282532647012/duo.png?ex=6565065f&is=6552915f&hm=67724b3c5662f19b22badc10b2c15f683ba108b0d08b17d9acade8d77987c11d&)
 Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered, entering phase two and gaining new attacks. They can be summoned by throwing the Chaos Orb into the sky.
 
-_An homage to Carpenter Bruts banger songs._
+_An homage to Carpenter Brut's banger songs._
 ***
 
 ### Day Stalker
