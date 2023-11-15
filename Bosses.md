@@ -176,13 +176,24 @@ Empowered effects:
 Empowered during the night and wielding the Soul Reaper, this goddess is less tanky compared to her sister, but is faster, deadlier and loves to teleport around if certain conditions are met.
 Empowered effects:
 - Attacks affects targets with Slowness 1
-- Takes only 25% damage from explosions
 - 25% increased damage
 - 30% chance to teleport away or closer to the target instead of taking damage when not issuing an attack, increased by 50% if the source is a projectile to a total of 45%
 - If she has less than 1/6th of her health left, she will begin to emit dazzling particle effects, meaning that if she did not teleport away when hit and the source is of a projectile, she will `heal 5 HP` instead of taking damage
 - She will heal HP equal the max HP of targets she kills (capped at `3` during Eclipse attack)
+- Takes only 25% damage from explosions, regardless if shes empowered or not
 
 **Attacks:**
 - Trinity: Spins her scythe above her head, then hurls it down into the ground, creating an explosion in that area dealing `40` damage. She can do this to exit her flight phase, meaning she will come soaring down from the skies.
 - Reaping Slash: Spins while dashing forwards towards the target, damaging everything in it's path by `25` damage.
-- Night's Embrace (Special): Spins the Soul Reaper ahead of herself, then summoning 8 Familiar Ghosts
+- Night's Embrace (Special): Spins the Soul Reaper ahead of herself, then summoning 8 [Familiar Ghosts](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#familiar-ghost) around her sister, or herself based on who is on the ground and who is flying.
+- Ripple Fang: Charges her hand and lifts it upwards, summoning Evoker Fangs outwards from the center of herself in a circle in a total of 3 times. Evoker Fangs deal `6 Magic Damage`.
+- Blade's Reach: She charges the Soul Reaper through the ground upwards, summoning Evoker Fangs down a straight path. Evoker Fangs deal `6 Magic Damage`.
+- Soul Reaper: Swings her scythe to the right, left, then follows up with two spin strikes with each attack knocking targets back slightly and dealing `20 + 5 * swing number` damage, meaning the first attack will deal `20` damage and the last will deal `30`.
+- Diminishing Light: Shoots 5 split moonlight projectiles that each deal `20` damage.
+- Darkness Rise: She screams as she summons a black magic aura around herself that will constantly apply [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay), deal `1 Magic Damage` each 4th tick `(= 5 Magic Damage each second)`. She will also have Speed 2 in this phase.
+- Engulf: Shoots out a rectangular smoke cloud that passes through blocks, applying Blindness for `5 seconds` to every target hit.
+- Blackflame Snake: Charges her hand through the ground, summoning a homing blackflame snake entity towards the target, spawning on herself or her sister based on who is on the ground. The blackflame snake will explode when it reaches the target or when it's timer runs out, launching targets hit in the air and dealing `30` damage.
+- Deathbringer's Grasp: If her target is just out of melee range, she will attempt to hook the target inwards, dealing only `10` damage if it was successfull.
+
+**Phase 2 (one dot is new attack, two dots means additions to previous attacks):**
+* - d
