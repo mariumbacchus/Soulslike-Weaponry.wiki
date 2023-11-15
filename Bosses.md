@@ -132,6 +132,7 @@ The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered
 ![](https://cdn.discordapp.com/attachments/918590726936363019/1173732282532647012/duo.png?ex=6565065f&is=6552915f&hm=67724b3c5662f19b22badc10b2c15f683ba108b0d08b17d9acade8d77987c11d&)
 Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered, entering phase two and gaining new attacks. They can be summoned by throwing the Chaos Orb into the sky.
 
+_An homage to Carpenter Bruts banger songs._
 ***
 
 ### Day Stalker
@@ -168,3 +169,15 @@ Empowered effects:
 + Overheat: Lifts her sword slowly above her head, taking 40% reduced damage in this state, warning nearby players with a sound. As she charges up, the sword grows bigger, and upon slamming the ground, a long and wide blast of multiple flame pillars erupt at one, dealing `40` damage to targets hit.
 + Inferno: Flies into the air, circling above the target, then crashes down with the sword piercing the ground, causing a generic explosion, then triggers another explosion after a small delay.
 + Sky High (Special): Fly high into the air for a while, then comes crashing down, causing a massive explosion that deals damage equal to `20 + blocks fallen`, with range also increasing based on the distance she fell.
+
+***
+
+### Night Prowler
+Empowered during the night and wielding both the Soul Reaper and the Forlorn Scythe, this goddess is less tanky compared to her sister, but is faster, deadlier and loves to teleport around if certain conditions are met.
+Empowered effects:
+- Attacks affects targets with Slowness 1
+- Takes only 25% damage from explosions
+- 25% increased damage
+- 30% chance to teleport away or closer to the target instead of taking damage when not issuing an attack, increased by 50% if the source is a projectile to a total of 45%
+- If she has less than 1/6th of her health left, she will begin to emit dazzling particle effects, meaning that if she did not teleport away when hit and the source is of a projectile, she will `heals 5` instead of taking damage
+- She will heal HP equal the max HP of targets she kills (capped at `3` during Eclipse attack)
