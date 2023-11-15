@@ -35,3 +35,7 @@ Attacks:
 - Division: It slams the ground, releasing a portion of itself to summon 4 Familiar Ghosts to help fighting.
 
 - Last Resort: When killed, the Soulmass will gather all it's remaining strength and energy to unleash a devastating blast that damages, slows and weakens all hostile mobs in it's chunk.
+
+# Sphere of Warmth
+![warmth](https://cdn.discordapp.com/attachments/918590726936363019/1174376379291275385/image.png?ex=65675e3b&is=6554e93b&hm=5f6e113af1d065c1e6427c425db5d84e7c5cfbeacb200f7e189c1f104c396061&)
+Entities of pure fire energy. They will either shoot fireballs at their target like a Blaze, or buff nearby allies with Strength, Regeneration, Resistance and Fire Resistance. They can be summoned by the [Day Stalker](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#day-stalker) to aid in her fight, meaning the spheres will apply buffs to hostile creatures.
