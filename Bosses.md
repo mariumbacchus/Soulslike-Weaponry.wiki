@@ -165,7 +165,7 @@ Empowered effects:
 * - Conflagration: Changed to **Ultimate** attack. Summons a small fireball that slowly grows in size, explosion range and damage, before throwing it at the target.
 * - Flame's Edge: Is slower, but has bigger range and more damage, dealing `40` damage instead and slightly more knockback.
 + Radiance (Special): Charges up, then unleashes an explosion around her, knocking away nearby entities and dealing `60` damage. This is executed when transforming to phase two as well.
-+ Warmth (Special): Summons 4 randomly places Warmth entities, stationary creatures of fire that shoot fire at players and applies buffs to nearby hostile entities, namely Strength, Regeneration, Resistance and Fire Resistance.
++ Warmth (Special): Summons 4 randomly placed [Sphere of Warmth](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#sphere-of-warmth) entities, stationary creatures of fire that shoot fire at players and applies buffs to nearby hostile entities, namely Strength, Regeneration, Resistance and Fire Resistance.
 + Overheat: Lifts her sword slowly above her head, taking 40% reduced damage in this state, warning nearby players with a sound. As she charges up, the sword grows bigger, and upon slamming the ground, a long and wide blast of multiple flame pillars erupt at one, dealing `40` damage to targets hit.
 + Inferno: Flies into the air, circling above the target, then crashes down with the sword piercing the ground, causing a generic explosion, then triggers another explosion after a small delay.
 + Sky High (Special): Fly high into the air for a while, then comes crashing down, causing a massive explosion that deals damage equal to `20 + blocks fallen`, with range also increasing based on the distance she fell.
