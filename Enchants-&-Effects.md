@@ -6,7 +6,7 @@ Enhances Gun Items. Increases the chance Silver Bullet projectiles have to affec
 ## Stagger
 Affects Swords. After attacking a target, there is a chance of Slowing it a moderate amount for a short time, with the chance increasing by enchant level. Heavy weapons, such as The Darkin Blade or Nightfall, have an increased chance by default.
 # Effects
-![pixil-frame-0 (1)](https://user-images.githubusercontent.com/125290169/218577859-7833b399-d29e-4cd2-9442-8d136cc03208.png)
+![pixil-frame-0 (1)](https://cdn.discordapp.com/attachments/918590726936363019/1174382664162213908/pixil-frame-0_4.png?ex=65676416&is=6554ef16&hm=4bd49c2a1fd08e0e050d2b0624ae00867eb056a5dfd690ac60dbd92e6ed4ca4b&)
 ## Bloodthirsty
 The user takes continuous damage (like the Wither effect), but when the user is attacking, it will heal a set amount based on effect level with each attack.
 ## Retribution
@@ -22,7 +22,7 @@ Any mob that is not a player will continually take damage, while players will be
 ## Posture Break
 Mobs affected by this are Slowed insanely, and are open for an attack. When hit, the mob takes bonus instant damage and then the effect is removed.
 ## Lunar Herald
-Holding left click (or right click based on what's enabled in config) will summon Moonlight beams with high fire rate.
+Pressing the applied keybind (named "Lunar Herald shoot moonlight" in controls, is H by default) will shoot Moonlight beams with moderate fire rate out of your hands. If you attack with the [Moonlight Shortsword](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#moonlight-shortsword) while having this effect, the firerate will increase drastically.
 ## Permafrost
 Effects entities as if they were stuck in powder snow, gradually slowing them and then damaging them. When entities die with this effect, they explode in an ice explosion that damages and freezes all nearby mobs.
 ## Cursed Wounds
@@ -31,3 +31,5 @@ Will disable all healing for the affected mob.
 Will damage the mob over time.
 ## Calculated Fall
 Will negate all fall damage for the next fall, then will be removed.
+## Veil of Fire
+Grants Fire Resistance while setting yourself ablaze, dealing `2 + effect level` fire damage to all nearby mobs each tick.
