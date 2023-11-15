@@ -173,11 +173,16 @@ Empowered effects:
 ***
 
 ### Night Prowler
-Empowered during the night and wielding both the Soul Reaper and the Forlorn Scythe, this goddess is less tanky compared to her sister, but is faster, deadlier and loves to teleport around if certain conditions are met.
+Empowered during the night and wielding the Soul Reaper, this goddess is less tanky compared to her sister, but is faster, deadlier and loves to teleport around if certain conditions are met.
 Empowered effects:
 - Attacks affects targets with Slowness 1
 - Takes only 25% damage from explosions
 - 25% increased damage
 - 30% chance to teleport away or closer to the target instead of taking damage when not issuing an attack, increased by 50% if the source is a projectile to a total of 45%
-- If she has less than 1/6th of her health left, she will begin to emit dazzling particle effects, meaning that if she did not teleport away when hit and the source is of a projectile, she will `heals 5` instead of taking damage
+- If she has less than 1/6th of her health left, she will begin to emit dazzling particle effects, meaning that if she did not teleport away when hit and the source is of a projectile, she will `heal 5 HP` instead of taking damage
 - She will heal HP equal the max HP of targets she kills (capped at `3` during Eclipse attack)
+
+**Attacks:**
+- Trinity: Spins her scythe above her head, then hurls it down into the ground, creating an explosion in that area dealing `40` damage. She can do this to exit her flight phase, meaning she will come soaring down from the skies.
+- Reaping Slash: Spins while dashing forwards towards the target, damaging everything in it's path by `25` damage.
+- Night's Embrace (Special): Spins the Soul Reaper ahead of herself, then summoning 8 Familiar Ghosts
