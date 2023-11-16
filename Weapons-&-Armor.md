@@ -9,10 +9,6 @@ A sword made out of Demon Hearts, which can be dropped by the Withered Demons. E
 
 A key ingredient in creating the Moonlight Greatsword/Shortsword. The greatsword has high damage, but lower attack speed compared to normal swords.
 
-## Blunderbuss
-![blunderbuss](https://user-images.githubusercontent.com/125290169/218557524-732915a4-b9a7-4e13-88b4-b8542657a42a.png)
-
-A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles.
 ## Comet Spear
 ![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
 
@@ -72,10 +68,7 @@ The Sword of Freyr is a legendary sword from Norse mythology that is said to be 
 ![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
 
 Based on the purchasable item from League of Legends, this bow shoots enhanced projectiles and grants a Speed boost every time an arrow is shot. If the bow is fully charged in off-hand, the user will also dash forwards.
-## Gatling Gun
-![gatling_gun](https://user-images.githubusercontent.com/125290169/218560822-a9b0d1db-38e2-479f-92c6-4aacc4812987.png)
 
-This gun eats up Silver Bullets very quickly, but unleashes a huge barrage of projectiles if it has the Fast Hands enchantment. It's only downside can quickly disappear when getting the Infinity enchantment!
 ## Guinsoo's Rageblade
 ![rageblade](https://user-images.githubusercontent.com/125290169/218561041-8ab18a4b-6ba0-4a44-91ee-f7ad4d163ff2.png)
 
@@ -84,14 +77,7 @@ From the game League of Legends, this weapons grants the user stacking Haste for
 ![guts_sword](https://user-images.githubusercontent.com/125290169/218561151-a7e98d59-3412-4af7-9044-23c6495c3842.png)
 
 Based on the legendary greatsword from Berserk, this weapon hits hard, but has low attack speed. Using it grants both Strength and Bloodthirsty status effect for a few seconds, damaging the user each second, while making all hits heal the player, just like the Bloodthirster item. Just like the other greatswords, if the user has Strength (which he will get if he uses the right click charge), he will be rewarded with a Haste buff post hit.
-## Hunter Cannon
-![cannon](https://user-images.githubusercontent.com/125290169/218561335-4f7c0e3b-bfff-4d3d-aeb4-d7c6ff0c481e.png)
 
-A powerful weapon that uses 10 Silver Bullets to shoot a giant cannon ball at it's targets. It deals heavy damage, at the cost of high cooldown time.
-## Hunter Pistol
-![pistol](https://user-images.githubusercontent.com/125290169/218561643-5fe33961-6cec-429e-ac87-177bb2d51b8e.png)
-
-One of the simpler guns from the Bloodborne series. It uses Silver Bullets to shoot one bullet at a time with low reload speed.
 ## Leviathan Axe
 ![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
 
@@ -145,6 +131,44 @@ Based on the weapon from Bloodborne, using this weapon decimates mobs infront of
 ![wabbajack](https://user-images.githubusercontent.com/125290169/218563871-b40cf086-95ed-4c57-9177-c918c42991d0.png)
 
 Based on the Wabbajack from Skyrim, this chaotic weapon fires a random projectile, ranging from fireballs to XP bottles, having a chance of spawning an enhanced Wither Skull with unique effects. These effects range from creating an explosion with power that is randomly large, dealing random damage, spawning random numbers of random mobs or lightning, granting random status effects at the targets or even random status effects to the user. Beware and try not get the Instant Damage status effects that lasts for 2 minutes... you'll die instantly... just as a warning. All the random effects also scale off of the Luck status effect the user currently has, reducing "bad" rolls and increasing "good" rolls by 20% with each amplifier level of Luck.
+
+# Gun items
+Items based on the weapons from Bloodborne. Shoots silver bullets that have base damage based on the weapon used. Note that this is not the flat damage, as velocity contributes to increased damage.
+## Blunderbuss
+![blunderbuss](https://user-images.githubusercontent.com/125290169/218557524-732915a4-b9a7-4e13-88b4-b8542657a42a.png)
+
+A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles, with each bullet applying effects.
+
+`Damage: 4`
+`Posture loss: 15`
+`Cooldown in ticks: 80`
+
+## Hunter Cannon
+![cannon](https://user-images.githubusercontent.com/125290169/218561335-4f7c0e3b-bfff-4d3d-aeb4-d7c6ff0c481e.png)
+
+A powerful weapon that uses 10 Silver Bullets to shoot a giant cannon ball at it's targets. It deals heavy damage, at the cost of high cooldown time.
+
+`Damage: 10`
+`Posture loss: 35`
+`Cooldown in ticks: 300`
+## Hunter Pistol
+![pistol](https://user-images.githubusercontent.com/125290169/218561643-5fe33961-6cec-429e-ac87-177bb2d51b8e.png)
+
+One of the simpler guns from the Bloodborne series. It uses Silver Bullets to shoot one bullet at a time with low reload speed.
+
+`Damage: 2`
+`Posture loss: 21`
+`Cooldown in ticks: 50`
+
+## Gatling Gun
+![gatling_gun](https://user-images.githubusercontent.com/125290169/218560822-a9b0d1db-38e2-479f-92c6-4aacc4812987.png)
+
+Hold to fire a barrages for a set time based on the [Quick Reload](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#quick-reloadfast-hands) enchant, then goes on cooldown.
+
+`Damage: 1`
+`Posture loss: 4`
+`Cooldown in ticks: 120`
+`Max use time in ticks: 100`
 
 # Trick-weapons
 Based on the unique weapons from Bloodborne, trickweapons are weapons that can transform into other types of weapons with the press of a keybind.
