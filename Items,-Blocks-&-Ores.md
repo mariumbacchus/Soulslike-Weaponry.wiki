@@ -60,9 +60,10 @@ Dropped by the Returning Knight or Fallen Icon upon their defeat.
 
 Crafted with 9 Chungus Emeralds, dropped by Moderately Sized Chungus. Will play the Big Chungus Theme Song by Endigo.
 ## Chaos Orb
-![chaos_orb](https://user-images.githubusercontent.com/125290169/218573239-d5e290d8-a4f8-4a28-ac2f-b32a8c8eb3d0.png)
+![chaos_orb](https://cdn.discordapp.com/attachments/308627471656550411/1174803721650184192/image.png?ex=6568ec3a&is=6556773a&hm=c7b18960d4c83470808370eb0b53ddffc706cc4f7907c0e4f38900ae8e22aebe&)
 
-Has no functionality at the moment. Will come later updates.
+All the colors of light and dark pass through this orb. Throw it into the sky to summon [Day Stalker & Night Prowler](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#day-stalker--night-prowler).
+
 ## Crimson Ingots
 ![molten_demon_heart](https://user-images.githubusercontent.com/125290169/218573460-11faeb65-92ec-4579-af5a-8a2875991542.png)
 ![demonite_chunk](https://user-images.githubusercontent.com/125290169/218573483-5ab5acd5-5967-4206-b9d5-0965be9f9017.png)
@@ -87,7 +88,8 @@ Lord Souls can be dropped by the bosses of this mod or from the vanilla minecraf
 ## Lunar Ring
 ![lunar_ring](https://user-images.githubusercontent.com/125290169/218574820-7add539e-5b83-46e7-a4e0-73d102982eb2.png)
 
-Using this ring will grant the Lunar Herald status effect. Holding left click (or right click based on config settings) while having Lunar Herald status effect will summon Moonlight beams, as if you were using the Moonlight Shortsword.
+Using this ring will grant the [Lunar Herald](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#lunar-herald) status effect.
+
 ## Moonstone Compass
 ![boss_compass](https://user-images.githubusercontent.com/125290169/218574575-176450dd-1111-46b7-af4b-b55b0ae74821.png)
 
