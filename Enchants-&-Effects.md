@@ -1,5 +1,5 @@
 # Enchants
-## Fast Hands
+## Quick Reload/Fast Hands
 Reduces cooldown on Gun Items.
 ## Posture Breaker (Visceral)
 Enhances Gun Items. Increases the amount of Posture Loss applied by Silver Bullets and Cannonballs.
