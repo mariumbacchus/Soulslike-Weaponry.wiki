@@ -14,9 +14,10 @@ Right clicking this block with the Shard of Uncertainty (which is dropped by the
 
 Found on diamond level.
 ## Old Moon Altar
-![altar_block](https://user-images.githubusercontent.com/125290169/218569380-517db06f-46e1-47df-bfd7-b3758fbb7707.png)
+![altar_block](https://cdn.discordapp.com/attachments/918590726936363019/1174796971437994085/image.png?ex=6568e5f0&is=655670f0&hm=258706724fae8823adbb5199d3dd8b4dcf3a42650e7378e8d6e8cb6bb42ac4b0&)
 
-Right clicking this block with a Lost Soul will summon The Returning Knight boss fight, or the Fallen Icon if the Essence of Eventide was used (dropped by Frenzied Shade). If right clicked by the Draugr sword, it will summon the Old Champion's Remains boss, without consuming the sword.
+Right clicking this block with a [Lost Soul](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#lost-soul) will summon The [Returning Knight](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-returning-knight--the-fallen-icon) boss fight, or the [Fallen Icon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-fallen-icon) if the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide) was used (dropped by Frenzied Shade). If right clicked by the [Draugr](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#draugr) sword, it will summon the [Old Champion's Remains](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-old-champions-remains--the-frenzied-shade) boss, without consuming the sword.
+
 ## Soul Infused Blackstone Block
 ![soul_blackstone_bricks](https://user-images.githubusercontent.com/125290169/218570110-81b20317-b7ab-4a9d-9112-4fbc044d456d.png)
 
@@ -58,8 +59,13 @@ Crafted by combining and smelting Withered Demon Hearts.
 Dropped by the Frenzied Shade.
 ## Essence of Luminescence
 Dropped by the Fallen Icon. 
+
+## Iron Skull
+![skull](https://cdn.discordapp.com/attachments/918590726936363019/1174796214500339712/image.png?ex=6568e53c&is=6556703c&hm=c646aeb97572083645ce3fe5ceead7df12b3e30fa647fc567b24c08133e6afb1&)
+
 ## Lord Souls
 ![lord_soul_default](https://user-images.githubusercontent.com/125290169/218572248-ba341923-5ed5-41d8-9291-a068b74dd2cb.png)
+Used in the Old Moon Altar recipe.
 
 Lord Souls can be dropped by the bosses of this mod or from the vanilla minecraft bosses (Ender Dragon and Wither). Is often the main ingredient when crafting the legendary weapons this mod provides.
 ## Lost Soul
