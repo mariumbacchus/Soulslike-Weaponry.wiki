@@ -1,5 +1,5 @@
 # Blocks
-![blocks4](https://user-images.githubusercontent.com/125290169/218567939-8945d703-5b36-4ff4-bee3-085ee6558563.png)
+![blocks4](https://cdn.discordapp.com/attachments/308627471656550411/1174801506311082046/image.png?ex=6568ea29&is=65567529&hm=409de4014525ab044dc5796692395310a67c1918f2ceabb67197c948367b4998&)
 
 ## Blackstone Pedestal
 ![blackstone_pedestal](https://user-images.githubusercontent.com/125290169/218571622-3ac12225-47ff-468d-99de-50742b97165a.png)
@@ -42,8 +42,15 @@ Verglas is a rare and delicate ore, said to contain the very essence of winter a
 
 ## Withered Grass, Dirt and Flowers
 Will apply Decay status effect to any entity that steps on it or collides with it.
+
 ### Hydrangea & Oleander
-After flowers have been withered, these two types will replace them. After some time, they will turn back into a completely random flower, based on whether it was tall or not. If broken down, picked up and the placed by the player, they will not turn into a normal flower. They can be brewed into Potions of Magical Warding or crafted to colored dye.
+After flowers have been withered, these two types will replace them. After some time, they will turn back into a completely random flower, based on whether it was tall or not. If broken down, picked up and the placed by the player, they will not turn into a normal flower. They can be brewed into Potions of Magical Warding, Tainted Ambrosia (applying [Cursed Wounds](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#cursed-wounds)) or crafted to colored dye.
+
+![tainted](https://cdn.discordapp.com/attachments/308627471656550411/1174801867046387722/image.png?ex=6568ea7f&is=6556757f&hm=aa29bd46e6d8f2de4a85922649197f68da00df3a267342276c4b217826106d8c&)
+![warding](https://cdn.discordapp.com/attachments/308627471656550411/1174802293166710825/image.png?ex=6568eae5&is=655675e5&hm=5b366c3870bb41ceb4c57dc69277973514d3510d2b60e2978a4e99f80edf958e&)
+
+![purple](https://cdn.discordapp.com/attachments/308627471656550411/1174802504958099557/image.png?ex=6568eb17&is=65567617&hm=12e0735e2fa6a07a55a3b4024a42326ade5eb2eeb6ceba2e9fbd878b3d44f180&)
+![purple2](https://cdn.discordapp.com/attachments/308627471656550411/1174802645546958929/image.png?ex=6568eb39&is=65567639&hm=8a885b5484e266f5680ef1541bbc821be75327e8a637eadce1b55f8ed90865f5&)
 
 # Items
 ## Arkenstone
