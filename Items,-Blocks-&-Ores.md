@@ -106,11 +106,13 @@ Crafted with Moonstone and a single piece of Verglas. Has better efficiency than
 ## Soul Ingots
 ![soul_ingot](https://user-images.githubusercontent.com/125290169/218573687-d6de7cc8-6d6b-477f-a18b-bf3967ee7763.png)
 ## Skofnung Stone
-![skofnung_stone](https://user-images.githubusercontent.com/125290169/218573731-bfed1b87-14e9-4a8f-81be-0936f8a085fe.png)
+![skofnung_stone](https://cdn.discordapp.com/attachments/1153759174862307469/1174805070827749437/image.png?ex=6568ed7b&is=6556787b&hm=216281599e2efe51c8ce3b8270add18913adf1a0233d145fd48e3bc1f8ff2ae3&)
 
-Using it will remove Cursed Wounds and empower the Skofnung sword if in hand.
+Using it will remove all bad effects and empower the Skofnung sword if in hand.
 ## Silver Bullets
-![silver_bullets](https://user-images.githubusercontent.com/125290169/218574088-2622cc0f-8f67-4918-b061-22046e56fb7c.png)
+![silver_bullets](https://cdn.discordapp.com/attachments/308627471656550411/1174805884090716211/image.png?ex=6568ee3d&is=6556793d&hm=7352614db94ad69188612af42b38a0c7845417722cb91244223c153743f2c4aa&)
+
+Used by Gun items. Crafting with iron produces less bullets compared to crafting with Silver Ingots from any mod.
 ## Shard of Uncertainty
 Dropped by the Wither boss. Used to summon the Monarch of Chaos boss fight by right clicking the Blackstone Pedestal.
 ## Withered Demon Heart
