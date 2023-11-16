@@ -185,7 +185,7 @@ Can only be dropped by Forlorn. Grants the same resistance as Diamond armor.
 ## Soul Robes Armor set
 ![soul_robes](https://user-images.githubusercontent.com/125290169/218565350-ec862d53-56d3-4fa2-93d2-c61e13a74d11.png)
 
-Is worn by Dark Sorcerers. Can be crafted by combining any leather armor with a Soul Ingot. Having the full armor set equipped grants permanent Magic Resistance II.
+Is worn by Dark Sorcerers. Can be crafted by combining any leather armor with a Soul Ingot. Having the full armor set equipped grants permanent [Magic Resistance 2](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance).
 ## Soul Ingot Armor set
 ![soul_ingot_boots](https://user-images.githubusercontent.com/125290169/218565628-ba22bfac-d44d-4e38-87c1-7a83e8008c97.png)
 ![soul_ingot_chestplate](https://user-images.githubusercontent.com/125290169/218565629-51085fde-5e78-4241-b2c8-65262560a641.png)
