@@ -70,19 +70,16 @@ All the colors of light and dark pass through this orb. Throw it into the sky to
 ![crimson_ingot](https://user-images.githubusercontent.com/125290169/218573494-b3bfdac1-c4d1-4812-b6f2-452495cb0e88.png)
 
 Crafted by combining and smelting Withered Demon Hearts.
-## Essence of Eventide
-Dropped by the Frenzied Shade.
-## Essence of Luminescence
-Dropped by the Fallen Icon. 
+## Essence of Eventide & Essence of Luminescence
+![essence](https://cdn.discordapp.com/attachments/308627471656550411/1174807244274143232/image.png?ex=6568ef81&is=65567a81&hm=f1c17f0b5faec52bd83f368586a31d64ae6c131a2bd948613aa9cb83c3415bdc&)
+
+Essence of Eventide is dropped by the [Frenzied Shade](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-frenzied-shade). Essence of Luminescence is dropped by the [Fallen Icon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-fallen-icon). 
 
 ## Iron Skull
 ![skull](https://cdn.discordapp.com/attachments/918590726936363019/1174796214500339712/image.png?ex=6568e53c&is=6556703c&hm=c646aeb97572083645ce3fe5ceead7df12b3e30fa647fc567b24c08133e6afb1&)
 
-## Lord Souls
-![lord_soul_default](https://user-images.githubusercontent.com/125290169/218572248-ba341923-5ed5-41d8-9291-a068b74dd2cb.png)
 Used in the Old Moon Altar recipe.
 
-Lord Souls can be dropped by the bosses of this mod or from the vanilla minecraft bosses (Ender Dragon and Wither). Is often the main ingredient when crafting the legendary weapons this mod provides.
 ## Lost Soul
 ![lost_soul](https://user-images.githubusercontent.com/125290169/218572571-9a4dedd3-8da3-42c2-a932-9e849f92732e.png)
 ## Lunar Ring
@@ -104,7 +101,7 @@ Gathered by mining the ores.
 
 Crafted with Moonstone and a single piece of Verglas. Has better efficiency than Diamond, but Netherite is still superior. 
 ## Soul Ingots
-![soul_ingot](https://user-images.githubusercontent.com/125290169/218573687-d6de7cc8-6d6b-477f-a18b-bf3967ee7763.png)
+![soul_ingot](https://cdn.discordapp.com/attachments/308627471656550411/1174808523285217290/image.png?ex=6568f0b2&is=65567bb2&hm=49a1a7862c0905c14a966a1eebb90fb11e5cac83503ccae0c411f1fce3c66741&)
 ## Skofnung Stone
 ![skofnung_stone](https://cdn.discordapp.com/attachments/1153759174862307469/1174805070827749437/image.png?ex=6568ed7b&is=6556787b&hm=216281599e2efe51c8ce3b8270add18913adf1a0233d145fd48e3bc1f8ff2ae3&)
 
@@ -114,6 +111,10 @@ Using it will remove all bad effects and empower the Skofnung sword if in hand.
 
 Used by Gun items. Crafting with iron produces less bullets compared to crafting with Silver Ingots from any mod.
 ## Shard of Uncertainty
-Dropped by the Wither boss. Used to summon the Monarch of Chaos boss fight by right clicking the Blackstone Pedestal.
+![shard](https://cdn.discordapp.com/attachments/308627471656550411/1174809993967583232/image.png?ex=6568f211&is=65567d11&hm=c9c60a056b38467482bc4abbe1de8c6f0278c24b991c3a441c0044fcc7ea3b18&)
+
+Dropped by the Wither boss. Used to summon the [Monarch of Chaos](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-monarch-of-chaos) boss fight by right clicking the [Blackstone Pedestal](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#blackstone-pedestal) with it.
 ## Withered Demon Heart
-Used to summon the Decaying King if used on Blackstone Pedestal.
+![heart](https://cdn.discordapp.com/attachments/308627471656550411/1174809939093491882/image.png?ex=6568f204&is=65567d04&hm=4c04f0ad675a72f3698dd9fd6ea314e55c80f2f246f3538d936c7f935832a3c7&)
+
+Used to summon the [Decaying King](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-decaying-king) if used on [Blackstone Pedestal](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#blackstone-pedestal).
