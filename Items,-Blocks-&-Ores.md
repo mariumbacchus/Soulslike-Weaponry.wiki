@@ -8,6 +8,11 @@ Right clicking this block with the Shard of Uncertainty (which is dropped by the
 ## Crimson Obsidion
 ![crimson_obsidion](https://user-images.githubusercontent.com/125290169/218571601-54e2ee1e-0c67-4c96-994d-7e10a5df414c.png)
 
+## Chungus Monolith
+![monolith](https://cdn.discordapp.com/attachments/308627471656550411/1174799291483684884/image.png?ex=6568e819&is=65567319&hm=ee1159a65a2fcfaf5f2b58cfa33dd97d32f102f20785377cd3e6be70435793e2&)
+
+When placed in forests, enables [Moderately Sized Chungusus](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#moderately-sized-chungus) to spawn within 32 block radius.
+
 ## Moonstone Ore & Block of Moonstone
 ![moonstone_block](https://user-images.githubusercontent.com/125290169/218571502-3b48f5a0-386d-4449-a5ee-14e4230dd2c0.png)
 ![2022-06-09_19 20 05](https://user-images.githubusercontent.com/125290169/218571477-14b7dc2b-cac2-461d-a1f2-26aa1f216d32.png)
@@ -29,10 +34,12 @@ Can be turned on and off by right clicking the block with a Lost Soul in hand.
 ![soulfire_stain](https://user-images.githubusercontent.com/125290169/218570278-06e441b9-d8f2-41e7-bf49-0561cdedffc8.png)
 
 Has the same functionality as Magma blocks.
-## Verglas Ore
+## Verglas Ore & Verglas Block
 ![verglas_ore](https://user-images.githubusercontent.com/125290169/218570453-5752083c-1bc2-4532-ad8a-444b0dbac5e2.png)
+![verglas](https://cdn.discordapp.com/attachments/308627471656550411/1174798695707987998/image.png?ex=6568e78b&is=6556728b&hm=2e30db22dba6b8235a0c21d2bca96f7bd8d9e7434997c3ce445e75e304364b6e&)
 
 Verglas is a rare and delicate ore, said to contain the very essence of winter and spring. As of update 0.9.8.2, Verglas ore can be found anywhere between Y level 120 and -63 in very small amounts. For earlier version however, they can be found in mountain biomes only between Y level 100 and -60 and are just as rare as emeralds.
+
 ## Withered Grass, Dirt and Flowers
 Will apply Decay status effect to any entity that steps on it or collides with it.
 ### Hydrangea & Oleander
