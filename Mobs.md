@@ -12,7 +12,7 @@ Originally healing priests part of the Moonlight Champion's congregant, somethin
 
 # Moderately Sized Chungus
 ![chungus](https://user-images.githubusercontent.com/125290169/218552104-613b373c-b2f8-4e17-86fe-a407133f9562.png)
-Intended to be a joke creature, these fierce beings spawn in the forest at night. Do not be tricked by their appearance, as they move and attack ridiculously fast. Killing them makes them drop Chungus Emeralds, which can be crafted into a music disc.
+Intended to be a joke creature, these fierce beings spawn in the forest at night if within the 32 block range of a [Chungus Monolith](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#chungus-monolith). Do not be tricked by their appearance, as they move and attack ridiculously fast. Killing them makes them drop Chungus Emeralds, which can be crafted into a music disc.
 
 # Familiar Ghost
 ![familiar_ghost](https://user-images.githubusercontent.com/125290169/218552298-8ab5487c-fb83-4333-980a-9f437d85f422.png)
