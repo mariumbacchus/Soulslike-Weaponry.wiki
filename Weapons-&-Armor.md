@@ -1,4 +1,5 @@
 # Weapons
+The weapons have sometimes shared, but mostly unique abilities that are stated in the tooltip of the weapons.
 ## Bloodthirster
 ![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
 
