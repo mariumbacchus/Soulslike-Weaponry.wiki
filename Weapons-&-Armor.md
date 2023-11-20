@@ -12,7 +12,9 @@ A sword made out of [Demon Hearts](https://github.com/mariumbacchus/Soulslike-We
 ![bluemoon_greatsword](https://user-images.githubusercontent.com/125290169/218557256-c76325e4-69b1-4b57-a5b6-79c4527ea8b5.png)
 ![bluemoon_shortsword](https://user-images.githubusercontent.com/125290169/218557264-2e63b6ad-015e-40de-9229-2882be0c8832.png)
 
-A key ingredient in creating the Moonlight Greatsword/Shortsword. The greatsword has high damage, but lower attack speed compared to normal swords.
+A key ingredient in creating the Moonlight Greatsword/Shortsword. 
+- **Greatsword**: `Damage: 8` `Attack speed: 1.2`
+- **Shortsword**: `Damage: 7` `Attack speed: 1.6`
 
 ## Comet Spear
 ![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
