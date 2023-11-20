@@ -1,7 +1,11 @@
 # Weapons
 ## Bloodthirster
 ![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
-A sword made out of Demon Hearts, which can be dropped by the Withered Demons. Every hit restores health based on the attack damage bonus from Enchantments as long as the item is not on cooldown, and will grant a shield instead if the player already has max health. After healing from an attack, the item is put on cooldown.
+
+A sword made out of [Demon Hearts](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#crimson-ingots), which can be dropped by the Withered Demons.
+`Damage: 8` `Attack Speed: 1.6`
+- **Life Steal**: Heal `2 + ceil(damage_enchant_level / 2) = 5 at max level` if the item is not on cooldown, then set it on cooldown.
+- **Overheal**: At full health, gain Absorption `(1 if healing <= 0 else healing - 4) = 2 at max level` if the item is not on cooldown, then set it on cooldown.
 
 ## Bluemoon Greatsword/Shortsword
 ![bluemoon_greatsword](https://user-images.githubusercontent.com/125290169/218557256-c76325e4-69b1-4b57-a5b6-79c4527ea8b5.png)
