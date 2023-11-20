@@ -1,5 +1,7 @@
 # Weapons
-The weapons have sometimes shared, but mostly unique abilities that are stated in the tooltip of the weapons.
+The weapons have sometimes shared, but mostly unique abilities that are stated in the tooltip of the weapons. Many of their abilities, cooldowns and damage scale off of enchants the weapons have. Calculations under use certain variables with definition written here:
+- "damage_enchant_level" means the **_level_** of the damage applied, namely Sharpness, Smite and Bane of Arthropods
+- "bonus_enchant_damage" refers to the bonus damage applied by the damage enchants if the targets are of the right entity group, such as Smite against Undead, Bane of Arthropods against spiders etc. 
 ## Bloodthirster
 ![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
 
@@ -93,6 +95,14 @@ From the God of War series, this axe is crafted with Verglas, a rare and delicat
 ![lich_bane](https://user-images.githubusercontent.com/125290169/218562247-1bd3e986-4f38-4c5e-954a-605af8ff8472.png)
 
 Based on the purchasable weapon from League of Legends, this weapon has the ability Blazing Blade, an enhanced version of Fire Aspect. Additionally, each hit on a target will do bonus true magic damage based on the Fire Aspect level through armor, but only when the target is above 33% health.
+
+## Master Sword
+![master_sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/eddd17c6-a955-495a-b575-706aee5ec374)
+
+`Damage: 8` `Attack speed: 1.6`
+- **Skyward Strikes**: While at full health, use to fire moonlight projectiles that deal `11 + (bonus_enchant_damage * 0.7 if bonus > 7)`. 
+- **Righteous**: Does `2` increased damage against Undead.
+
 ## Mjölnir
 ![mjolnir](https://user-images.githubusercontent.com/125290169/218562514-378cbbfb-28ba-4536-84a5-b4c9c070a387.png)
 
