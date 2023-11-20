@@ -22,14 +22,16 @@ A key ingredient in creating the Moonlight Greatsword/Shortsword.
 ![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
 
 Based on the weapon of Pantheon from League of Legends. You can use it to throw comet spears at enemies. `Damage: 8` `Attack speed: 1.4`
-- **Grand Skyfall**: Use in off-hand to launch yourself in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shockwave with radius and damage based on distance fallen. `Radius: x / 5` `Damage: 10 + x / 5` where `x = fall_distance`
+- **Grand Skyfall**: Use in off-hand to launch yourself in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius and damage based on distance fallen. `Radius: x / 5` `Damage: 10 + x / 5` where `x = fall_distance`.
 - **Infinity**: Item is not lost when thrown.
 - **Mortal Will**: Throw spear damage is **doubled** against enemies with only `20%` health left.
 
 ## Crucible Sword
 ![crucible_sword](https://user-images.githubusercontent.com/125290169/231572856-bbfe1180-b68a-43e7-be16-6f09d5e662b8.png)
 
-Based on the weapon from the Doom franchise, this weapon gains insane amounts of attack damage for the first swing before going on cooldown.
+Based on the weapon from the Doom franchise. `Damage: 9` `Attack speed: 1.6`
+- **Raw Hell Energy**: When not on cooldown, the next attack deals `30` damage. After that, the weapon is set on cooldown for `300 - x * 20 ticks (= 15 - x seconds)` where `x = damage_enchant_level`.
+
 ## Darkin Blade
 ![darkin_blade](https://user-images.githubusercontent.com/125290169/218558285-8957c330-7770-432d-8332-5a3963c60892.png)
 
