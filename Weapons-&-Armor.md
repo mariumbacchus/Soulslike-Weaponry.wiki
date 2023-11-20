@@ -7,7 +7,7 @@ The weapons have sometimes shared, but mostly unique abilities that are stated i
 
 A sword made out of [Demon Hearts](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#crimson-ingots), which can be dropped by the Withered Demons.
 `Damage: 8` `Attack Speed: 1.6`
-- **Life Steal**: Heal `2 + ceil(damage_enchant_level / 2) = 5 at max level` if the item is not on cooldown, then set it on cooldown.
+- **Life Steal**: Heal `2 + ceil(x / 2) = 5 at max level` where `x = damage_enchant_level` if the item is not on cooldown, then set it on cooldown.
 - **Overheal**: At full health, gain Absorption `(1 if healing <= 0 else healing - 4) = 2 at max level` if the item is not on cooldown, then set it on cooldown.
 
 ## Bluemoon Greatsword/Shortsword
