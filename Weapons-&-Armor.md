@@ -1,7 +1,7 @@
 # Weapons
 The weapons have sometimes shared, but mostly unique abilities that are stated in the tooltip of the weapons. Many of their abilities, cooldowns and damage scale off of enchants the weapons have. Calculations under use certain variables with definition written here:
 - "damage_enchant_level" means the **_level_** of the damage applied, namely Sharpness, Smite and Bane of Arthropods
-- "bonus_enchant_damage" refers to the bonus damage applied by the damage enchants if the targets are of the right entity group, such as Smite against Undead, Bane of Arthropods against spiders etc. 
+- "bonus_enchant_damage" refers to the bonus damage applied by the damage enchants if the targets are of the right entity group, such as Smite against Undead, Bane of Arthropods against spiders etc. This leads to bigger numbers up to 12 compared to "damage_enchant_level" which is max 5.
 ## Bloodthirster
 ![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
 
@@ -43,11 +43,18 @@ Based on the weapon used by Aatrox from League of Legends. `Damage: 11` `Attack 
 ## Darkin Scythe
 ![darkin_scythe](https://user-images.githubusercontent.com/125290169/231573207-18f7d3a1-737a-44c6-ba00-9cde5c09b635.png)
 
-The Darkin Scythe is a soul harvesting scythe that distinguishes the slain mobs between hostile, ranged and non-hostile. Hostile mobs count as Red souls, while ranged or non-hostile mobs count as Blue souls. When reaching the max amount of souls, this weapon transforms into either the prime Darkin Scythe or the Shadow Assasin Scythe. Additionally, the new scythe has the ability Umbral Tresspass, enabling the user to possess the target, entering a state in which the user cannot be harmed. Upon dismount, the target takes damage based on which scythe was used.
+Based on the weapon wielded by Kayn from League of Legends. `Damage: 9` `Attack speed: 1`
+- **Inner Conflict**: Killing mobs harvests their souls, distinguishing between **Blue** and **Red** souls based on whether the mob was passive, wielding a ranged weapon, or whether the mob was a hostile monster. Each number of souls increases the damage of the weapon, to a max of `12`. When reaching max number of souls and bonus damage, the item transforms based on the dominant soul type. Enchants will carry over to the transforming weapon.
+     - Dominant soul type **Red** turns into the Darkin Scythe (prime)
+     - Dominant soul type **Blue** turns into the Shadow Assassin Scythe
 
-The prime Darkin Scythe has the Omnivamp ability, just like the Darkin Blade, healing the user post hit from normal attacks and abilities as long as the weapon is not on cooldown. Additionally, the damage on Umbral Tresspass scales off of the targets max health.
+## Darkin Scythe (prime)
+![prime](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/c9dd35de-3c6c-4a75-911e-963c9366f2bb)
 
-The Shadow Assassin Scythe has the Shadow Step ability, gaining bonus attack damage and movement speed post hit for a few seconds. The damage on Umbral Tresspass is flat, but increased.
+Based on the transformed weapon wielded by Rhaast from League of Legends. `Damage: 12` `Attack speed: 1`
+- **Omnivamp**: Heal `2 + ceil(x / 2) = 5 at max level` post hit, or `y * 0.25` from abilities if the item is not on cooldown, where `x = damage_enchant_level` and `y = ability_damage`, then set it on cooldown.
+- **Umbral trespass**: Use while in combat with another entity to enter the target's soul, becoming invisible and untargetable for `80 ticks (= 4 seconds)` before dismounting. On dismount, the target is dealt `20 + bonus_enchant_damage + x`, where `x = 10% off of targets max health`. **Omnivamp** will make you heal off of the damage.
+
 ## Dawnbreaker
 ![dawnbreaker_smith](https://user-images.githubusercontent.com/125290169/218559458-f11f0e5d-4d23-4b2f-bb58-9decf32c1804.png)
 
