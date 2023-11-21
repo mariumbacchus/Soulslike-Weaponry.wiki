@@ -46,7 +46,7 @@ Based on the weapon used by Aatrox from League of Legends. `Damage: 11` `Attack 
 Based on the weapon wielded by Kayn from League of Legends. `Damage: 9` `Attack speed: 1`
 - **Inner Conflict**: Killing mobs harvests their souls, distinguishing between **Blue** and **Red** souls based on whether the mob was passive, wielding a ranged weapon, or whether the mob was a hostile monster. Each number of souls increases the damage of the weapon, to a max of `12`. When reaching max number of souls and bonus damage, the item transforms based on the dominant soul type. Enchants will carry over to the transforming weapon.
      - Dominant soul type **Red** turns into the [Darkin Scythe (prime)](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#darkin-scythe-prime)
-     - Dominant soul type **Blue** turns into the [Shadow Assassin Scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-%26-Armor/_edit#shadow-assassin-scythe)
+     - Dominant soul type **Blue** turns into the [Shadow Assassin Scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#shadow-assassin-scythe)
 
 ## Darkin Scythe (prime)
 ![prime](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/c9dd35de-3c6c-4a75-911e-963c9366f2bb)
