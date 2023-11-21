@@ -4,7 +4,7 @@ Reduces cooldown on Gun Items.
 ## Posture Breaker (Visceral)
 Enhances Gun Items. Increases the amount of Posture Loss applied by Silver Bullets and Cannonballs.
 ## Stagger
-Affects Swords. Each level increases the Posture Loss applied post hit on the target, doubled if the item is Ultra Heavy (i.e Darkin Blade, Featherlight etc.).
+Affects Swords. Each level increases the Posture Loss applied post hit on the target by `5`, doubled if the item is Ultra Heavy (i.e Darkin Blade, Featherlight etc.).
 # Effects
 ![pixil-frame-0 (1)](https://cdn.discordapp.com/attachments/918590726936363019/1174382664162213908/pixil-frame-0_4.png?ex=65676416&is=6554ef16&hm=4bd49c2a1fd08e0e050d2b0624ae00867eb056a5dfd690ac60dbd92e6ed4ca4b&)
 ## Bloodthirsty
