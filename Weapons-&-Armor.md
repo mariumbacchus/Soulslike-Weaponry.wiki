@@ -5,7 +5,7 @@ The weapons have sometimes shared, but mostly unique abilities that are stated i
 ## Bloodthirster
 ![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
 
-A sword made out of [Demon Hearts](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#crimson-ingots), which can be dropped by the Withered Demons.
+Based on the weapon from League of Legends, it is a sword made out of [Demon Hearts](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#crimson-ingots), which can be dropped by the [Withered Demons](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#withered-demon).
 `Damage: 8` `Attack Speed: 1.6`
 - **Life Steal**: Heal `2 + ceil(x / 2) = 5 at max level` where `x = damage_enchant_level` if the item is not on cooldown, then set it on cooldown.
 - **Overheal**: At full health, gain Absorption `(1 if healing <= 0 else healing - 4) = 2 at max level` if the item is not on cooldown, then set it on cooldown.
@@ -14,7 +14,7 @@ A sword made out of [Demon Hearts](https://github.com/mariumbacchus/Soulslike-We
 ![bluemoon_greatsword](https://user-images.githubusercontent.com/125290169/218557256-c76325e4-69b1-4b57-a5b6-79c4527ea8b5.png)
 ![bluemoon_shortsword](https://user-images.githubusercontent.com/125290169/218557264-2e63b6ad-015e-40de-9229-2882be0c8832.png)
 
-A key ingredient in creating the Moonlight Greatsword/Shortsword. 
+Based on the weapon from Dark Souls 2. It is a key ingredient in creating the Moonlight Greatsword/Shortsword. 
 - **Greatsword**: `Damage: 8` `Attack speed: 1.2`
 - **Shortsword**: `Damage: 7` `Attack speed: 1.6`
 
@@ -22,7 +22,7 @@ A key ingredient in creating the Moonlight Greatsword/Shortsword.
 ![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
 
 Based on the weapon of Pantheon from League of Legends. You can use it to throw comet spears at enemies. `Damage: 8` `Attack speed: 1.4`
-- **Grand Skyfall**: Use in off-hand to launch yourself in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius and damage based on distance fallen. `Radius: x / 5` `Damage: 10 + x / 5` where `x = fall_distance`.
+- **Grand Skyfall**: Use in off-hand to fly far in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius, knockup and damage based on distance fallen. `Radius: x / 5` `Knockup: x / 35` `Damage: 10 + x / 5` where `x = fall_distance`.
 - **Infinity**: Item is not lost when thrown.
 - **Mortal Will**: Throw spear damage is **doubled** against enemies with only `20%` health left.
 
@@ -35,7 +35,11 @@ Based on the weapon from the Doom franchise. `Damage: 9` `Attack speed: 1.6`
 ## Darkin Blade
 ![darkin_blade](https://user-images.githubusercontent.com/125290169/218558285-8957c330-7770-432d-8332-5a3963c60892.png)
 
-Just like the Bloodthirster, The Darkin Blade heals the player post hit based on attack damage enchant level, as long as the item is not on cooldown. Being a heavy greatsword, this has low attack speed, but very high damage, and if the user has Strength, they will be rewarded with a Haste buff each attack. Charging this blade by right clicking can make the user leap into the air and slam the ground, gaining Calculated Fall (an effect that negates all fall damage once before being removed), damaging and knocking up all targets around the user with the radius, damage and knockup scaling off of distance the user fell, just like the Comet Spear ability. Additionally, the user will be healing an amount based on number of targets hit. Right clicking fast will slam the ground without the leap, but will give a longer cooldown.
+Based on the weapon used by Aatrox from League of Legends.
+- **Omnivamp**: Heal `2 + ceil(x / 2) = 5 at max level` post hit, or `1 + ceil(x / 2)` from abilities if the item is not on cooldown, where `x = damage_enchant_level`, then set it on cooldown.
+- **Sword Decimation**: Use to launch yourself in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius, knockup and damage based on distance fallen. `Radius: 3 + 1.75 * x / 10` `Knockup: x / 25` `Damage: 12 + x / 5` where `x = fall_distance`. You can fast right click to quickly smash the ground. **Omnivamp** will make you heal from the damage.
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+
 ## Darkin Scythe
 ![darkin_scythe](https://user-images.githubusercontent.com/125290169/231573207-18f7d3a1-737a-44c6-ba00-9cde5c09b635.png)
 
