@@ -35,7 +35,7 @@ Based on the weapon from the Doom franchise. `Damage: 9` `Attack speed: 1.6`
 ## Darkin Blade
 ![darkin_blade](https://user-images.githubusercontent.com/125290169/218558285-8957c330-7770-432d-8332-5a3963c60892.png)
 
-Based on the weapon used by Aatrox from League of Legends.
+Based on the weapon used by Aatrox from League of Legends. `Damage: 11` `Attack speed: 1`
 - **Omnivamp**: Heal `2 + ceil(x / 2) = 5 at max level` post hit, or `1 + ceil(x / 2)` from abilities if the item is not on cooldown, where `x = damage_enchant_level`, then set it on cooldown.
 - **Sword Decimation**: Use to launch yourself in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius, knockup and damage based on distance fallen. `Radius: 3 + 1.75 * x / 10` `Knockup: x / 25` `Damage: 12 + x / 5` where `x = fall_distance`. You can fast right click to quickly smash the ground. **Omnivamp** will make you heal from the damage.
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
