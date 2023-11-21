@@ -1,6 +1,6 @@
 # Withered Demon
 ![withered_demon](https://user-images.githubusercontent.com/125290169/218551072-a84b2772-e4e1-4f1b-a6d0-a05feecc8c2e.png)
-The Withered Demon, is a slow, but hard hitting creature, with every attack knocking up the target, just like an Iron Golem. The attack is dodge-able, as he needs to charge up his hit. It is a mere mindless hollow, compared to it's former glory days, it only knows hatred for the unknown, and especially the Withers. It spawns naturally in the crimson forest in the nether. Killing it will make it drop the demon heart, an item that can eventually be crafted into the Bloodthirster with enough ingredients.
+The Withered Demon, is a slow, but hard hitting creature, with every attack knocking up the target, just like an Iron Golem. The attack is dodge-able, as he needs to charge up his hit. It is a mere mindless hollow, compared to it's former glory days, it only knows hatred for the unknown, and especially the Withers. It spawns in the nether on Crimson Nylium blocks, therefore naturally spawning in the crimson forest. Killing it will make it drop the demon Heart, an item that can eventually be crafted into the Bloodthirster with enough ingredients.
 
 # Remnant
 ![remnant](https://user-images.githubusercontent.com/125290169/218551346-337476c2-8d0d-48b7-a436-ff2166e4304b.png)
