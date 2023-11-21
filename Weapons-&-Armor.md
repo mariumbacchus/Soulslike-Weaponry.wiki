@@ -58,7 +58,10 @@ Based on the transformed weapon wielded by Rhaast from League of Legends. Can be
 ## Dawnbreaker
 ![dawnbreaker_smith](https://user-images.githubusercontent.com/125290169/218559458-f11f0e5d-4d23-4b2f-bb58-9decf32c1804.png)
 
-A weapon from Skyrim. This sword has the Blazing Blade ability, which is an enhanced version of Fire Aspect. Additionally, it has the ability Meridia's Retribution. When attacking an undead, the status effect Retribution will be afflicted, with each hit increasing the level. If the target dies, there is a chance (based on the effect level) that the target detonates an explosion. This explosion damages, fears and sets all nearby undead on fire.
+Based on the weapon from Skyrim. `Damage: 8` `Attack speed: 1.6`
+- **Meridia's Retribution**: Killing _Undead_ has `x + 1 - 0.75^y` chance off of causing cause an explosion where `x = config chance addition` and `y = amplifier value of the effect` [Retribution](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#retribution) that damages, applies [Fear](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#fear) and sets nearby _Undead_ on fire. `Damage: 10 + 5 * z` where `z = fire_aspect_enchant_level`.
+- **Blazing Blade**: Empowered version of Fire Aspect. Set targets on fire post hit for `4 + 3 * fire_aspect_enchant_level seconds`.
+
 ## Dragonslayer Swordspear
 ![dragonslayer_swordspear](https://user-images.githubusercontent.com/125290169/218559531-c82e2f5f-bf83-4788-a7b4-7dc27c207401.png)
 
