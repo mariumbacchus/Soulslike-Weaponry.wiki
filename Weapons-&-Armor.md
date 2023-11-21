@@ -60,7 +60,7 @@ Based on the transformed weapon wielded by Rhaast from League of Legends. Can be
 
 Based on the weapon from Skyrim. `Damage: 8` `Attack speed: 1.6`
 - **Meridia's Retribution**: Killing _Undead_ has `x + 1 - 0.75^y` chance off of causing cause an explosion where `x = config chance addition` and `y = amplifier value of the effect` [Retribution](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#retribution) that damages, applies [Fear](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#fear) and sets nearby _Undead_ on fire. `Damage: 10 + 5 * z` where `z = fire_aspect_enchant_level`.
-- **Blazing Blade**: Empowered version of Fire Aspect. Set targets on fire post hit for `4 + 3 * fire_aspect_enchant_level seconds`.
+- **Blazing Blade**: Empowered version of Fire Aspect. Set targets on fire post hit for `4 + 3 * x` seconds where `x = fire_aspect_enchant_level`.
 
 ## Dragonslayer Swordspear
 ![dragonslayer_swordspear](https://user-images.githubusercontent.com/125290169/218559531-c82e2f5f-bf83-4788-a7b4-7dc27c207401.png)
