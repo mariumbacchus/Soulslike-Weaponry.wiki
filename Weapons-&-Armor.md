@@ -45,8 +45,8 @@ Based on the weapon used by Aatrox from League of Legends. `Damage: 11` `Attack 
 
 Based on the weapon wielded by Kayn from League of Legends. `Damage: 9` `Attack speed: 1`
 - **Inner Conflict**: Killing mobs harvests their souls, distinguishing between **Blue** and **Red** souls based on whether the mob was passive, wielding a ranged weapon, or whether the mob was a hostile monster. Each number of souls increases the damage of the weapon, to a max of `12`. When reaching max number of souls and bonus damage, the item transforms based on the dominant soul type. Enchants will carry over to the transforming weapon.
-     - Dominant soul type **Red** turns into the Darkin Scythe (prime)
-     - Dominant soul type **Blue** turns into the Shadow Assassin Scythe
+     - Dominant soul type **Red** turns into the [Darkin Scythe (prime)](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#darkin-scythe-prime)
+     - Dominant soul type **Blue** turns into the [Shadow Assassin Scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-%26-Armor/_edit#shadow-assassin-scythe)
 
 ## Darkin Scythe (prime)
 ![prime](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/c9dd35de-3c6c-4a75-911e-963c9366f2bb)
@@ -139,6 +139,14 @@ Based on the weapon wielded by Mordekaiser from League of Legends, this huge mac
 ![pure_greatsword](https://user-images.githubusercontent.com/125290169/218563326-f149f09b-c07a-456c-862d-40905a440f31.png)
 
 Can be crafted with any Moonlight Sword and the Essence of Luminescence. Will shoot 3 projectiles instead of 1 when charged fully.
+
+## Shadow Assassin Scythe
+![scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6e2e17ff-a347-4947-87bc-f36abf6ab84a)
+
+Based on the transformed weapon wielded by shadow assassin Kayn from League of Legends. `Damage: 12` `Attack speed: 1`
+- **Shadow Step**: For the first `3 seconds` in combat, gain `2 attack damage` and Speed with amplifier `floor(damage_enchant_level / 2)` (amplifier 0 means Speed 1) post hit.
+- **Umbral trespass**: Use while in combat with another entity to enter the target's soul, becoming invisible and untargetable for `120 ticks (= 6 seconds)` before dismounting. On dismount, the target is dealt `40 + bonus_enchant_damage`.
+
 ## Skofnung
 ![skofnung](https://user-images.githubusercontent.com/125290169/218563396-c8e2d6c0-26d8-4341-b445-e2833c6a2ceb.png)
 
