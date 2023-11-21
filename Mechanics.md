@@ -13,4 +13,4 @@ Trick weapons, based on the weapons from Bloodborne, when held can transform int
 Gun items, based on the weapons from Bloodborne, use [Silver Bullets](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#silver-bullets) to shoot projectiles that apply Posture Loss, based on the weapon used.
 
 ## Ultra Heavy Weapons
-Certain weapons have this perk. These types of weapons apply more Posture Loss and can grant the user Haste if it has Strength effect post hit.
+Certain weapons have this perk. These types of weapons apply `double` the Posture Loss and can grant the user Haste if it has Strength effect post hit.
