@@ -1,6 +1,6 @@
 Map of the boss progression:
 
-![map_big](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/9f5b0754-a8a3-45ea-82e4-6babaf2bd08d)
+![map_big](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/24af36e2-066e-4225-a7ff-3959a995475f)
 
 # The Decaying King
 ![2022-06-08_18 17 28](https://user-images.githubusercontent.com/125290169/218537780-26f44af4-8e53-439e-a563-30620d84ee64.png)
