@@ -160,7 +160,14 @@ Based on the weapon wielded by Link from the Legend of Zelda franchise. `Damage:
 ## Mjölnir
 ![mjolnir](https://user-images.githubusercontent.com/125290169/218562514-378cbbfb-28ba-4536-84a5-b4c9c070a387.png)
 
-As the legendary hammer wielded by the god thunder, it will grant the user the ability to summon lightning and fly (at times). When used, it can be thrown at a target and summon lightning on it. If crouching while using, it will smash the ground, summoning a circle of lightning right after. If used in off hand, it will riptide the user in that direction, but this will set the weapon on cooldown as well. When it is raining, however, the weapon becomes empowered, increasing attack damage, lightning strikes when thrown on foes, and riptiding will no longer put the weapon on cooldown. It is said to be an immovable object, only the worthy may pick it up. Make sure not to make Mjölnir and Leviathan Axe collide, unless you want to see what really happens when an unstoppable force meets and immovable object.
+Based on the legendary hammer from Norse Mythology. Can be thrown like a trident at mobs. `Damage: 9` `Attack speed: 1.2`
+- **Lightning Call**: Use while sneaking to smash the ground, damaging nearby mobs, while summoning lightning in a circle round that spreads out 3 times. `Damage: 8 + 2 * bonus_enchant_damage`
+- **Divine Instrument**: When thrown at an entity, summon lightning on them if the skies are clear.
+- **Returning**: Returns to the owner after thrown.
+- **Off-hand Flight**: Use in off-hand to Riptide into the skies.
+- **Weatherborn**: This weapons is empowered when it's raining. `**Off-hand Flight** cooldown: 300 -> 0 (ticks)` `Attack damage: 9 -> 11`
+- _Immovable Object: Throwing the hammer at the Leviathan Axe will cause a massive explosion._
+
 ## Moonlight Greatsword
 ![moonlight_greatsword](https://user-images.githubusercontent.com/125290169/218562748-4a3a612e-5f9f-4264-b25d-79964432992c.png)
 
