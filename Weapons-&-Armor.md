@@ -138,7 +138,13 @@ Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
 ## Leviathan Axe
 ![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
 
-From the God of War series, this axe is crafted with Verglas, a rare and delicate ore said to contain the essence of winter and spring. It freezes enemies post hit with a new status effect called Permafrost, freezing them as if they were stuck in powdered snow, but when entities affected by Permafrost die, they explode in an ice explosion that freezes and damages all entities close to the explosion. The axe can also be thrown, detonating in a similar explosion where it lands. As of version 0.9.8.2, the axe will return to the player, but for earlier versions, the axe is not consumed when thrown, only put on cooldown based on the sharpness level it has. It is a hard-hitting weapon, but instead of using it for violence, you may only choose to chop down trees with it if you desire. It is an axe, after all. It is also said to have an unstoppable force when thrown, so make sure not to make Mjölnir and Leviathan Axe collide, unless you want to see what really happens when an unstoppable force meets and immovable object.
+From the God of War series. Can be thrown like a trident at mobs. `Damage: 10` `Attack speed: 1.2`
+- **Frost Runes**: Apply [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) post hit. `effect_level = floor(bonus_enchant_damage)`
+- **Icicle Explosion**: Entities that die with [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) damage and spread it to nearby entities. `Damage: (effect_level + 1) * 1.5)`
+- **Heavy Throw**: Throw the axe to [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) mobs hit. `Damage: 7 + bonus_enchant_damage`
+- **Returning**: Returns to the owner after thrown.
+- _Unstoppable Force: Throwing the axe at Mjölnir will cause a massive explosion._
+
 ## Lich Bane
 ![lich_bane](https://user-images.githubusercontent.com/125290169/218562247-1bd3e986-4f38-4c5e-954a-605af8ff8472.png)
 
@@ -147,7 +153,7 @@ Based on the purchasable weapon from League of Legends, this weapon has the abil
 ## Master Sword
 ![master_sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/eddd17c6-a955-495a-b575-706aee5ec374)
 
-`Damage: 8` `Attack speed: 1.6`
+Based on the weapon wielded by Link from the Legend of Zelda franchise. `Damage: 8` `Attack speed: 1.6`
 - **Skyward Strikes**: While at full health, use to fire moonlight projectiles that deal `11 + (bonus_enchant_damage * 0.7 if bonus > 7)`. 
 - **Righteous**: Does `2` increased damage against Undead.
 
