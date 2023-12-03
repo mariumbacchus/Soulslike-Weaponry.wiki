@@ -115,16 +115,25 @@ Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.
 ## Galeforce
 ![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
 
-Based on the purchasable item from League of Legends, this bow shoots enhanced projectiles and grants a Speed boost every time an arrow is shot. If the bow is fully charged in off-hand, the user will also dash forwards.
+Based on the bow from League of Legends.
+- **Cloudburst**:
+    - Gain Speed after firing.
+    - Press ability keybind (LEFT_ALT by default) to dash a direction, firing an arrow directly at the player's last attacked target. If there is no target, shoot straight forward instead. The damage of the arrow is boosted up to `100%` based on the `missing health` of the target hit.
 
 ## Guinsoo's Rageblade
 ![rageblade](https://user-images.githubusercontent.com/125290169/218561041-8ab18a4b-6ba0-4a44-91ee-f7ad4d163ff2.png)
 
-From the game League of Legends, this weapons grants the user stacking Haste for each hit, with the Haste cap increasing based on Sweeping Edge level. Additionally, being on fire while hitting with this blade grants Strength.
+Based on the item from League of Legends. `Damage: 7` `Attack speed: 1.6`
+- **Fury**: Gain progressively more Haste post hit.
+- **You're Mine**: Max Haste effect level is increased by the level of sweeping edge enchant. `max = 3 + sweeping_level`
+- **My Only Chance**: Gain Strength 3 when on fire post hit.
+
 ## Heap of Raw Iron (Guts' Sword)
 ![guts_sword](https://user-images.githubusercontent.com/125290169/218561151-a7e98d59-3412-4af7-9044-23c6495c3842.png)
 
-Based on the legendary greatsword from Berserk, this weapon hits hard, but has low attack speed. Using it grants both Strength and Bloodthirsty status effect for a few seconds, damaging the user each second, while making all hits heal the player, just like the Bloodthirster item. Just like the other greatswords, if the user has Strength (which he will get if he uses the right click charge), he will be rewarded with a Haste buff post hit.
+Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
+- **Rage**: Press ability keybind (LEFT_ALT by default) to gain [Bloodthirsty](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#bloodthirsty) effect.
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
 
 ## Leviathan Axe
 ![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
