@@ -75,12 +75,14 @@ Based on the weapon from Dark Souls III. Can be used like a trident to be thrown
 ## Dragon Staff
 ![dragon_staff](https://user-images.githubusercontent.com/125290169/218559878-483ae10c-3939-406c-81a5-b01462ca70a8.png)
 
-Using this item will shoot out a dragon fireball, creating a purple cloud that affects all entities with the Purified Mist status effect, healing all players in the mist while damaging all other mobs. If used while crouching, it will spew out a concentrated mist, damaging and affecting all mobs hit with Purified Mist status effect.
+- **Purified Mist**: Shoot a projectile that summons a purified dragon mist, affecting all targets inside with [Purified Mist](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#purified-mist), healing players and damaging other entities.
+- **Vigorous Fog**: Using while crouching concentrates the mist, spraying out the mist, damaging and applying entities with [Purified Mist](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#purified-mist) effect. `Damage each tick: 2`
 
 ## Draugr
 ![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
-Draugr is a weapon that can only be unsheathed during nighttime, meaning it will have only 1 attack damage, during the day, and 10 during the night.
+- **Night Stalker**: Have low damage during the day, but gain massive damage during the night. `Damage increase: 1 -> 10` 
+
 ## Draupnir Spear
 ![draupnir_spear](https://user-images.githubusercontent.com/125290169/231582484-3eeb9430-05c9-4b2a-800b-cf3c4ca6a27f.png)
 
