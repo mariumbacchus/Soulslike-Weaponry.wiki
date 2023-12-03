@@ -148,12 +148,14 @@ From the God of War series. Can be thrown like a trident at mobs. `Damage: 10` `
 ## Lich Bane
 ![lich_bane](https://user-images.githubusercontent.com/125290169/218562247-1bd3e986-4f38-4c5e-954a-605af8ff8472.png)
 
-Based on the purchasable weapon from League of Legends, this weapon has the ability Blazing Blade, an enhanced version of Fire Aspect. Additionally, each hit on a target will do bonus true magic damage based on the Fire Aspect level through armor, but only when the target is above 33% health.
+Based on the item from League of Legends. `Damage: 7` `Attack speed: 1.6`
+- **Spellblade**: While the target has over `33%` health, deal bonus magic damage each hit. `bonus_damage = 2 + fire_aspect_enchant_level`
+- **Blazing Blade**: Empowered version of Fire Aspect. Set targets on fire post hit for `4 + 3 * x` seconds where `x = fire_aspect_enchant_level`.
 
 ## Master Sword
 ![master_sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/eddd17c6-a955-495a-b575-706aee5ec374)
 
-Based on the weapon wielded by Link from the Legend of Zelda franchise. `Damage: 8` `Attack speed: 1.6`
+Based on the weapon wielded by Link from the Legend of Zelda franchise. Made in the smithing table. `Damage: 8` `Attack speed: 1.6`
 - **Skyward Strikes**: While at full health, use to fire moonlight projectiles that deal `11 + (bonus_enchant_damage * 0.7 if bonus > 7)`. 
 - **Righteous**: Does `2` increased damage against Undead.
 
