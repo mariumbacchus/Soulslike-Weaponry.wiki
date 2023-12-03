@@ -100,13 +100,17 @@ From the God of War series. Can be used like a trident to be thrown at mobs. `Da
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
 
 ## Forlorn Scythe
-![forlorn_scythe_and_armor](https://user-images.githubusercontent.com/125290169/218560103-cd968444-16fa-478e-9e7e-5ddd9c51e80b.png)
+![forlorn_scythe](https://cdn.discordapp.com/attachments/1108142234202800139/1180989926930661406/image.png?ex=657f6d94&is=656cf894&hm=bf7c72960a706a1d0a5a477448366f1393daf229fb56adbbd17fe7213e0918d2&)
 
-The Forlorn Scythe and the Forlorn armor set is wielded by the Forlorn. It can only be acquired by killing them and hoping lady luck is on your side. As of version 0.9.8.2, the Forlorn Scythe has a few abilites at it's side. Just like Soul Reaper, it can harvest the souls of the mobs killed with this in hand, adding 1 to a counter on the tooltip, and 50 if the target was a boss. You can use these souls to summon Wither Skulls, with every 3rd being a Charged one. When shooting a skull, the previous one will explode if it has not hit any entities yet. It can also collect the souls of your summons, ranging from Remnants to Soulmasses, by pressing V as the default key.
+Based on the weapon from Dark Souls II. Can only be dropped by killing [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn). `Damage: 11` `Attack speed: 1`
+- **Soul Trap**: Killing mobs harvests their soul. If you have summons nearby, press (V by default) to consume nearby summons to fill the weapon with their souls.
+- **Corrupted Release**: Use to release a Wither Skull with your harvested souls, with every 3rd shot being a charged skull. Use early to detonate the previous projectile before it hits targets.
+
 ## Freyr Sword
 ![freyr](https://user-images.githubusercontent.com/125290169/218560182-23c3ddc7-fc9c-4be6-af5c-497d5e725978.png)
 
-The Sword of Freyr is a legendary sword from Norse mythology that is said to be able to fight on it's own. By using it, it will be removed from your inventory, will bind itself to you and be summoned. It will stay by your side at all times, attacking all nearby hostile creatures. On either death, right clicking while it has no owner, or if the user presses the keybind to return the sword (R by default) it will despawn, and as of update 0.9.8.3, it will instantly appear in your inventory in your main hand if possible. If the inventory is full or in older versions, it will drop on the ground or on the player. Additionally, you can press (Z by default) keybind to set it to a stationary position. Only one sword may be summoned at a time, and by quitting the game, the connection between the user and the sword will be severed, therefore, it will stand there afk until someone picks it up.
+Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.6`
+- **Unburrowed Light**: Use to summon the **Sword of Freyr** to fight by your side. It will stay on your back and automatically attack nearby hostile creatures or mobs you target yourself, dealing the same damage as it would with enchants. Press keybind (R by default) or right click the sword to return it to your hand. Press keybind (Z by default) to switch between staying stationary in an area and follow you around. _Only one Freyr Sword may exist at a time. When you quit, the sword will stay on that position permanently until someone picks it up._
 
 ## Galeforce
 ![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
