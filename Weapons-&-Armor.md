@@ -65,7 +65,12 @@ Based on the weapon from Skyrim. `Damage: 8` `Attack speed: 1.6`
 ## Dragonslayer Swordspear
 ![dragonslayer_swordspear](https://user-images.githubusercontent.com/125290169/218559531-c82e2f5f-bf83-4788-a7b4-7dc27c207401.png)
 
-Based on the weapon from Dark Souls III, this weapon can be used like a trident to be thrown at mobs, summoning lightning on hit if they are under open sky, putting the item on cooldown afterwards. If the item is in off-hand, it will summon lightning on all nearby mobs (except tameable mobs), and if the mobs weren't under open sky, they will be damaged and knocked away by the ability Storm Stomp instead. Being a spear, it has high damage, but lower attack speed compared to normal swords.
+Based on the weapon from Dark Souls III. Can be used like a trident to be thrown at mobs.
+- **Lightning Call**: Use in off-hand to summon lightning on all non-tamable entities nearby if the skies are clear.
+- **Storm Stomp**: If the skies weren't clear during **Lightning Call**, knock targets away instead. `Damage: 6` `Knockback: 5`
+- **Infinity**: Item is not lost when thrown.
+- **Divine Instrument**: When thrown at an entity, summon lightning on them if the skies are clear.
+- **Weatherborn**: This weapons is empowered when it's raining. `Attack speed increase: 1.4 -> 1.8` `Attack damage increase: 8 -> 9`
 
 ## Dragon Staff
 ![dragon_staff](https://user-images.githubusercontent.com/125290169/218559878-483ae10c-3939-406c-81a5-b01462ca70a8.png)
