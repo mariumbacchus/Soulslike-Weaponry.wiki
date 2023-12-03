@@ -65,7 +65,7 @@ Based on the weapon from Skyrim. `Damage: 8` `Attack speed: 1.6`
 ## Dragonslayer Swordspear
 ![dragonslayer_swordspear](https://user-images.githubusercontent.com/125290169/218559531-c82e2f5f-bf83-4788-a7b4-7dc27c207401.png)
 
-Based on the weapon from Dark Souls III. Can be used like a trident to be thrown at mobs.
+Based on the weapon from Dark Souls III. Can be used like a trident to be thrown at mobs. `Damage: 8` `Attack speed: 1.4`
 - **Lightning Call**: Use in off-hand to summon lightning on all non-tamable entities nearby if the skies are clear.
 - **Storm Stomp**: If the skies weren't clear during **Lightning Call**, knock targets away instead. `Damage: 6` `Knockback: 5`
 - **Infinity**: Item is not lost when thrown.
@@ -75,22 +75,30 @@ Based on the weapon from Dark Souls III. Can be used like a trident to be thrown
 ## Dragon Staff
 ![dragon_staff](https://user-images.githubusercontent.com/125290169/218559878-483ae10c-3939-406c-81a5-b01462ca70a8.png)
 
+`Damage: 8` `Attack speed: 1.2`
 - **Purified Mist**: Shoot a projectile that summons a purified dragon mist, affecting all targets inside with [Purified Mist](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#purified-mist), healing players and damaging other entities.
 - **Vigorous Fog**: Using while crouching concentrates the mist, spraying out the mist, damaging and applying entities with [Purified Mist](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#purified-mist) effect. `Damage each tick: 2`
 
 ## Draugr
 ![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
+`Attack speed: 1.6`
 - **Night Stalker**: Have low damage during the day, but gain massive damage during the night. `Damage increase: 1 -> 10` 
 
 ## Draupnir Spear
 ![draupnir_spear](https://user-images.githubusercontent.com/125290169/231582484-3eeb9430-05c9-4b2a-800b-cf3c4ca6a27f.png)
 
-From the God of War series, this spear can be thrown infinitely. Upon the press of a keybind, all previous thrown Draupnir Spears will explode, with radius and power increasing based on damage enchant level. At a certain damage enchant level, all targets hit will also be weakened.
+From the God of War series. Can be used like a trident to be thrown at mobs. `Damage: 8` `Attack speed: 1.4`
+- **Infinity**: Item is not lost when thrown.
+- **Draupnir's Wail**: Press ability keybind (LEFT_ALT by default) to strike the ground, dealing `10 + bonus_enchant_damage` damage to nearby enemies and detonating all previously thrown Draupnir Spears with explosion `power = 1 + sharpness_level / 2.5`. At `power > 2`, affect entities hit with Weakness `floor(power - 2)`.
+
 ## Featherlight
 ![featherlight](https://user-images.githubusercontent.com/125290169/231571744-ff784e1b-238d-4c98-8d57-3640a921320a.png)
 
-Featherlight may be a large greatsword made with the hard material obsidian, but thanks to it's inscribed runes, it is naturally lighter while retaining the benefits of being a heavy greatsword, such as gaining Haste while having Strength effect.
+`Damage: 8` `Attack speed: 1.6`
+- **Delicate Dragonglass**: Inscribed runes makes the heavy weapon light, resulting in naturally high attack speed with the benefits of an [ultra heavy weapon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons).
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+
 ## Forlorn Scythe
 ![forlorn_scythe_and_armor](https://user-images.githubusercontent.com/125290169/218560103-cd968444-16fa-478e-9e7e-5ddd9c51e80b.png)
 
