@@ -153,7 +153,7 @@ Based on the item from League of Legends. `Damage: 7` `Attack speed: 1.6`
 - **Blazing Blade**: Empowered version of Fire Aspect. Set targets on fire post hit for `4 + 3 * x` seconds where `x = fire_aspect_enchant_level`.
 
 ## Master Sword
-![master_sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/eddd17c6-a955-495a-b575-706aee5ec374)
+![master_sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/99099e97-6c5f-4ca4-9a54-b79fcdf12b01)
 
 Based on the weapon wielded by Link from the Legend of Zelda franchise. Made in the smithing table. `Damage: 8` `Attack speed: 1.6`
 - **Skyward Strikes**: While at full health, use to fire moonlight projectiles that deal `11 + (bonus_enchant_damage * 0.7 if bonus > 7)`. 
