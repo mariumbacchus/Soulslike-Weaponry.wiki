@@ -187,11 +187,17 @@ Shortsword version of the Moonlight Greatsword. `Damage: 8` `Attack speed: 1.6`
 ## Nightfall
 ![nightfall](https://user-images.githubusercontent.com/125290169/218563124-d41dffc4-ca4a-4fed-b00d-6e9737ac3474.png)
 
-Based on the weapon wielded by Mordekaiser from League of Legends, this huge mace has the same effects like the ultra greatswords, having huge attack damage and slow attack speed, while granting Haste each hit if the user has Strength. Right clicking with this item while sneaking uses the ability Unbreakable, granting Absorbtion and Resistence for a period of time. Using the item fully charged in the main-hand will use the ability Obliterate, crushing all entities in the target area. Killing undead with this item also has a chance of summoning friendly Remnants that hunt other mobs with the player. It's just like having a pet wolf... if they were undead and stuff.
+Based on the weapon wielded by Mordekaiser from League of Legends. `Damage: 11` `Attack speed: 1`
+- **Children of the Grave**: Killing undead may raise a [Remnant](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#remnant) companion.
+- **Iron Stands Eternal**: Press ability keybind (LEFT_ALT by default) to gain Resistance 1 and Absorption 3.
+- **Obliterate**: Use to charge and shatter the ground ahead of you, damaging and knocking up entities hit. `Damage: 18 + 2 * bonus_enchant_damage` `Knockup: 0.5`
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+
 ## Pure Moonlight Greatsword
 ![pure_greatsword](https://user-images.githubusercontent.com/125290169/218563326-f149f09b-c07a-456c-862d-40905a440f31.png)
 
-Can be crafted with any Moonlight Sword and the Essence of Luminescence. Will shoot 3 projectiles instead of 1 when charged fully.
+Can be crafted with any Moonlight Sword and the [Essence of Luminescence](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Damage: 12` `Attack speed: 1.2`
+- **Moonlight**: Use to summon 3 split moonlight projectiles. `Damage: 9 + (bonus_enchant_damage * (0.7 if bonus > 5, else 1))`
 
 ## Shadow Assassin Scythe
 ![scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6e2e17ff-a347-4947-87bc-f36abf6ab84a)
