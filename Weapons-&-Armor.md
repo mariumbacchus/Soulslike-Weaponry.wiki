@@ -216,25 +216,85 @@ Based on the legendary blade from Norse mythology. `Damage: 8` `Attack speed: 1.
 ## Soul Reaper
 ![soul_reaper](https://user-images.githubusercontent.com/125290169/218563651-a9c0b2f8-1925-4357-b159-d60ec10b8609.png)
 
-The Soul Reaper is a scythe that the player dual wields. When killing any mob, it will harvest their souls, adding 1 to a counter on the tooltip, and 50 if the target was a boss. When using this item, it will summon a creature to your aid based on the amount of souls you've harvested. If you have 3 or more, it will summon a Familiar Ghost. If you have 10 or more, it will summon a Forlorn. At 30 souls or more, it will summon the abomination that is the Soulmass. It can also collect the souls of your summons, ranging from Remnants to Soulmasses, by pressing V as the default key. Summons can be right clicked to make them stationary on that position.
+`Damage: 11` `Attack speed: 1`
+- **Soul Trap**: Killing mobs harvests their soul. If you have summons nearby, press (V by default) to consume nearby summons to fill the weapon with their souls.
+- **Soul Release**: Use to summon a familiar with the strength based on the amount of harvested souls.
+    - 3 or less souls: Summon [Familiar Ghost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#familiar-ghost).
+    - 10 or less (or when sneaking): Summon a [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn) companion.
+    - 30 or above: Summon the [Soulmass](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#soulmass).
+
 ## Sting
 ![sting](https://user-images.githubusercontent.com/125290169/231569265-ae332cb6-92f5-41de-b49f-b50e7ca73224.png)
 
-Based on the sword from the Tolkien universe, Sting deals bonus damage against arthropods, as well as lighting up when enemies are nearby.
+Based on the sword from the Tolkien universe. `Damage: 6` `Attack speed: 1.6`
+- **Luminescence**: Lights up when hostiles are around.
+- **Spider's Bane**: Deal increased damage against Arthropods (spiders, silverfish etc.). `Damage increase: 6 -> 10 (4)`
+
 ## Translucent weapons
 ![translucent_glaive](https://user-images.githubusercontent.com/125290169/218567404-7cd5e679-e62c-428f-900e-2e8d46da2c30.png)
+
+`Damage: 7` `Attack speed: 1.4`
+
 ![translucent_greatsword](https://user-images.githubusercontent.com/125290169/218567410-ee416204-66b6-4c32-9770-624a9d4b175a.png)
+
+`Damage: 8` `Attack speed: 1.2`
+
 ![translucent_sword](https://user-images.githubusercontent.com/125290169/218567411-eeb839ab-6bfe-4b40-94da-76c490f1e8aa.png)
 
-Wielded by the Remnants.
+`Damage: 6` `Attack speed: 1.6`
+
+Wielded by the [Remnants](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#remnant).
+
 ## Whirligig Sawblade
 ![sawblade](https://user-images.githubusercontent.com/125290169/218563805-7ccf0e73-84d5-4c17-a1bd-739f807b0006.png)
 
-Based on the weapon from Bloodborne, using this weapon decimates mobs infront of the user and applies Bleed.
+Based on the weapon from Bloodborne. `Damage: 8` `Attack speed: 1.6`
+- **Rip and Tear**: Use to decimate mobs ahead, applying [Bleed](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#bleed) and dealing `5 + bonus_enchant_damage` each tick.
+
 ## Withered Wabbajack
 ![wabbajack](https://user-images.githubusercontent.com/125290169/218563871-b40cf086-95ed-4c57-9177-c918c42991d0.png)
 
-Based on the Wabbajack from Skyrim, this chaotic weapon fires a random projectile, ranging from fireballs to XP bottles, having a chance of spawning an enhanced Wither Skull with unique effects. These effects range from creating an explosion with power that is randomly large, dealing random damage, spawning random numbers of random mobs or lightning, granting random status effects at the targets or even random status effects to the user. Beware and try not get the Instant Damage status effects that lasts for 2 minutes... you'll die instantly... just as a warning. All the random effects also scale off of the Luck status effect the user currently has, reducing "bad" rolls and increasing "good" rolls by 20% with each amplifier level of Luck.
+Based on the Wabbajack from Skyrim. `Damage: 8` `Attack speed: 1.2`
+
+Use to fire random projectiles, occasionally shooting a wabbajack wither skull that has it's own unique effects. The variable `luck_factor = luck_effect_level * 2 + 2` (will turn negative when having Unluck effect) increases the chance for **Beneficial** rolls, reduces chance for **Bad** ones and does nothing to **Neutral** ones. Each value of `luck_factor` represents an increase/decrease in percentage (example: Luck effect level 2 -> `luck_factor = 4 (= 40%)`. 
+
+Random projectile list ranging from Beneficial, Neutral and Bad, with some using the variable `power = random between 0 and 6 + luck_factor`:
+- **Beneficial**: The custom Withered Wabbajack projectile
+- **Neutral**: 
+    - Purified Mist projectile (used by the Dragon Staff) with `radius = 2 + (random between 0 and 1) * luck_factor`
+    - Ghast Fireballs with random `power`
+    - Wither Skull
+- **Bad**: Arrows, Eggs, Ender Pearls, Experience Bottles, Small (Blaze) Fireballs, Snowballs
+
+List of effects the custom Withered Wabbajack projectile can do:
+
+On any collision with variable `power = (random between 0 and (10 + luck_factor)) + luck_factor`:
+- **Beneficial**:
+    - Summon `power` amounts of lightning
+    - Explode with random `power`
+- **Neutral**: None.
+- **Bad**:
+    - Summon `power` amounts of random entities
+        - **Beneficial**: Expirience orbs
+        - **Neutral**: Cow, Cod, Salmon, Tropical Fish, Wandering Trader, Chicken, Sheep, Drowned, Guardian
+        - **Bad**: Creeper, Zombie, Endermite, Bee, Pufferfish, Vex, Skeleton
+    - Summon `power` amounts of a specific random entity (same list as above)
+    - Summon `power * 2` amounts of Bats
+    - Apply Darkness effect on the user for 3 seconds
+    - Summon random particles
+- _Really Bad: 1% to summon 3 Wardens or 3 Withers_
+
+On entity hit with variables `power = (random between 0 and (75 + luck_factor * 5)) + luck_factor * 5`, `amplifier = (random between 0 and (3 + luck_factor)) + luck_factor / 2` and `duration = (random between 0 and (300 + luck_factor * 50)) + luck_factor * 50 (ticks)`:
+
+- 40% chance to deal `power` amounts of magic damage
+- 10% chance to remove the armor of the target hit or the user's with the `chance = (random between 0 and (20 + luck_factor)) + luck_factor`, with `chance > 10` removing the targets, while `chance < 10` removes user's
+- 30% chance to add effect to target
+- 20% chance to add effect to user
+
+List of effects with **Beneficial** aimed to be applied to the user with good luck and **Bad** aimed at the target:
+- **Beneficial**: Haste, Strength, Weakness, Speed, Regeneration, Resistance, Instant Health, Absorption
+- **Neutral**: Invisibility
+- **Bad**: Blindness, Wither, Glowing, Slowness, Slow Falling, Mining Fatigue, Instant Damage, Hunger, Poison, Nausea
 
 # Gun items
 Items based on the weapons from Bloodborne. Shoots silver bullets that have base damage based on the weapon used. Note that this is not the flat damage, as velocity contributes to increased damage.
