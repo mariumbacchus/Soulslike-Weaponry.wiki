@@ -156,7 +156,7 @@ Based on the item from League of Legends. `Damage: 7` `Attack speed: 1.6`
 ![master_sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/99099e97-6c5f-4ca4-9a54-b79fcdf12b01)
 
 Based on the weapon wielded by Link from the Legend of Zelda franchise. Made in the smithing table. `Damage: 8` `Attack speed: 1.6`
-- **Skyward Strikes**: While at full health, use to fire moonlight projectiles that deal `11 + (bonus_enchant_damage * 0.7 if bonus > 7)`. 
+- **Skyward Strikes**: While at full health, use to fire moonlight projectiles that deal `11 + (bonus_enchant_damage * (0.7 if bonus > 5, else 1))`. 
 - **Righteous**: Does `2` increased damage against Undead.
 
 ## Mjölnir
@@ -173,9 +173,16 @@ Based on the legendary hammer from Norse Mythology. Can be thrown like a trident
 ## Moonlight Greatsword
 ![moonlight_greatsword](https://user-images.githubusercontent.com/125290169/218562748-4a3a612e-5f9f-4264-b25d-79964432992c.png)
 
-Combining the Bluemoon Greatsword/Shortsword with any Lord Soul grants the legendary blades Moonlight Greatsword/Shortsword. Using the greatsword will charge the blade, then shoot out a strong moonlight projectile, while the shortsword will shoot out a smaller moonlight projectile each time the user attacks.
+Based on the iconic weapon From Software made into their games. `Damage: 9` `Attack speed: 1.2`
+- **Moonlight**: Use to shoot out moonlight projectiles. `Damage: 8 + (bonus_enchant_damage * (0.7 if bonus > 5, else 1))`
+
 ## Moonlight Shortsword
 ![moonlight_shortsword](https://user-images.githubusercontent.com/125290169/218562761-27e36d42-ac8e-4704-9bfa-70cd4c530c7c.png)
+
+Shortsword version of the Moonlight Greatsword. `Damage: 8` `Attack speed: 1.6`
+- **Moonlight**:
+    - Attack to summon small moonlight projectiles with low cooldown. `Damage: 3 + (bonus_enchant_damage * (0.7 if bonus > 5, else 1))`
+    - Attacking with [Lunar Herald](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#lunar-herald) effect increases firerate of the projectiles massively.
 
 ## Nightfall
 ![nightfall](https://user-images.githubusercontent.com/125290169/218563124-d41dffc4-ca4a-4fed-b00d-6e9737ac3474.png)
