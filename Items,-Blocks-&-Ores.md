@@ -102,10 +102,12 @@ Gathered by mining the ores.
 Crafted with Moonstone and a single piece of Verglas. Has better efficiency than Diamond, but Netherite is still superior. 
 ## Soul Ingots
 ![soul_ingot](https://cdn.discordapp.com/attachments/308627471656550411/1174808523285217290/image.png?ex=6568f0b2&is=65567bb2&hm=49a1a7862c0905c14a966a1eebb90fb11e5cac83503ccae0c411f1fce3c66741&)
+
 ## Skofnung Stone
-![skofnung_stone](https://cdn.discordapp.com/attachments/1153759174862307469/1174805070827749437/image.png?ex=6568ed7b&is=6556787b&hm=216281599e2efe51c8ce3b8270add18913adf1a0233d145fd48e3bc1f8ff2ae3&)
+![skofnung_stone](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/ca4b20f3-c4b1-4a2a-bdca-8685f0fcfbd7)
 
 Using it will remove all bad effects and empower the Skofnung sword if in hand.
+
 ## Silver Bullets
 ![silver_bullets](https://cdn.discordapp.com/attachments/308627471656550411/1174805884090716211/image.png?ex=6568ee3d&is=6556793d&hm=7352614db94ad69188612af42b38a0c7845417722cb91244223c153743f2c4aa&)
 
