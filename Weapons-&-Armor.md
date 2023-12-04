@@ -209,7 +209,10 @@ Based on the transformed weapon wielded by shadow assassin Kayn from League of L
 ## Skofnung
 ![skofnung](https://user-images.githubusercontent.com/125290169/218563396-c8e2d6c0-26d8-4341-b445-e2833c6a2ceb.png)
 
-Based on the legendary blade from Norse mythology, Skofnung is said to have supernatural sharpness. It will affect targets hit with Cursed Wounds, an effect that disables all healing for a given time. It is indeed sharp, but it seems a bit rusty... If you use the Skofnung Stone while Skofnung is in the other hand, it will empower it for the next 8 attacks, increasing attack damage and applying Bleed status effect on any target hit.
+Based on the legendary blade from Norse mythology. `Damage: 8` `Attack speed: 1.6`
+- **Thousand Cuts**: Mobs hit will be affected with the [Cursed Wounds](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#cursed-wounds), disabling all healing on the target for `100 + damage_enchant_level * 40` ticks.
+- **Supernatural Sharpness**: Use the [Skofnung Stone](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#skofnung-stone) while Skofnung is in hand to empower it for the next `8 hits`. While empowered, the sword also applies [Bleed](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#bleed) post hit for `80 ticks (4 seconds)`. `Damage increase: 8 -> 10`
+
 ## Soul Reaper
 ![soul_reaper](https://user-images.githubusercontent.com/125290169/218563651-a9c0b2f8-1925-4357-b159-d60ec10b8609.png)
 
