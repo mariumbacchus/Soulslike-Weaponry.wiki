@@ -335,7 +335,9 @@ Based on the unique weapons from Bloodborne, trickweapons are weapons that can t
 ## Kirkhammer
 ![kirkhammer](https://user-images.githubusercontent.com/125290169/231579122-705d236a-165a-44ac-b886-224a42c8e5d1.png)
 
-Kirkhammer is a heavy blunt weapon that can switch into the swift and light Silver Sword.
+Kirkhammer is a heavy blunt weapon that can switch into the swift and light Silver Sword. `Damage: 9` `Attack speed: 1`
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+
 ## Silver Sword
 The Silver Sword cannot be crafted, rather only switched to by other trickweapons. It has increased damage against undead.
 ## Ludwig's Holy Blade
