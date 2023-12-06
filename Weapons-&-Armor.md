@@ -263,8 +263,8 @@ Random projectile list ranging from Beneficial, Neutral and Bad, with some using
 - **Neutral**: 
     - Purified Mist projectile (used by the Dragon Staff) with `radius = 2 + (random between 0 and 1) * luck_factor`
     - Ghast Fireballs with random `power`
-    - Wither Skull
-- **Bad**: Arrows, Eggs, Ender Pearls, Experience Bottles, Small (Blaze) Fireballs, Snowballs
+    - Growing Fireball that grows over `duration = random between 10 and (100 + 20 * luck_factor)` with `radius_growth = (1 + random_float * 10 * luck_factor) / duration` with projectile `speed = (random between 25 and (300 + 20 * luck_factor)) / 100`
+- **Bad**: Arrows, Eggs, Ender Pearls, Experience Bottles, Small (Blaze) Fireballs, Snowballs, Wither Skull
 
 List of effects the custom Withered Wabbajack projectile can do:
 
@@ -276,8 +276,8 @@ On any collision with variable `power = (random between 0 and (10 + luck_factor)
 - **Bad**:
     - Summon `power` amounts of random entities
         - **Beneficial**: Expirience orbs
-        - **Neutral**: Cow, Cod, Salmon, Tropical Fish, Wandering Trader, Chicken, Sheep, Drowned, Guardian
-        - **Bad**: Creeper, Zombie, Endermite, Bee, Pufferfish, Vex, Skeleton
+        - **Neutral**: Cow, Cod, Salmon, Tropical Fish, Wandering Trader, Chicken, Sheep
+        - **Bad**: Creeper, Zombie, Endermite, Bee, Pufferfish, Vex, Skeleton, Drowned, Guardian
     - Summon `power` amounts of a specific random entity (same list as above)
     - Summon `power * 2` amounts of Bats
     - Apply Darkness effect on the user for 3 seconds
@@ -291,10 +291,7 @@ On entity hit with variables `power = (random between 0 and (75 + luck_factor * 
 - 30% chance to add effect to target
 - 20% chance to add effect to user
 
-List of effects with **Beneficial** aimed to be applied to the user with good luck and **Bad** aimed at the target:
-- **Beneficial**: Haste, Strength, Weakness, Speed, Regeneration, Resistance, Instant Health, Absorption
-- **Neutral**: Invisibility
-- **Bad**: Blindness, Wither, Glowing, Slowness, Slow Falling, Mining Fatigue, Instant Damage, Hunger, Poison, Nausea
+Effects include every single effect in the game, including from other mods. Their reduced/increased chances are based on whether they are beneficial, neutral or bad.
 
 # Gun items
 Items based on the weapons from Bloodborne. Shoots silver bullets that have base damage based on the weapon used. Note that this is not the flat damage, as velocity contributes to increased damage.
