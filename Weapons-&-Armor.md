@@ -284,14 +284,13 @@ On any collision with variable `power = (random between 0 and (10 + luck_factor)
     - Summon random particles
 - _Really Bad: 1% to summon 3 Wardens or 3 Withers_
 
-On entity hit with variables `power = (random between 0 and (75 + luck_factor * 5)) + luck_factor * 5`, `amplifier = (random between 0 and (3 + luck_factor)) + luck_factor / 2` and `duration = (random between 0 and (300 + luck_factor * 50)) + luck_factor * 50 (ticks)`:
-
-- 40% chance to deal `power` amounts of magic damage
+On entity hit:
+- 40% chance to deal `power = (random between 0 and (75 + luck_factor * 5)) + luck_factor * 5` amounts of magic damage
 - 10% chance to remove the armor of the target hit or the user's with the `chance = (random between 0 and (20 + luck_factor)) + luck_factor`, with `chance > 10` removing the targets, while `chance < 10` removes user's
 - 30% chance to add effect to target
 - 20% chance to add effect to user
 
-Effects include every single effect in the game, including from other mods. Their reduced/increased chances are based on whether they are beneficial, neutral or bad.
+Effects include every single effect in the game, including from other mods. Their reduced/increased chances are based on whether they are beneficial, neutral or bad. The effect level is equal to `amplifier = (random between 0 and (3 + luck_factor)) + luck_factor / 2` and the duration is equal to `duration = (random between 0 and (300 + luck_factor * 50)) + luck_factor * 50 (ticks)`.
 
 # Gun items
 Items based on the weapons from Bloodborne. Shoots silver bullets that have base damage based on the weapon used. Note that this is not the flat damage, as velocity contributes to increased damage.
