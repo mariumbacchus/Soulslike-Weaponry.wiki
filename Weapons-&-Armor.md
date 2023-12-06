@@ -263,7 +263,7 @@ Random projectile list ranging from Beneficial, Neutral and Bad, with some using
 - **Neutral**: 
     - Purified Mist projectile (used by the Dragon Staff) with `radius = 2 + (random between 0 and 1) * luck_factor`
     - Ghast Fireballs with random `power`
-    - Growing Fireball that grows over `duration = random between 10 and (100 + 20 * luck_factor)` with `radius_growth = (1 + random_float * 10 * luck_factor) / duration` with projectile `speed = (random between 25 and (300 + 20 * luck_factor)) / 100`
+    - Growing Fireball that grows over `duration = random between 10 and (100 + 20 * luck_factor) ticks` with `radius_growth = (1 + random_float * 10 * luck_factor) / duration` with projectile `speed = (random between 25 and (300 + 20 * luck_factor)) / 100`
 - **Bad**: Arrows, Eggs, Ender Pearls, Experience Bottles, Small (Blaze) Fireballs, Snowballs, Wither Skull
 
 List of effects the custom Withered Wabbajack projectile can do:
