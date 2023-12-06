@@ -331,7 +331,7 @@ Hold to fire a barrages for a set time based on the [Quick Reload](https://githu
 `Max use time in ticks: 100`
 
 # Trick-weapons
-Based on the unique weapons from Bloodborne, trickweapons are weapons that can transform into other types of weapons with the press of a keybind.
+Based on the unique weapons from Bloodborne, trickweapons are weapons that can transform into other types of weapons with the press of a keybind (default is B).
 ## Kirkhammer
 ![kirkhammer](https://user-images.githubusercontent.com/125290169/231579122-705d236a-165a-44ac-b886-224a42c8e5d1.png)
 
@@ -339,17 +339,30 @@ Kirkhammer is a heavy blunt weapon that can switch into the swift and light Silv
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
 
 ## Silver Sword
-The Silver Sword cannot be crafted, rather only switched to by other trickweapons. It has increased damage against undead.
+The Silver Sword cannot be crafted, rather only switched to by other trickweapons. `Damage: 6` `Attack speed: 1.6`
+- **Righteous**: Does increased damage against undead (zombies, skeletons, etc). `Bonus damage: 2 + fire_aspect_level`
+
 ## Ludwig's Holy Blade
 ![holy_greatsword](https://user-images.githubusercontent.com/125290169/231580635-0fd16a79-f28d-42ed-a593-f7eb1ca2691c.png)
 
-Ludwig's Holy Blade is a greatsword that deals increased damage against undead and can be switched into the Silver Sword.
+Ludwig's Holy Blade is a greatsword that can be switched into the Silver Sword. `Damage: 8` `Attack speed: 1.2`
+- **Righteous**: Does increased damage against undead (zombies, skeletons, etc). `Bonus damage: 2 + fire_aspect_level`
+
 ## Holy Moonlight Sword
 ![holy_moonlight_sword](https://user-images.githubusercontent.com/125290169/231580810-8aa39f3e-6f24-46d2-aa29-cf43a7d28ae5.png)
 
-The Holy Moonlight Sword is a trickweapon that deals increased damage against undead. It will also gather charges with each hit. It can transform into the Holy Moonlight Greatsword.
+The Holy Moonlight Sword is a trickweapon that can transform into the Holy Moonlight Greatsword. It's main purpose is to grant more charge than the greatsword can for the greatsword's special ability. `Damage: 8` `Attack speed: 1.6`
+- **Righteous**: Does increased damage against undead (zombies, skeletons, etc). `Bonus damage: 2 + fire_aspect_level`
+- **Charging**: Each hit will add **charge** to the sword, at a max charge of 50. `amount = 3 + damage_enchant_level`
+
 ## Holy Moonlight Greatsword
-The Holy Moonlight Greatsword deals increased damage against undead just like the sword, and will gather reduced charge compared to the sword. At full charge, it can consume all charge to unleash a giant eruption down a path.
+
+Can only be aquired by transforming the the Holy Moonlight Sword. `Damage: 10` `Attack speed: 1.2`
+- **Righteous**: Does increased damage against undead (zombies, skeletons, etc). `Bonus damage: 2 + fire_aspect_level`
+- **Charging**: Each hit will add **charge** to the sword, at a max charge of 50. `amount = 1 + damage_enchant_level`
+- **Potential**: This weapon needs **charge** to use it's special ability. Upon use of it, the **charge** will be consumed.
+- **Moonfall**: Use to obliterate the ground ahead of you, causing `5 + damage_enchant_level` ruptures down the aimed path, knocking up and damaging all mobs hit. `Damage: 20 + 2 * bonus_enchant_damage` `Knockup: 0.3 + damage_enchant_level / 10`
+
 # Armor
 ## Arkenplate
 ![arkenplate](https://user-images.githubusercontent.com/125290169/218564344-4a2b7d1b-9e9e-4ff5-8f56-6f47a02b8ef6.png)
