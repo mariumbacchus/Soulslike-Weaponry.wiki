@@ -2,6 +2,7 @@
 The weapons have sometimes shared, but mostly unique abilities that are stated in the tooltip of the weapons. Many of their abilities, cooldowns and damage scale off of enchants the weapons have. Calculations under use certain variables with definition written here:
 - "damage_enchant_level" means the **_level_** of the damage applied, namely Sharpness, Smite and Bane of Arthropods
 - "bonus_enchant_damage" refers to the bonus damage applied by the damage enchants if the targets are of the right entity group, such as Smite against Undead, Bane of Arthropods against spiders etc. This leads to bigger numbers up to 12 compared to "damage_enchant_level" which is max 5.
+
 ## Bloodthirster
 ![bloodthirster](https://user-images.githubusercontent.com/125290169/218556869-4e5cafc8-e698-4b5d-ae33-d6718599584e.png)
 
@@ -54,6 +55,14 @@ Based on the weapon wielded by Kayn from League of Legends. `Damage: 9` `Attack 
 Based on the transformed weapon wielded by Rhaast from League of Legends. Can be made by transforming the [Darkin Scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#darkin-scythe) with dominant soul type **Red** when it reaches max souls. `Damage: 12` `Attack speed: 1`
 - **Omnivamp**: Heal `2 + ceil(x / 2) = 5 at max level` post hit, or `y * 0.25` from abilities if the item is not on cooldown, where `x = damage_enchant_level` and `y = ability_damage`, then set it on cooldown.
 - **Umbral trespass**: Use while in combat with another entity to enter the target's soul, becoming invisible and untargetable for `80 ticks (= 4 seconds)` before dismounting. On dismount, the target is dealt `20 + bonus_enchant_damage + x`, where `x = 10% off of targets max health`. **Omnivamp** will make you heal off of the damage.
+
+## Darkmoon Longbow
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/99d7f922-70e0-4fe7-9b4a-ae6fb9aad6d7)
+
+Based on the legendary bow from Dark Souls 3 _(not to be confused with the light bow from DS1)_. `Damage: 2 + power_enchant_level * 0.5` `Velocity: pull_progress * 3`
+- **Heavy Haul**: Pull speed is increased by 5 ticks.
+- **Moonlight Quiver**: Shoots moonlight arrows instead of normal arrows. They deal purely magic damage and will always pierce targets.
+- **Arrow Storm**: Press ability keybind (LEFT_ALT by default) to shoot out an arrow storm cloud in a straight line that will rain down moonlight arrows. `Damage: 5 + power_enchant_level * 2`
 
 ## Dawnbreaker
 ![dawnbreaker_smith](https://user-images.githubusercontent.com/125290169/218559458-f11f0e5d-4d23-4b2f-bb58-9decf32c1804.png)
@@ -115,7 +124,7 @@ Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.
 ## Galeforce
 ![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
 
-Based on the bow from League of Legends.
+Based on the bow from League of Legends. `Damage: 3 + power_enchant_level * 0.6` `Velocity: pull_progress * 3`
 - **Cloudburst**:
     - Gain Speed after firing.
     - Press ability keybind (LEFT_ALT by default) to dash a direction, firing an arrow directly at the player's last attacked target. If there is no target, shoot straight forward instead. The damage of the arrow is boosted up to `100%` based on the `missing health` of the target hit.
@@ -134,6 +143,16 @@ Based on the item from League of Legends. `Damage: 7` `Attack speed: 1.6`
 Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
 - **Rage**: Press ability keybind (LEFT_ALT by default) to gain [Bloodthirsty](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#bloodthirsty) effect.
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+
+## Kraken Slayer
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/18e0f4f9-d88b-4817-a9e2-920789f47348)
+
+> Currently is a bow item. May be changed to crossbow later.
+
+Based on the item from League of Legends. `Damage: 2 + power_enchant_level * 0.6` `Velocity: pull_progress * 3`
+- **Swift Draw**: Pull speed is increased by `10` ticks.
+- **Bring it Down**: Every third shot will shoot an empowered bolt that will deal bonus `true` damage. `Bonus damage: 4 + power_enchant_level`
+> True damage is reduced by `60%` against players. Can be changed in config.
 
 ## Leviathan Axe
 ![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
