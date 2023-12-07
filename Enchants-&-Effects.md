@@ -33,3 +33,5 @@ Will damage the mob over time.
 Will negate all fall damage for the next fall, then will be removed.
 ## Veil of Fire
 Grants Fire Resistance while setting yourself ablaze, dealing `2 + effect level` fire damage to all nearby mobs each tick.
+## Blight
+Increases the damage taken in percent based on the amount of armor the target has. `Bonus damage in percent = (ln(effect_level) * armor / 8) * 10`
