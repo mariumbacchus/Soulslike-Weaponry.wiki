@@ -6,7 +6,7 @@ Enhances Gun Items. Increases the amount of Posture Loss applied by Silver Bulle
 ## Stagger
 Affects Swords. Each level increases the Posture Loss applied post hit on the target by `5`, doubled if the item is Ultra Heavy (i.e Darkin Blade, Featherlight etc.).
 # Effects
-![pixil-frame-0 (1)](https://cdn.discordapp.com/attachments/918590726936363019/1174382664162213908/pixil-frame-0_4.png?ex=65676416&is=6554ef16&hm=4bd49c2a1fd08e0e050d2b0624ae00867eb056a5dfd690ac60dbd92e6ed4ca4b&)
+![effects](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/01a870a9-ea55-41f7-97c8-42bb856bdd34)
 ## Bloodthirsty
 The user takes continuous damage (like the Wither effect), but when the user is attacking, it will heal a set amount based on effect level with each attack.
 ## Retribution
