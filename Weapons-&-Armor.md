@@ -212,6 +212,15 @@ Based on the weapon wielded by Mordekaiser from League of Legends. `Damage: 11` 
 - **Obliterate**: Use to charge and shatter the ground ahead of you, damaging and knocking up entities hit. `Damage: 18 + 2 * bonus_enchant_damage` `Knockup: 0.5`
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
 
+## Night's Edge
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/3b1dcb24-a28d-432a-822d-d309729b4ba6)
+
+Can only be made with the soul of the [Night Prowler](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#night-prowler). `Damage: 10` `Attack speed: 1.2`
+- **Edge of Night**:
+    - Charge up and use to summon a line of Edges of Night, giant swords that act like evoker fangs. `Damage: 10 + 2 * damage_enchant_level`
+    - Press ability keybind (LEFT_ALT by default) to summon a circle of Edges of Night instead, rippling outwards from the center `3 + floor(damage_enchant_level / 2)` times.
+- **Blight**: Apply [Blight](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#blight) on the target post hit, with amplifier/effect level on the target increasing by `1` for each hit. At effect level over `10`, the target is affected by [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay) too. [Blight](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#blight) increases the damage the target takes in percentage based on the target's armor amount.
+
 ## Pure Moonlight Greatsword
 ![pure_greatsword](https://user-images.githubusercontent.com/125290169/218563326-f149f09b-c07a-456c-862d-40905a440f31.png)
 
