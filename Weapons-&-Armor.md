@@ -59,7 +59,7 @@ Based on the transformed weapon wielded by Rhaast from League of Legends. Can be
 ## Darkmoon Longbow
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/99d7f922-70e0-4fe7-9b4a-ae6fb9aad6d7)
 
-Based on the legendary bow from Dark Souls 3 _(not to be confused with the light bow from DS1)_. `Damage: 2 + power_enchant_level * 0.5` `Velocity: pull_progress * 3`
+Based on the legendary bow from Dark Souls 3 _(not to be confused with the light bow from DS1)_. Made with the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Damage: 2 + power_enchant_level * 0.5` `Velocity: pull_progress * 3`
 - **Heavy Haul**: Pull speed is increased by 5 ticks.
 - **Moonlight Quiver**: Shoots moonlight arrows instead of normal arrows. They deal purely magic damage and will always pierce targets.
 - **Arrow Storm**: Press ability keybind (LEFT_ALT by default) to shoot out an arrow storm cloud in a straight line that will rain down moonlight arrows. `Damage: 5 + power_enchant_level * 2`
@@ -91,7 +91,7 @@ Based on the weapon from Dark Souls III. Can be used like a trident to be thrown
 ## Draugr
 ![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
-`Attack speed: 1.6`
+Made with the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Attack speed: 1.6`
 - **Night Stalker**: Have low damage during the day, but gain massive damage during the night. `Damage increase: 1 -> 10` 
 
 ## Draupnir Spear
