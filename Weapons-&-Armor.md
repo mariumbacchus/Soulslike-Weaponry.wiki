@@ -356,6 +356,9 @@ The Holy Moonlight Sword is a trickweapon that can transform into the Holy Moonl
 - **Charging**: Each hit will add **charge** to the sword, at a max charge of 50. `amount = 3 + damage_enchant_level`
 
 ## Holy Moonlight Greatsword
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/adb77e04-41b8-435d-adaf-b2bda2d37a0f)
+
+> Image shows non-charged and fully charged Holy Moonlight Swords and Greatswords
 
 Can only be aquired by transforming the the Holy Moonlight Sword. `Damage: 10` `Attack speed: 1.2`
 - **Righteous**: Does increased damage against undead (zombies, skeletons, etc). `Bonus damage: 2 + fire_aspect_level`
@@ -370,21 +373,29 @@ Can only be aquired by transforming the the Holy Moonlight Sword. `Damage: 10` `
 The Arkenplate is the result of a successful infusion of the Netherite Chestplate and the accursed Arkenstone. Grants the user Resistance II when under 50% health.
 
 ## Chaos Crown
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/d6255251-05b9-4d5e-8b35-2082aff76af5)
+
 The Chaos Crown is dropped by the Monarch of Chaos. It will grant the user complete immunity to Decay status effect, Regeneration while having Decay effect and permanent Luck.
 
 ## Chaos Helmet
 ![chaos_helm](https://user-images.githubusercontent.com/125290169/218564948-1f8b5b5f-3696-43e8-af9e-8335dc0f0cf0.png)
 
 The Chaos Helmet grants the same effects that Chaos Crown does, without the cost of having low defense.
+
 ## Cape of Chaos
-Dropped by the Monarch of Chaos. When worn, will turn all surrounding grass and other vegetation into Withered counterparts that will inflict all mobs with Decay status effect. Having the cape on naturally grants immunity to the de-buff's effect. Flowers will be turned into Hydrangea and large flowers will turn into Oleander.
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/ac367b5a-e359-4899-8b1c-a99292df80c1)
+
+Dropped by the Monarch of Chaos. When worn, will turn all surrounding grass and other vegetation into Withered counterparts that will inflict all mobs with [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay) status effect. Having the cape on naturally grants immunity to the de-buff's effect. Flowers will be turned into [Hydrangea](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#hydrangea--oleander) and large flowers will turn into [Oleander](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#hydrangea--oleander).
+
 ## Forlorn Armor set
-Can only be dropped by Forlorn. Grants the same resistance as Diamond armor.
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/27cf8199-827b-48ba-bea1-34c1b890114f)
+Can only be dropped by [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn). Grants the same resistance as Diamond armor.
 
 ## Soul Robes Armor set
 ![soul_robes](https://user-images.githubusercontent.com/125290169/218565350-ec862d53-56d3-4fa2-93d2-c61e13a74d11.png)
 
 Is worn by Dark Sorcerers. Can be crafted by combining any leather armor with a Soul Ingot. Having the full armor set equipped grants permanent [Magic Resistance 2](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance).
+
 ## Soul Ingot Armor set
 ![soul_ingot_boots](https://user-images.githubusercontent.com/125290169/218565628-ba22bfac-d44d-4e38-87c1-7a83e8008c97.png)
 ![soul_ingot_chestplate](https://user-images.githubusercontent.com/125290169/218565629-51085fde-5e78-4241-b2c8-65262560a641.png)
