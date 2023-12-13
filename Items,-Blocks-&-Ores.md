@@ -24,14 +24,14 @@ Found on diamond level.
 Right clicking this block with a [Lost Soul](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#lost-soul) will summon The [Returning Knight](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-returning-knight--the-fallen-icon) boss fight, or the [Fallen Icon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-fallen-icon) if the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide) was used (dropped by Frenzied Shade). If right clicked by the [Draugr](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#draugr) sword, it will summon the [Old Champion's Remains](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-old-champions-remains--the-frenzied-shade) boss, without consuming the sword.
 
 ## Soul Infused Blackstone Block
-![soul_blackstone_bricks](https://user-images.githubusercontent.com/125290169/218570110-81b20317-b7ab-4a9d-9112-4fbc044d456d.png)
+![soul_brick](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/7d47f381-ef83-4ef8-9d14-e206ddc9dfa8)
 
 ### Soulfire Lamp
-![soul_lamp](https://user-images.githubusercontent.com/125290169/218570211-f9f15894-2a33-4a1f-b9dd-e49169a7747e.png)
+![soul_lamp](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/4bb5ef84-fe68-4f94-878a-8ad97a1d7071)
 
 Can be turned on and off by right clicking the block with a Lost Soul in hand.
 ### Soulfire Stain Block
-![soulfire_stain](https://user-images.githubusercontent.com/125290169/218570278-06e441b9-d8f2-41e7-bf49-0561cdedffc8.png)
+![soulfire_stain](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/e9a7eae4-a4cd-42fd-80ed-f4b623ce5258)
 
 Has the same functionality as Magma blocks.
 ## Verglas Ore & Verglas Block
