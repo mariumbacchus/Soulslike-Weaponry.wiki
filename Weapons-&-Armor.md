@@ -121,6 +121,15 @@ Based on the weapon from Dark Souls II. Can only be dropped by killing [Forlorn]
 Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.6`
 - **Unburrowed Light**: Use to summon the **Sword of Freyr** to fight by your side. It will stay on your back and automatically attack nearby hostile creatures or mobs you target yourself, dealing the same damage as it would with enchants. Press keybind (R by default) or right click the sword to return it to your hand. Press keybind (Z by default) to switch between staying stationary in an area and follow you around. _Only one Freyr Sword may exist at a time. When you quit, the sword will stay on that position permanently until someone picks it up._
 
+## Frostmourne
+![no_recipe](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/53f95551-69c0-4275-9e17-369c2472795c)
+
+Cannot be acquired as of 1.0.2, since it is meant to be dropped by a future boss. Recipe can be enabled in config. `Damage: 11` `Attack speed: 1.6`
+- **Frost Runes**: Apply [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) post hit. `effect_level = ceil(damage_enchant_level)`
+- **Icicle Explosion**: Entities that die with [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) damage and spread it to nearby entities. `Damage: (effect_level + 1) * 1.5)`
+- **Soul Trap**: Killing mobs harvests their soul. If you have summons nearby, press (V by default) to consume nearby summons to fill the weapon with their souls.
+- **Soul Release**: With soul amount over 5, use to summon a familiar, randomly chosen between the [Frost Giant](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#frost-giant) and [Rime Spectre](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#rime-spectre).
+
 ## Galeforce
 ![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
 
