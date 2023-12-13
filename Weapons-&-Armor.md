@@ -213,7 +213,7 @@ Shortsword version of the Moonlight Greatsword. `Damage: 8` `Attack speed: 1.6`
     - Attacking with [Lunar Herald](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#lunar-herald) effect increases firerate of the projectiles massively.
 
 ## Nightfall
-![nightfall](https://user-images.githubusercontent.com/125290169/218563124-d41dffc4-ca4a-4fed-b00d-6e9737ac3474.png)
+![nightfall](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/8ee94b26-6478-47ff-ac63-0d1364739405)
 
 Based on the weapon wielded by Mordekaiser from League of Legends. `Damage: 11` `Attack speed: 1`
 - **Children of the Grave**: Killing undead may raise a [Remnant](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#remnant) companion.
@@ -268,15 +268,15 @@ Based on the sword from the Tolkien universe. `Damage: 6` `Attack speed: 1.6`
 - **Spider's Bane**: Deal increased damage against Arthropods (spiders, silverfish etc.). `Damage increase: 6 -> 10 (4)`
 
 ## Translucent weapons
-![translucent_glaive](https://user-images.githubusercontent.com/125290169/218567404-7cd5e679-e62c-428f-900e-2e8d46da2c30.png)
+![glaive](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/ac8cb20a-0be6-4699-bcf0-025666aa9cc2)
 
 `Damage: 7` `Attack speed: 1.4`
 
-![translucent_greatsword](https://user-images.githubusercontent.com/125290169/218567410-ee416204-66b6-4c32-9770-624a9d4b175a.png)
+![greatsword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/5b61ef98-dfd0-4c7b-84d8-02dc987962f9)
 
 `Damage: 8` `Attack speed: 1.2`
 
-![translucent_sword](https://user-images.githubusercontent.com/125290169/218567411-eeb839ab-6bfe-4b40-94da-76c490f1e8aa.png)
+![sword](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/70d0fd7f-3f7f-4a0b-a400-48771b56ceb6)
 
 `Damage: 6` `Attack speed: 1.6`
 
@@ -331,8 +331,9 @@ Effects include every single effect in the game, including from other mods. Thei
 
 # Gun items
 Items based on the weapons from Bloodborne. Shoots silver bullets that have base damage based on the weapon used. Note that this is not the flat damage, as velocity contributes to increased damage.
+
 ## Blunderbuss
-![blunderbuss](https://user-images.githubusercontent.com/125290169/218557524-732915a4-b9a7-4e13-88b4-b8542657a42a.png)
+![blunderbuss](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6ed10d24-06a0-4df2-8569-36e361c43b46)
 
 A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles, with each bullet applying effects.
 
@@ -341,15 +342,16 @@ A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles, with e
 `Cooldown in ticks: 80`
 
 ## Hunter Cannon
-![cannon](https://user-images.githubusercontent.com/125290169/218561335-4f7c0e3b-bfff-4d3d-aeb4-d7c6ff0c481e.png)
+![cannon](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6d06de2a-4098-4613-8767-f490ce3ae1bc)
 
 A powerful weapon that uses 10 Silver Bullets to shoot a giant cannon ball at it's targets. It deals heavy damage, at the cost of high cooldown time.
 
 `Damage: 10`
 `Posture loss: 35`
 `Cooldown in ticks: 300`
+
 ## Hunter Pistol
-![pistol](https://user-images.githubusercontent.com/125290169/218561643-5fe33961-6cec-429e-ac87-177bb2d51b8e.png)
+![pistol](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/be881508-249c-4c12-b72d-3629bbd73ba7)
 
 One of the simpler guns from the Bloodborne series. It uses Silver Bullets to shoot one bullet at a time with low reload speed.
 
@@ -358,7 +360,7 @@ One of the simpler guns from the Bloodborne series. It uses Silver Bullets to sh
 `Cooldown in ticks: 50`
 
 ## Gatling Gun
-![gatling_gun](https://user-images.githubusercontent.com/125290169/218560822-a9b0d1db-38e2-479f-92c6-4aacc4812987.png)
+![gatling](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/e48bbc68-30e2-4227-82fc-467a147b5a35)
 
 Hold to fire a barrages for a set time based on the [Quick Reload](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#quick-reloadfast-hands) enchant, then goes on cooldown.
 
@@ -429,14 +431,21 @@ Dropped by the Monarch of Chaos. When worn, will turn all surrounding grass and 
 Can only be dropped by [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn). Grants the same resistance as Diamond armor.
 
 ## Soul Robes Armor set
-![soul_robes](https://user-images.githubusercontent.com/125290169/218565350-ec862d53-56d3-4fa2-93d2-c61e13a74d11.png)
+![head](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/52f62e99-6c70-4636-ba39-7c59ba2a0df1)
+![chest](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/2a56dcf8-fdf3-44af-8eb7-3c219af3e5cd)
+![pants](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6116a59a-648e-4954-8381-11bd5590ed74)
+![feet](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/3e3b0a18-bd1b-4def-b8a6-6820cf4f18a1)
 
-Is worn by Dark Sorcerers. Can be crafted by combining any leather armor with a Soul Ingot. Having the full armor set equipped grants permanent [Magic Resistance 2](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance).
+> Armor points for boots to the left, helmet to right: {2, 3, 4, 3}
+
+Is worn by Dark Sorcerers. Having the full armor set equipped grants permanent [Magic Resistance 2](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance).
 
 ## Soul Ingot Armor set
-![soul_ingot_boots](https://user-images.githubusercontent.com/125290169/218565628-ba22bfac-d44d-4e38-87c1-7a83e8008c97.png)
-![soul_ingot_chestplate](https://user-images.githubusercontent.com/125290169/218565629-51085fde-5e78-4241-b2c8-65262560a641.png)
-![soul_ingot_helmet](https://user-images.githubusercontent.com/125290169/218565630-d3fd5ab0-6a2d-4f61-a70c-02a993c56d5a.png)
-![soul_ingot_leggings](https://user-images.githubusercontent.com/125290169/218565632-ae75b1e4-e170-41aa-abe7-5ec2f11cc4eb.png)
+![head](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/49262119-56aa-4d33-99b1-66dbdd65ae4e)
+![chest](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/766ad588-3503-409a-88e5-25add4adf8d6)
+![leg](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/04e4b111-eb5d-4c46-8c0f-7e296068bdb5)
+![boots](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/47970ce3-16cd-4358-a190-78f79ea6b665)
+
+> Armor points for boots to the left, helmet to right: {3, 5, 7, 3}
 
 Worn by Remnants. Can be crafted with Soul Ingots. Grants more resistance than iron armor, but still less than diamond.
