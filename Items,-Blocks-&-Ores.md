@@ -81,7 +81,7 @@ Essence of Eventide is dropped by the [Frenzied Shade](https://github.com/marium
 Used in the Old Moon Altar recipe.
 
 ## Lost Soul
-![lost_soul](https://user-images.githubusercontent.com/125290169/218572571-9a4dedd3-8da3-42c2-a932-9e849f92732e.png)
+![soul](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/e6460076-2ddb-4181-a944-588dbaa325aa)
 ## Lunar Ring
 ![lunar_ring](https://user-images.githubusercontent.com/125290169/218574820-7add539e-5b83-46e7-a4e0-73d102982eb2.png)
 
