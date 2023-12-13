@@ -15,7 +15,7 @@ Remnants are lost souls of the underworld, spawning with random equipment of Sou
 # Dark Sorcerer
 ![dark_sorcerer_2](https://user-images.githubusercontent.com/125290169/218551969-3a3868d3-31e0-4b8a-b7eb-1648d56ea654.png)
 
-> Drops: [Lost Souls](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#lost-soul).
+> Drops: [Lost Souls](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#lost-soul), chance to drop [Soul Robes armor set](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#soul-robes-armor-set).
 
 Originally healing priests part of the Moonlight Champion's congregant, something twisted their minds along with their master. They can be summoned by The Returning Knight, spawning with the full Soul Robes armor set. They will do anything in their power to heal the great Returning Knight, but if the boss is not present, they will relentlessly attack the player with their beam of magic, dealing damage each second. Killing them will sometimes make them drop their equipment and some Lost Souls. They will also naturally spawn in the Cathedral of Resurrection structure (excluding 1.19.3).
 
@@ -28,10 +28,16 @@ Intended to be a joke creature, these fierce beings spawn in the forest at night
 
 # Familiar Ghost
 ![familiar_ghost](https://user-images.githubusercontent.com/125290169/218552298-8ab5487c-fb83-4333-980a-9f437d85f422.png)
+
+> No drops.
+
 The Familiar Ghost can be summoned with 3 soul charges with the Soul Reaper weapon and will protect it's master, just like the Remnant. It can be right clicked to make them stationary on that position. It's former life still haunts the creature. It even looks familiar to you... how long ago did you harvest a soul to summon this creature?
 
 # Forlorn
 ![forlorn2](https://user-images.githubusercontent.com/125290169/218553165-ffed31dd-1e51-4d07-afac-9fb58077ff81.png)
+
+> Drops: Chance to drop the [Frolorn Armor set](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#forlorn-armor-set).
+
 The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. It can be right clicked to make them stationary on that position. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Soul Sand Valley biome in the Nether.
 
 # Soulmass
