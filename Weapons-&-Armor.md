@@ -124,7 +124,7 @@ Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.
 ## Frostmourne
 ![no_recipe](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/53f95551-69c0-4275-9e17-369c2472795c)
 
-Cannot be acquired as of 1.0.2, since it is meant to be dropped by a future boss. Recipe can be enabled in config. `Damage: 11` `Attack speed: 1.6`
+**Cannot** be acquired as of 1.0.2, since it is meant to be dropped by a future boss. Recipe can be enabled in config. `Damage: 11` `Attack speed: 1.6`
 - **Frost Runes**: Apply [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) post hit. `effect_level = ceil(damage_enchant_level)`
 - **Icicle Explosion**: Entities that die with [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) damage and spread it to nearby entities. `Damage: (effect_level + 1) * 1.5)`
 - **Soul Trap**: Killing mobs harvests their soul. If you have summons nearby, press (V by default) to consume nearby summons to fill the weapon with their souls.
