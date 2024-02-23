@@ -64,12 +64,12 @@ Crafted with 9 Chungus Emeralds, dropped by Moderately Sized Chungus. Will play 
 
 All the colors of light and dark pass through this orb. Throw it into the sky to summon [Day Stalker & Night Prowler](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#day-stalker--night-prowler).
 
-## Crimson Ingots
+## Crimson Ingots, Demon Hearts and Demonite Chunks
 ![molten_demon_heart](https://user-images.githubusercontent.com/125290169/218573460-11faeb65-92ec-4579-af5a-8a2875991542.png)
 ![demonite_chunk](https://user-images.githubusercontent.com/125290169/218573483-5ab5acd5-5967-4206-b9d5-0965be9f9017.png)
 ![crimson_ingot](https://user-images.githubusercontent.com/125290169/218573494-b3bfdac1-c4d1-4812-b6f2-452495cb0e88.png)
 
-Crafted by combining and smelting Withered Demon Hearts.
+Crafted by combining and smelting Demon Hearts.
 ## Essence of Eventide & Essence of Luminescence
 ![essence](https://cdn.discordapp.com/attachments/308627471656550411/1174807244274143232/image.png?ex=6568ef81&is=65567a81&hm=f1c17f0b5faec52bd83f368586a31d64ae6c131a2bd948613aa9cb83c3415bdc&)
 
