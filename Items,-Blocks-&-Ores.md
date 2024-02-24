@@ -49,7 +49,6 @@ After flowers have been withered, these two types will replace them. After some 
 ![tainted](https://cdn.discordapp.com/attachments/308627471656550411/1174801867046387722/image.png?ex=6568ea7f&is=6556757f&hm=aa29bd46e6d8f2de4a85922649197f68da00df3a267342276c4b217826106d8c&)
 ![warding](https://cdn.discordapp.com/attachments/308627471656550411/1174802293166710825/image.png?ex=6568eae5&is=655675e5&hm=5b366c3870bb41ceb4c57dc69277973514d3510d2b60e2978a4e99f80edf958e&)
 
-![purple](https://cdn.discordapp.com/attachments/308627471656550411/1174802504958099557/image.png?ex=6568eb17&is=65567617&hm=12e0735e2fa6a07a55a3b4024a42326ade5eb2eeb6ceba2e9fbd878b3d44f180&)
 ![purple2](https://cdn.discordapp.com/attachments/308627471656550411/1174802645546958929/image.png?ex=6568eb39&is=65567639&hm=8a885b5484e266f5680ef1541bbc821be75327e8a637eadce1b55f8ed90865f5&)
 
 # Items
