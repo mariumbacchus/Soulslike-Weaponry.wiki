@@ -4,7 +4,7 @@ Shields now have an ability to parry incoming attacks, instantly applying [Postu
 ## Posture Loss
 Silver bullets and weapons with the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchantment will apply Posture Loss on targets hit. For players, it will come up as a visual bar. When the bar reaches full, it will be emptied and the target will be [Posture Broken](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#posture-break).
 
-![bar](https://cdn.discordapp.com/attachments/918590726936363019/1174420204944642078/image.png?ex=6567870c&is=6555120c&hm=68349b78958a929e0dace36ec3b37fa376add88cd6c0912893ae42f1b4bfdc2b&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/a402e796-f9f5-4cd7-b979-88466389f810)
 
 ## Trick Weapons
 Trick weapons, based on the weapons from Bloodborne, when held can transform into another weapon by pressing a keybind (named Transform Trick Weapon on controls menu, B by default). List of trick weapons can be seen [here](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#trick-weapons).
