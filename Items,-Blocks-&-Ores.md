@@ -46,10 +46,10 @@ Will apply Decay status effect to any entity that steps on it or collides with i
 ### Hydrangea & Oleander
 After flowers have been withered, these two types will replace them. After some time, they will turn back into a completely random flower, based on whether it was tall or not. If broken down, picked up and the placed by the player, they will not turn into a normal flower. They can be brewed into Potions of [Magical Warding](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance), Tainted Ambrosia (applying [Cursed Wounds](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#cursed-wounds)) or crafted to colored dye.
 
-![tainted](https://cdn.discordapp.com/attachments/308627471656550411/1174801867046387722/image.png?ex=6568ea7f&is=6556757f&hm=aa29bd46e6d8f2de4a85922649197f68da00df3a267342276c4b217826106d8c&)
-![warding](https://cdn.discordapp.com/attachments/308627471656550411/1174802293166710825/image.png?ex=6568eae5&is=655675e5&hm=5b366c3870bb41ceb4c57dc69277973514d3510d2b60e2978a4e99f80edf958e&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/2319a033-e6f3-40f2-8bfc-cc88d927ec6b)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/7a062099-4af2-4667-bc02-7bac4e9347ed)
 
-![purple2](https://cdn.discordapp.com/attachments/308627471656550411/1174802645546958929/image.png?ex=6568eb39&is=65567639&hm=8a885b5484e266f5680ef1541bbc821be75327e8a637eadce1b55f8ed90865f5&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/fd801245-e640-4e70-9d89-c712a524025e)
 
 # Items
 ## Arkenstone
