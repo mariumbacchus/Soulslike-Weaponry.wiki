@@ -1,5 +1,5 @@
 # Blocks
-![blocks4](https://cdn.discordapp.com/attachments/308627471656550411/1174801506311082046/image.png?ex=6568ea29&is=65567529&hm=409de4014525ab044dc5796692395310a67c1918f2ceabb67197c948367b4998&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/aa2855b0-b4f5-4249-bfb6-ca968093d8e1)
 
 ## Blackstone Pedestal
 ![blackstone_pedestal](https://user-images.githubusercontent.com/125290169/218571622-3ac12225-47ff-468d-99de-50742b97165a.png)
