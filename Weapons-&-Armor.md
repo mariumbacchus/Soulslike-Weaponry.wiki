@@ -109,7 +109,7 @@ From the God of War series. Can be used like a trident to be thrown at mobs. `Da
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
 
 ## Forlorn Scythe
-![forlorn_scythe](https://cdn.discordapp.com/attachments/1108142234202800139/1180989926930661406/image.png?ex=657f6d94&is=656cf894&hm=bf7c72960a706a1d0a5a477448366f1393daf229fb56adbbd17fe7213e0918d2&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/451d3457-29b1-4d7e-9cf2-1507ffadde9c)
 
 Based on the weapon from Dark Souls II. Can only be dropped by killing [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn). `Damage: 11` `Attack speed: 1`
 - **Soul Trap**: Killing mobs harvests their soul. If you have summons nearby, press (V by default) to consume nearby summons to fill the weapon with their souls.
