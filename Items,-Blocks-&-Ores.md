@@ -6,7 +6,7 @@
 
 Right clicking this block with the Shard of Uncertainty (which is dropped by the Wither boss), will summon the Monarch of Chaos boss. Right clicking it with the Withered Demon Heart will summon the Decaying King boss.
 ## Crimson Obsidion
-![crimson_obsidion](https://cdn.discordapp.com/attachments/308627471656550411/1174806560199938128/image.png?ex=6568eede&is=655679de&hm=578fad0e8cbb3a7e145868dc1e565970f2e3c1e5243a9fa8fd74bcc2cf6c319f&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/65b00476-ad1d-4575-ac65-80c64251b37a)
 
 ## Chungus Monolith
 ![monolith](https://cdn.discordapp.com/attachments/308627471656550411/1174799291483684884/image.png?ex=6568e819&is=65567319&hm=ee1159a65a2fcfaf5f2b58cfa33dd97d32f102f20785377cd3e6be70435793e2&)
