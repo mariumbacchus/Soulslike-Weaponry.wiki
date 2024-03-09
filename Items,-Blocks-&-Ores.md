@@ -36,7 +36,7 @@ Can be turned on and off by right clicking the block with a Lost Soul in hand.
 Has the same functionality as Magma blocks.
 ## Verglas Ore & Verglas Block
 ![verglas_ore](https://user-images.githubusercontent.com/125290169/218570453-5752083c-1bc2-4532-ad8a-444b0dbac5e2.png)
-![verglas](https://cdn.discordapp.com/attachments/308627471656550411/1174798695707987998/image.png?ex=6568e78b&is=6556728b&hm=2e30db22dba6b8235a0c21d2bca96f7bd8d9e7434997c3ce445e75e304364b6e&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/4f5c71b6-3a33-49e9-aa36-83932cfa2d96)
 
 Verglas is a rare and delicate ore, said to contain the very essence of winter and spring. As of update 0.9.8.2, Verglas ore can be found anywhere between Y level 120 and -63 in very small amounts. For earlier version however, they can be found in mountain biomes only between Y level 100 and -60 and are just as rare as emeralds.
 
