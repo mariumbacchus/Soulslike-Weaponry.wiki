@@ -6,7 +6,7 @@ Enhances Gun Items. Increases the amount of Posture Loss applied by Silver Bulle
 ## Stagger
 Affects Swords. Each level increases the Posture Loss applied post hit on the target by `5`, doubled if the item is Ultra Heavy (i.e Darkin Blade, Featherlight etc.).
 # Effects
-![effects](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/01a870a9-ea55-41f7-97c8-42bb856bdd34)
+![effects](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/92ba3ccf-5d7a-4ac7-ae72-60b78cf3e6fc)
 ## Bloodthirsty
 The user takes continuous damage (like the Wither effect), but when the user is attacking, it will heal a set amount based on effect level with each attack.
 ## Retribution
@@ -35,3 +35,7 @@ Will negate all fall damage for the next fall, then will be removed.
 Grants Fire Resistance while setting yourself ablaze, dealing `2 + effect level` fire damage to all nearby mobs each tick.
 ## Blight
 Increases the damage taken in percent based on the amount of armor the target has. `Bonus damage in percent = (ln(effect_level) * armor / 8) * 10`
+## Shadow Step
+Grants movement speed and bonus damage for the Shadow Assassin Scythe.
+## Cooldown
+Prevents certain abilities from being used instead of having a cooldown on the item.
