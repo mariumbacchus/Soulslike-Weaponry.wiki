@@ -19,7 +19,7 @@ When placed in forests, enables [Moderately Sized Chungusus](https://github.com/
 
 Found on diamond level.
 ## Old Moon Altar
-![altar_block](https://cdn.discordapp.com/attachments/918590726936363019/1174796971437994085/image.png?ex=6568e5f0&is=655670f0&hm=258706724fae8823adbb5199d3dd8b4dcf3a42650e7378e8d6e8cb6bb42ac4b0&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/20cc09b9-4fd3-475c-bf04-413701e4dc53)
 
 Right clicking this block with a [Lost Soul](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#lost-soul) will summon The [Returning Knight](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-returning-knight--the-fallen-icon) boss fight, or the [Fallen Icon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-fallen-icon) if the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide) was used (dropped by Frenzied Shade). If right clicked by the [Draugr](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#draugr) sword, it will summon the [Old Champion's Remains](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-old-champions-remains--the-frenzied-shade) boss, without consuming the sword.
 
