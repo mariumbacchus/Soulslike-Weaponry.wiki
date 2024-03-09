@@ -59,7 +59,7 @@ Dropped by the Returning Knight or Fallen Icon upon their defeat.
 
 Crafted with 9 Chungus Emeralds, dropped by Moderately Sized Chungus. Will play the Big Chungus Theme Song by Endigo.
 ## Chaos Orb
-![chaos_orb](https://cdn.discordapp.com/attachments/308627471656550411/1174803721650184192/image.png?ex=6568ec3a&is=6556773a&hm=c7b18960d4c83470808370eb0b53ddffc706cc4f7907c0e4f38900ae8e22aebe&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/e272c033-96a1-4b22-912c-01321f63d436)
 
 All the colors of light and dark pass through this orb. Throw it into the sky to summon [Day Stalker & Night Prowler](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#day-stalker--night-prowler).
 
@@ -70,12 +70,12 @@ All the colors of light and dark pass through this orb. Throw it into the sky to
 
 Crafted by combining and smelting Demon Hearts.
 ## Essence of Eventide & Essence of Luminescence
-![essence](https://cdn.discordapp.com/attachments/308627471656550411/1174807244274143232/image.png?ex=6568ef81&is=65567a81&hm=f1c17f0b5faec52bd83f368586a31d64ae6c131a2bd948613aa9cb83c3415bdc&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/3c4957b9-d408-4962-b9a9-5f1ae9440ae7)
 
 Essence of Eventide is dropped by the [Frenzied Shade](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-frenzied-shade). Essence of Luminescence is dropped by the [Fallen Icon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-fallen-icon). 
 
 ## Iron Skull
-![skull](https://cdn.discordapp.com/attachments/918590726936363019/1174796214500339712/image.png?ex=6568e53c&is=6556703c&hm=c646aeb97572083645ce3fe5ceead7df12b3e30fa647fc567b24c08133e6afb1&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/c45dcf35-8b3d-477b-8063-f2f1fc4abcdd)
 
 Used in the Old Moon Altar recipe.
 
@@ -100,7 +100,7 @@ Gathered by mining the ores.
 
 Crafted with Moonstone and a single piece of Verglas. Has better efficiency than Diamond, but Netherite is still superior. 
 ## Soul Ingots
-![soul_ingot](https://cdn.discordapp.com/attachments/308627471656550411/1174808523285217290/image.png?ex=6568f0b2&is=65567bb2&hm=49a1a7862c0905c14a966a1eebb90fb11e5cac83503ccae0c411f1fce3c66741&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/0c68fb5d-c3ff-4ffd-966a-c28bbfd9c4d8)
 
 ## Skofnung Stone
 ![skofnung_stone](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/ca4b20f3-c4b1-4a2a-bdca-8685f0fcfbd7)
@@ -108,7 +108,7 @@ Crafted with Moonstone and a single piece of Verglas. Has better efficiency than
 Using it will remove all bad effects and empower the Skofnung sword if in hand.
 
 ## Silver Bullets
-![silver_bullets](https://cdn.discordapp.com/attachments/308627471656550411/1174805884090716211/image.png?ex=6568ee3d&is=6556793d&hm=7352614db94ad69188612af42b38a0c7845417722cb91244223c153743f2c4aa&)
+![silver_bullets](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/9757d4c9-a470-4ec6-a8e5-78cabd8cc3c4)
 
 Used by Gun items. Crafting with iron produces less bullets compared to crafting with Silver Ingots from any mod.
 ## Shard of Uncertainty
