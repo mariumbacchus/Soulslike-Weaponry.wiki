@@ -167,7 +167,7 @@ Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
 
 > A bow version of this item can be enabled in the config.
 
-Based on the item from League of Legends. `Damage: 2 + power_enchant_level * 0.6` `Velocity: pull_progress * 3`
+Based on the item from League of Legends. `Damage: 2 + quick_charge_level / 4` `Velocity: 3`
 - **Swift Draw**: Pull speed is increased by `10` ticks.
 - **Bring it Down**: Every third shot will shoot an empowered bolt that will deal bonus `true` damage. `Bonus damage: 4`
 > True damage is reduced by `60%` against players. Can be changed in config.
