@@ -163,14 +163,15 @@ Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
 - **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
 
 ## Kraken Slayer
-![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/18e0f4f9-d88b-4817-a9e2-920789f47348)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/b55cf4db-de56-4fcc-a560-dd2fb588f039)
 
-> Currently is a bow item. May be changed to crossbow later.
+> A bow version of this item can be enabled in the config.
 
 Based on the item from League of Legends. `Damage: 2 + power_enchant_level * 0.6` `Velocity: pull_progress * 3`
 - **Swift Draw**: Pull speed is increased by `10` ticks.
-- **Bring it Down**: Every third shot will shoot an empowered bolt that will deal bonus `true` damage. `Bonus damage: 4 + power_enchant_level`
+- **Bring it Down**: Every third shot will shoot an empowered bolt that will deal bonus `true` damage. `Bonus damage: 4`
 > True damage is reduced by `60%` against players. Can be changed in config.
+> Damage is also increased based on Quick Charge enchant level.
 
 ## Leviathan Axe
 ![leviathan_axe](https://user-images.githubusercontent.com/125290169/218561789-10e04901-e690-40b7-a944-f1b4133d51a1.png)
