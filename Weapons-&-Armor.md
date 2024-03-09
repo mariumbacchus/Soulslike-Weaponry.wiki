@@ -417,14 +417,17 @@ Can only be aquired by transforming the the Holy Moonlight Sword. `Damage: 10` `
 
 # Armor
 ## Arkenplate
-![arkenplate](https://user-images.githubusercontent.com/125290169/218564344-4a2b7d1b-9e9e-4ff5-8f56-6f47a02b8ef6.png)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/657f68c8-bd9b-450e-99be-43c2ee2bb9a6)
 
-The Arkenplate is the result of a successful infusion of the Netherite Chestplate and the accursed Arkenstone. Grants the user Resistance II when under 50% health.
+- **Unbreakable**: When under 50% health, gain infinite Resistance II.
+- **Aftershock**: Upon taking damage while under 50% health, cause an explosion that knocks away enemies around you with strength based on Unbreaking level.
 
 ## Chaos Crown
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/d6255251-05b9-4d5e-8b35-2082aff76af5)
 
-The Chaos Crown is dropped by the Monarch of Chaos. It will grant the user complete immunity to Decay status effect, Regeneration while having Decay effect and permanent Luck.
+Dropped by the Monarch of Chaos.
+- **Emperor**: Equip to gain immunity to Decay, Regeneration while having Decay and permanent Luck.
+- **Hex of Reversal**: Flip any harmful status effect you have to a positive counterpart with a third of the duration and half the amplifier while not on cooldown. Default effect is Regeneration if no counterpart is found.
 
 ## Chaos Helmet
 ![chaos_helm](https://user-images.githubusercontent.com/125290169/218564948-1f8b5b5f-3696-43e8-af9e-8335dc0f0cf0.png)
@@ -435,6 +438,14 @@ The Chaos Helmet grants the same effects that Chaos Crown does, without the cost
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/ac367b5a-e359-4899-8b1c-a99292df80c1)
 
 Dropped by the Monarch of Chaos. When worn, will turn all surrounding grass and other vegetation into Withered counterparts that will inflict all mobs with [Decay](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#decay) status effect. Having the cape on naturally grants immunity to the de-buff's effect. Flowers will be turned into [Hydrangea](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#hydrangea--oleander) and large flowers will turn into [Oleander](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#hydrangea--oleander).
+
+## Hallowheart
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/695aadcc-8b90-4174-8954-17ae66cac30c)
+
+- **Unceasing**:
+    - Under 50% health, gain immunity to Wither.
+    - Use ability keybind (LEFT_ALT by default) to gain Life Leach effect. Heal continuously if your current target has a damage over time effect, such as Wither, Poison, etc.
+- **Infectious**: Upon taking damage while having Life Leach effect, apply Wither to the attacker. 
 
 ## Forlorn Armor set
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/27cf8199-827b-48ba-bea1-34c1b890114f)
