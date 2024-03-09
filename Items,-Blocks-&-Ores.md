@@ -9,7 +9,7 @@ Right clicking this block with the Shard of Uncertainty (which is dropped by the
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/65b00476-ad1d-4575-ac65-80c64251b37a)
 
 ## Chungus Monolith
-![monolith](https://cdn.discordapp.com/attachments/308627471656550411/1174799291483684884/image.png?ex=6568e819&is=65567319&hm=ee1159a65a2fcfaf5f2b58cfa33dd97d32f102f20785377cd3e6be70435793e2&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/67435687-472c-4f6e-b451-49da3936a312)
 
 When placed in forests, enables [Moderately Sized Chungusus](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#moderately-sized-chungus) to spawn within 32 block radius.
 
