@@ -112,10 +112,10 @@ Using it will remove all bad effects and empower the Skofnung sword if in hand.
 
 Used by Gun items. Crafting with iron produces less bullets compared to crafting with Silver Ingots from any mod.
 ## Shard of Uncertainty
-![shard](https://cdn.discordapp.com/attachments/308627471656550411/1174809993967583232/image.png?ex=6568f211&is=65567d11&hm=c9c60a056b38467482bc4abbe1de8c6f0278c24b991c3a441c0044fcc7ea3b18&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/a8ecd14b-54b6-430b-a034-d9615e529a17)
 
 Dropped by the Wither boss. Used to summon the [Monarch of Chaos](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-monarch-of-chaos) boss fight by right clicking the [Blackstone Pedestal](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#blackstone-pedestal) with it.
 ## Withered Demon Heart
-![heart](https://cdn.discordapp.com/attachments/308627471656550411/1174809939093491882/image.png?ex=6568f204&is=65567d04&hm=4c04f0ad675a72f3698dd9fd6ea314e55c80f2f246f3538d936c7f935832a3c7&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/b2cff588-5516-47dd-8626-c87a965aa3a2)
 
 Used to summon the [Decaying King](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-decaying-king) if used on [Blackstone Pedestal](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#blackstone-pedestal).
