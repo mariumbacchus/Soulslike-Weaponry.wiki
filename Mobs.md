@@ -58,21 +58,21 @@ Attacks:
 - Last Resort: When killed, the Soulmass will gather all it's remaining strength and energy to unleash a devastating blast that damages, slows and weakens all hostile mobs in it's chunk.
 
 # Sphere of Warmth
-![warmth](https://cdn.discordapp.com/attachments/918590726936363019/1174376379291275385/image.png?ex=65675e3b&is=6554e93b&hm=5f6e113af1d065c1e6427c425db5d84e7c5cfbeacb200f7e189c1f104c396061&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/29a1dad5-ddd2-4b5a-b5e0-842a58b193ae)
 
 > Drops: Blaze powder
 
 Entities of pure fire energy. They will either shoot fireballs at their target like a Blaze, or buff nearby allies with Strength, Regeneration, Resistance and Fire Resistance. They can be summoned by the [Day Stalker](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#day-stalker) to aid in her fight, meaning the spheres will apply buffs to hostile creatures.
 
 # Frost Giant
-![frost_giant](https://cdn.discordapp.com/attachments/918590726936363019/1174378699290853426/image.png?ex=65676064&is=6554eb64&hm=76bac94ff0366ce5ed4bf523f12ef82ce2ff1db92bf48853db4e986d3d9a254d&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/182c5536-0639-4282-bb5f-428e3cc70124)
 
 > Drops: Ice blocks and [Soul Ingots](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#soul-ingots).
 
 Frozen, forgotten husks of ice. They are slow, but tanky beings that attack by slowly moving towards a target and slamming the ground, dealing AOE damage. Can only be summoned by using the Frostmourne after acquiring enough souls.
 
 # Rime Spectre
-![rime_spectre](https://cdn.discordapp.com/attachments/918590726936363019/1174379594917351485/image.png?ex=6567613a&is=6554ec3a&hm=c816f031a4d043c9e044c3db4c069d48969a935b4adf1c5d21d9c16455676666&)
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/90f7a928-ca2c-485b-8238-5c67742d0643)
 
 > Drops: Blue ice blocks
 
