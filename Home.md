@@ -1,3 +1,3 @@
 Welcome to the Soulslike-Weaponry wiki!
 
-The wiki is updated to fit the 1.0.2 release, so keep in mind that older versions may not contain certain features. Look at the sidebar to view contents.
+The wiki is updated to fit the 1.1.0 release, so keep in mind that older versions may not contain certain features. Look at the sidebar to view contents.
