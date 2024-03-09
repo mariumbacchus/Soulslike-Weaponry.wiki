@@ -92,7 +92,7 @@ Based on the weapon from Dark Souls III. Can be used like a trident to be thrown
 ![draugr](https://user-images.githubusercontent.com/125290169/218559999-962696fa-0348-4033-9b8f-539bfa9654b9.png)
 
 Made with the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). Is also dropped by killing the [Old Champion's Remains](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#the-old-champions-remains--the-frenzied-shade). `Attack speed: 1.6`
-- **Night Stalker**: Have low damage during the day, but gain massive damage during the night. `Damage increase: 1 -> 10` 
+- **Night Stalker**: Have low damage during the day, but gain massive damage during the night. `Damage increase: 1 -> 11` 
 
 ## Draupnir Spear
 ![draupnir_spear](https://user-images.githubusercontent.com/125290169/231582484-3eeb9430-05c9-4b2a-800b-cf3c4ca6a27f.png)
