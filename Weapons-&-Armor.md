@@ -445,7 +445,26 @@ Dropped by the Monarch of Chaos. When worn, will turn all surrounding grass and 
 - **Unceasing**:
     - Under 50% health, gain immunity to Wither.
     - Use ability keybind (LEFT_ALT by default) to gain Life Leach effect. Heal continuously if your current target has a damage over time effect, such as Wither, Poison, etc.
-- **Infectious**: Upon taking damage while having Life Leach effect, apply Wither to the attacker. 
+- **Infectious**: Upon taking damage while having Life Leach effect, apply Wither to the attacker.
+
+## Infused Arkenplate
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/d0a41d59-6dc1-492d-a4d4-40c84d14b3c4)
+
+Can only be made with the soul of the Night Prowler.
+- **Unbreakable**: When under 50% health, gain infinite Resistance II.
+- **Aftershock**: Upon taking damage while under 50% health, cause an explosion that knocks away enemies around you with strength based on Unbreaking level. When infused, also apply Weakness II to all targets hit.
+- **Mirror**: When your health is less than 33%, bounce off all incoming projectiles.
+
+## Infused Hallowheart
+![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/f5f05248-96df-47f6-9f4a-5a5d74b79409)
+
+Can only be made with the soul of the Day Stalker.
+- **Unceasing**:
+    - Under 50% health, gain immunity to Wither.
+    - Use ability keybind (LEFT_ALT by default) to gain Life Leach effect. Heal continuously if your current target has a damage over time effect, such as Wither, Poison, etc.
+- **Infectious**: Upon taking damage while having Life Leach effect, apply Wither to the attacker. While enhanced, also set the target on fire.
+- **Unburnable**: Gain permanent Fire Resistance.
+- **Exalt**: Gain Regeneration while on fire. Also gain Strength with amplifier level based on missing health (1 when < 50%, 2 when < 25%).
 
 ## Forlorn Armor set
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/27cf8199-827b-48ba-bea1-34c1b890114f)
