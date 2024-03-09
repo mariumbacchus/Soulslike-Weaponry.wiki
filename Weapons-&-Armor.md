@@ -180,7 +180,7 @@ From the God of War series. Can be thrown like a trident at mobs. `Damage: 10` `
 - **Frost Runes**: Apply [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) post hit. `effect_level = floor(bonus_enchant_damage)`
 - **Icicle Explosion**: Entities that die with [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) damage and spread it to nearby entities. `Damage: (effect_level + 1) * 1.5)`
 - **Heavy Throw**: Throw the axe to [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) mobs hit. `Damage: 7 + bonus_enchant_damage`
-- **Returning**: Returns to the owner after thrown.
+- **Soulbound**: Call back the weapon any time after thrown to return it to your hand. The weapon will still collide and apply it's effects on the way back. Default keybind to press is N.
 - _Unstoppable Force: Throwing the axe at Mjölnir will cause a massive explosion._
 
 ## Lich Bane
@@ -203,7 +203,7 @@ Based on the weapon wielded by Link from the Legend of Zelda franchise. Made in 
 Based on the legendary hammer from Norse Mythology. Can be thrown like a trident at mobs. `Damage: 9` `Attack speed: 1.2`
 - **Lightning Call**: Use while sneaking to smash the ground, damaging nearby mobs, while summoning lightning in a circle round that spreads out 3 times. `Damage: 8 + 2 * bonus_enchant_damage`
 - **Divine Instrument**: When thrown at an entity, summon lightning on them if the skies are clear.
-- **Returning**: Returns to the owner after thrown.
+- **Soulbound**: Call back the weapon any time after thrown to return it to your hand. The weapon will still collide and apply it's effects on the way back. Default keybind to press is N.
 - **Off-hand Flight**: Use in off-hand to Riptide into the skies.
 - **Weatherborn**: This weapons is empowered when it's raining. `**Off-hand Flight** cooldown: 300 -> 0 (ticks)` `Attack damage: 9 -> 11`
 - _Immovable Object: Throwing the hammer at the Leviathan Axe will cause a massive explosion._
