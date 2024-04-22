@@ -54,7 +54,7 @@ Based on the weapon wielded by Kayn from League of Legends. `Damage: 9` `Attack 
 
 Based on the transformed weapon wielded by Rhaast from League of Legends. Can be made by transforming the [Darkin Scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#darkin-scythe) with dominant soul type **Red** when it reaches max souls. `Damage: 12` `Attack speed: 1`
 - **Omnivamp**: Heal `2 + ceil(x / 2) = 5 at max level` post hit, or `y * 0.25` from abilities if the item is not on cooldown, where `x = damage_enchant_level` and `y = ability_damage`, then set it on cooldown.
-- **Umbral trespass**: Use while in combat with another entity to enter the target's soul, becoming invisible and untargetable for `80 ticks (= 4 seconds)` before dismounting. On dismount, the target is dealt `20 + bonus_enchant_damage + x`, where `x = 10% off of targets max health`. **Omnivamp** will make you heal off of the damage.
+- **Umbral trespass**: Use while in combat with another entity to enter the last hurt mob's soul, becoming invisible and untargetable for `80 ticks (= 4 seconds)` before dismounting. On dismount, the target is dealt `20 + bonus_enchant_damage + x`, where `x = 10% off of targets max health`. **Omnivamp** will make you heal off of the damage.
 
 ## Darkmoon Longbow
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/99d7f922-70e0-4fe7-9b4a-ae6fb9aad6d7)
@@ -251,7 +251,7 @@ Can be crafted with any Moonlight Sword and the [Essence of Luminescence](https:
 
 Based on the transformed weapon wielded by shadow assassin Kayn from League of Legends. Can be made by transforming the [Darkin Scythe](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#darkin-scythe) with dominant soul type **Blue** when it reaches max souls. `Damage: 12` `Attack speed: 1`
 - **Shadow Step**: For the first `3 seconds` in combat, gain `2 attack damage` and Speed with amplifier `floor(damage_enchant_level / 2)` (amplifier 0 means Speed 1) post hit.
-- **Umbral trespass**: Use while in combat with another entity to enter the target's soul, becoming invisible and untargetable for `120 ticks (= 6 seconds)` before dismounting. On dismount, the target is dealt `40 + bonus_enchant_damage`.
+- **Umbral trespass**: Use while in combat with another entity to enter the last hurt mob's soul, becoming invisible and untargetable for `120 ticks (= 6 seconds)` before dismounting. On dismount, the target is dealt `40 + bonus_enchant_damage`.
 
 ## Skofnung
 ![skofnung](https://user-images.githubusercontent.com/125290169/218563396-c8e2d6c0-26d8-4341-b445-e2833c6a2ceb.png)
