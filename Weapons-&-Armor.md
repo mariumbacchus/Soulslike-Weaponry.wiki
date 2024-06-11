@@ -106,7 +106,7 @@ From the God of War series. Can be used like a trident to be thrown at mobs. `Da
 
 `Damage: 8` `Attack speed: 1.6`
 - **Delicate Dragonglass**: Inscribed runes makes the heavy weapon light, resulting in naturally high attack speed with the benefits of an [ultra heavy weapon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons).
-- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active. Landing with [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall) while holding this weapon grants the additional ability to affect all entities hit with Slowness III and [Blight](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#blight) V.
 
 ## Forlorn Scythe
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/451d3457-29b1-4d7e-9cf2-1507ffadde9c)
@@ -160,7 +160,7 @@ Based on the item from League of Legends. `Damage: 7` `Attack speed: 1.6`
 
 Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
 - **Rage**: Press ability keybind (LEFT_ALT by default) to gain [Bloodthirsty](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#bloodthirsty) effect.
-- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active. Landing with [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall) while holding this weapon grants the additional ability to affect all entities hit with Wither II.
 
 ## Kraken Slayer
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/b55cf4db-de56-4fcc-a560-dd2fb588f039)
@@ -229,7 +229,7 @@ Based on the weapon wielded by Mordekaiser from League of Legends. `Damage: 11` 
 - **Children of the Grave**: Killing undead may raise a [Remnant](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#remnant) companion.
 - **Iron Stands Eternal**: Press ability keybind (LEFT_ALT by default) to gain Resistance 1 and Absorption 3.
 - **Obliterate**: Use to charge and shatter the ground ahead of you, damaging and knocking up entities hit. `Damage: 18 + 2 * bonus_enchant_damage` `Knockup: 0.5`
-- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active.
+- **Ultra Heavy**: This weapon is of the [Ultra Heavy class](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons). Apply `double` the [Posture Loss](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#posture-loss) applied to the target if the weapon has the [Stagger](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#stagger) enchant. Gain Haste 2 post hit if you have Strength effect active. Landing with [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall) while holding this weapon grants the additional ability to have a chance to raise a [Remnant](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#remnant) companion for each undead killed.
 
 ## Night's Edge
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/3b1dcb24-a28d-432a-822d-d309729b4ba6)
