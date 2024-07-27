@@ -14,3 +14,4 @@ Gun items, based on the weapons from Bloodborne, use [Silver Bullets](https://gi
 
 ## Ultra Heavy Weapons
 Certain weapons have this perk. These types of weapons apply `double` the Posture Loss and can grant the user Haste 2 if it has Strength effect post hit. Holding an Ultra Heavy Weapon when landing with [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall) effect will trigger a different shockwave with different effects based on the weapon held.
+Not all weapons grant the [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall) effect, only the Darkin Blade and the Comet Spear grants it as of now.
