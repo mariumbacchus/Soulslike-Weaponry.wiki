@@ -38,7 +38,7 @@ The Familiar Ghost can be summoned with 3 soul charges with the Soul Reaper weap
 
 > Drops: Chance to drop the [Frolorn Armor set](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#forlorn-armor-set).
 
-The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. It can be right clicked to make them stationary on that position. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Soul Sand Valley biome in the Nether.
+The Forlorn are forgotten elite soldiers, summoned to do you bidding with the Soul Reaper when you have at least 10 soul charges. It will either wield the Heap of Raw Iron or The Forlorn Scythe, a weapon that can only be acquired by killing them. It can be right clicked to make them stationary on that position. They will also spawn equipped with the Forlorn armor set, a set with equal power to diamond armor. This armor set can only be acquired by looting them. Hostile Forlorn may spawn in the Nether Wastes biome in the Nether.
 
 # Soulmass
 ![soulmass](https://user-images.githubusercontent.com/125290169/218553455-e4d0e7c5-6f56-4253-8bd3-69170ad08364.png)
