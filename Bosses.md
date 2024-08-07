@@ -1,3 +1,5 @@
+Boss health, xp drops, damage modifiers and other stats can be changed in the config.
+
 Map of the boss progression:
 
 ![map_big](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/24af36e2-066e-4225-a7ff-3959a995475f)
