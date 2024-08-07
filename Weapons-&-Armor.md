@@ -342,44 +342,48 @@ On entity hit:
 Effects include every single effect in the game, including from other mods. Their reduced/increased chances are based on whether they are beneficial, neutral or bad. The effect level is equal to `amplifier = (random between 0 and (3 + luck_factor)) + luck_factor / 2` and the duration is equal to `duration = (random between 0 and (300 + luck_factor * 50)) + luck_factor * 50 (ticks)`.
 
 # Gun items
-Items based on the weapons from Bloodborne. Shoots silver bullets that have base damage based on the weapon used. Note that this is not the flat damage, as velocity contributes to increased damage.
+Items based on the weapons from Bloodborne. Shoots silver bullets that has increased damage against undead mobs. They also apply posture loss at a `75 %` effectiveness against players.
 
 ## Blunderbuss
 ![blunderbuss](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6ed10d24-06a0-4df2-8569-36e361c43b46)
 
 A heavy shotgun that uses Silver Bullets to shoot a blast of projectiles, with each bullet applying effects.
 
-`Damage: 4`
-`Posture loss: 15`
+`Damage: 13`
+`Posture loss: 25`
 `Cooldown in ticks: 80`
+`Bullets needed: 2`
 
 ## Hunter Cannon
 ![cannon](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/6d06de2a-4098-4613-8767-f490ce3ae1bc)
 
 A powerful weapon that uses 10 Silver Bullets to shoot a giant cannon ball at it's targets. It deals heavy damage, at the cost of high cooldown time.
 
-`Damage: 10`
-`Posture loss: 35`
+`Damage: 30`
+`Posture loss: 60`
 `Cooldown in ticks: 300`
+`Bullets needed: 10`
 
 ## Hunter Pistol
 ![pistol](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/be881508-249c-4c12-b72d-3629bbd73ba7)
 
 One of the simpler guns from the Bloodborne series. It uses Silver Bullets to shoot one bullet at a time with low reload speed.
 
-`Damage: 2`
-`Posture loss: 21`
+`Damage: 6`
+`Posture loss: 30`
 `Cooldown in ticks: 50`
+`Bullets needed: 1`
 
 ## Gatling Gun
 ![gatling](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/e48bbc68-30e2-4227-82fc-467a147b5a35)
 
 Hold to fire a barrages for a set time based on the [Quick Reload](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#quick-reloadfast-hands) enchant, then goes on cooldown.
 
-`Damage: 1`
-`Posture loss: 4`
+`Damage: 3`
+`Posture loss: 9`
 `Cooldown in ticks: 120`
 `Max use time in ticks: 100`
+`Bullets needed: 1`
 
 # Trick-weapons
 Based on the unique weapons from Bloodborne, trickweapons are weapons that can transform into other types of weapons with the press of a keybind (default is B).
@@ -469,8 +473,13 @@ Can only be made with the soul of the Day Stalker.
 - **Exalt**: Gain Regeneration while on fire. Also gain Strength with amplifier level based on missing health (1 when < 50%, 2 when < 25%).
 
 ## Forlorn Armor set
-![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/27cf8199-827b-48ba-bea1-34c1b890114f)
-Can only be dropped by [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn). Grants the same resistance as Diamond armor.
+
+![head](https://github.com/user-attachments/assets/7c9a7f91-fe7e-461d-a0fc-52074b35e826)
+![chest](https://github.com/user-attachments/assets/7680cb9a-8bfc-4469-9519-26b872588057)
+![legs](https://github.com/user-attachments/assets/faaf810c-1241-4820-b216-1efa3e407187)
+![boots](https://github.com/user-attachments/assets/c03a0443-1f68-47cf-926e-3b51a0d49ab1)
+
+Also dropped by [Forlorn](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mobs#forlorn). Grants the same resistance as Diamond armor. While wearing a full set, nearby dying entities will heal the user.
 
 ## Soul Robes Armor set
 ![head](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/52f62e99-6c70-4636-ba39-7c59ba2a0df1)
@@ -480,7 +489,7 @@ Can only be dropped by [Forlorn](https://github.com/mariumbacchus/Soulslike-Weap
 
 > Armor points for boots to the left, helmet to right: {2, 3, 4, 3}
 
-Is worn by Dark Sorcerers. Having the full armor set equipped grants permanent [Magic Resistance 2](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance).
+Is worn by Dark Sorcerers. Having the full armor set equipped grants permanent [Magic Resistance 2](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#magic-resistance) and Night Vision.
 
 ## Soul Ingot Armor set
 ![head](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/49262119-56aa-4d33-99b1-66dbdd65ae4e)
@@ -490,4 +499,4 @@ Is worn by Dark Sorcerers. Having the full armor set equipped grants permanent [
 
 > Armor points for boots to the left, helmet to right: {3, 5, 7, 3}
 
-Worn by Remnants. Can be crafted with Soul Ingots. Grants more resistance than iron armor, but still less than diamond.
+Worn by Remnants. Can be crafted with Soul Ingots. Grants more resistance than iron armor, but still less than diamond. Wearing a full set grants permanent Resistance 1.
