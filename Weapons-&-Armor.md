@@ -1,4 +1,6 @@
 # Weapons
+Default weapon damage, attack speed, recipes, usage of the item and whether the item is fireproof or not can be changed in the config. There is also a config line named prioritize_off_hand_shield_over_weapon which is false by default. Setting it to true will prioritize using the shield in the off hand instead of the custom weapon in main hand, like Nightfall obliterate right-click ability.
+
 The weapons have sometimes shared, but mostly unique abilities that are stated in the tooltip of the weapons. Many of their abilities, cooldowns and damage scale off of enchants the weapons have. Calculations under use certain variables with definition written here:
 - "damage_enchant_level" means the **_level_** of the damage applied, namely Sharpness, Smite and Bane of Arthropods
 - "bonus_enchant_damage" refers to the bonus damage applied by the damage enchants if the targets are of the right entity group, such as Smite against Undead, Bane of Arthropods against spiders etc. This leads to bigger numbers up to 12 compared to "damage_enchant_level" which is max 5.
