@@ -61,10 +61,10 @@ Based on the transformed weapon wielded by Rhaast from League of Legends. Can be
 ## Darkmoon Longbow
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/99d7f922-70e0-4fe7-9b4a-ae6fb9aad6d7)
 
-Based on the legendary bow from Dark Souls 3 _(not to be confused with the light bow from DS1)_. Made with the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Damage: 2 + power_enchant_level * 0.5` `Velocity: pull_progress * 3`
+Based on the legendary bow from Dark Souls 3 _(not to be confused with the light bow from DS1)_. Made with the [Essence of Eventide](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Damage: 9` `Max Velocity: 3.15`
 - **Heavy Haul**: Pull speed is increased by 5 ticks.
 - **Moonlight Quiver**: Shoots moonlight arrows instead of normal arrows. They deal purely magic damage and will always pierce targets.
-- **Arrow Storm**: Press ability keybind (LEFT_ALT by default) to shoot out an arrow storm cloud in a straight line that will rain down moonlight arrows. `Damage: 5 + power_enchant_level * 2`
+- **Arrow Storm**: Press ability keybind (LEFT_ALT by default) to shoot out an arrow storm cloud in a straight line that will rain down moonlight arrows. `Damage: 13 + power_enchant_level * 1.25`
 
 ## Dawnbreaker
 ![dawnbreaker_smith](https://user-images.githubusercontent.com/125290169/218559458-f11f0e5d-4d23-4b2f-bb58-9decf32c1804.png)
@@ -135,7 +135,7 @@ Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.
 ## Galeforce
 ![galeforce](https://user-images.githubusercontent.com/125290169/218560550-dc7f61c5-fa59-4802-8a49-3ac881e24d10.png)
 
-Based on the bow from League of Legends. `Damage: 3 + power_enchant_level * 0.6` `Velocity: pull_progress * 3`
+Based on the bow from League of Legends. `Damage: 10` `Max Velocity: 3.15`
 - **Cloudburst**:
     - Gain Speed after firing.
     - Press ability keybind (LEFT_ALT by default) to dash a direction, firing an arrow directly at the player's last attacked target. If there is no target, shoot straight forward instead. The damage of the arrow is boosted up to `100%` based on the `missing health` of the target hit.
@@ -169,7 +169,7 @@ Based on the legendary greatsword from Berserk. `Damage: 10` `Attack speed: 1`
 
 > A bow version of this item can be enabled in the config.
 
-Based on the item from League of Legends. `Damage: 2 + quick_charge_level / 4` `Velocity: 3`
+Based on the item from League of Legends. `Damage: (bow: 7, crossbow: 9) + quick_charge_level / 4` `Bow Max Velocity: 3.15` `Crossbow Velocity: 3`
 - **Swift Draw**: Pull speed is increased by `10` ticks.
 - **Bring it Down**: Every third shot will shoot an empowered bolt that will deal bonus `true` damage. `Bonus damage: 4`
 > True damage is reduced by `60%` against players. Can be changed in config.
@@ -245,7 +245,7 @@ Can only be made with the soul of the [Night Prowler](https://github.com/mariumb
 ## Pure Moonlight Greatsword
 ![pure_greatsword](https://user-images.githubusercontent.com/125290169/218563326-f149f09b-c07a-456c-862d-40905a440f31.png)
 
-Can be crafted with any Moonlight Sword and the [Essence of Luminescence](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Damage: 12` `Attack speed: 1.2`
+Can be crafted with any Moonlight Sword and the [Essence of Luminescence](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Items,-Blocks-&-Ores#essence-of-eventide--essence-of-luminescence). `Damage: 11` `Attack speed: 1.2`
 - **Moonlight**: Use to summon 3 split moonlight projectiles. `Damage: 9 + (bonus_enchant_damage * (0.7 if bonus > 5, else 1))`
 
 ## Shadow Assassin Scythe
