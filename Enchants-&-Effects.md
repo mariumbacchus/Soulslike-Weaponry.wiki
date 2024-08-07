@@ -6,9 +6,9 @@ Enhances Gun Items. Increases the amount of Posture Loss applied by Silver Bulle
 ## Stagger
 Affects Swords. Each level increases the Posture Loss applied post hit on the target by `5`, doubled if the item is Ultra Heavy (i.e Darkin Blade, Featherlight etc.).
 # Effects
-![effects_big](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/2a457317-5b2c-4ef4-a335-c4347503534c)
+![effects_big](https://github.com/user-attachments/assets/d47bbd0a-280d-4180-ac69-8b82e5c53221)
 ## Bloodthirsty
-The user takes continuous damage (like the Wither effect), but when the user is attacking, it will heal a set amount based on effect level with each attack.
+The user takes continuous damage (like the Wither effect), but when the user is attacking, it will heal a set amount based on effect level with each attack. Healing done is based on how full the attack speed bar is.
 ## Retribution
 Determines if the Dawnbreaker explosion should detonate or not based on the effect level. Each hit with the Dawnbreaker will apply this effect to undead.
 ## Decay
@@ -39,3 +39,7 @@ Increases the damage taken in percent based on the amount of armor the target ha
 Grants movement speed and bonus damage for the Shadow Assassin Scythe.
 ## Cooldown
 Prevents certain abilities from being used instead of having a cooldown on the item.
+## Life Leach
+If the current target of the user has any damage over time effect, such as Poison, Wither or Bleed, then the user will continuously heal.
+## Ghostly
+Mainly granted during Umbral Trespass ability (which Darkin Scythe prime and Shadow Assassin Sctythe has). Makes the user unable to attack or be attacked.
