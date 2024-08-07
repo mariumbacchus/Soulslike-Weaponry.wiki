@@ -17,7 +17,7 @@ When placed in forests, enables [Moderately Sized Chungusus](https://github.com/
 ![moonstone_block](https://user-images.githubusercontent.com/125290169/218571502-3b48f5a0-386d-4449-a5ee-14e4230dd2c0.png)
 ![2022-06-09_19 20 05](https://user-images.githubusercontent.com/125290169/218571477-14b7dc2b-cac2-461d-a1f2-26aa1f216d32.png)
 
-Found on diamond level.
+Found on diamond level. In 1.19.2 and under, the level and ratio of ores spawning can be changed in config. In 1.20.1 and above, the ores spawn with datapacks, so there are no config lines that regulate spawning for those versions. Instead, make a custom datapack that changes the spawning if you want to change it.
 ## Old Moon Altar
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/20cc09b9-4fd3-475c-bf04-413701e4dc53)
 
@@ -38,7 +38,7 @@ Has the same functionality as Magma blocks.
 ![verglas_ore](https://user-images.githubusercontent.com/125290169/218570453-5752083c-1bc2-4532-ad8a-444b0dbac5e2.png)
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/4f5c71b6-3a33-49e9-aa36-83932cfa2d96)
 
-Verglas is a rare and delicate ore, said to contain the very essence of winter and spring. As of update 0.9.8.2, Verglas ore can be found anywhere between Y level 120 and -63 in very small amounts. For earlier version however, they can be found in mountain biomes only between Y level 100 and -60 and are just as rare as emeralds.
+Verglas is a rare and delicate ore, said to contain the very essence of winter and spring. As of update 0.9.8.2, Verglas ore can be found anywhere between Y level 120 and -63 in very small amounts. For earlier version however, they can be found in mountain biomes only between Y level 100 and -60 and are just as rare as emeralds. Just like Moonstone Ore, in 1.19.2 and under, the level and ratio of ores spawning can be changed in config. In 1.20.1 and above, the ores spawn with datapacks, so there are no config lines that regulate spawning for those versions. Instead, make a custom datapack that changes the spawning if you want to change it.
 
 ## Withered Grass, Dirt and Flowers
 Will apply Decay status effect to any entity that steps on it or collides with it.
