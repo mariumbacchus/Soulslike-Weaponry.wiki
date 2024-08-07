@@ -7,7 +7,7 @@ Map of the boss progression:
 
 Once a powerful ruler who attempted to make order in the chaos lands that is The Nether, was cursed by what he thought was his allies. His kingdom was sieged and fell under the lava sea, and the King could only watch helplessly while his mind and body was slowly withering away.
 
-The Decaying King spawns in the remnants of the Decaying Kingdom in the nether. This cursed monstrosity wields The Darkin Blade, and has many deadly attacks to look out for. It will heal when his non-projectile attacks land, equal to: `damage dealt / 5 + 2 * number of nearby attackers`. Killing it makes it drop the Darkin Blade, a Lord Soul and the Withered Demon Heart. 
+The Decaying King spawns in the remnants of the Decaying Kingdom in the nether. This cursed monstrosity wields The Darkin Blade, and has many deadly attacks to look out for. It will heal when his non-projectile attacks land, equal to: `damage dealt / 5 + 2 * number of nearby attackers`. Killing it makes it drop `500 experience` the Darkin Blade, a Lord Soul and the Withered Demon Heart. 
 He can be re-summoned by right clicking the Blackstone Pedestal with the Withered Demon Heart in hand.
 
 Attacks:
@@ -38,7 +38,7 @@ A boss spawning in the Old Champion's Graves, this skeleton figure has been poss
 
 - Frost Moon: If you manage to lure him under the open sky, he will be slowed and weakened. When reaching half health, the Old Champion will stagger, and rise again stronger than before, no longer gaining negative effects under the open sky, and instead gaining Speed and Strength.
 
-After killing the Old Champion, it will drop the Draugr sword, and the Frenzied Shade will spawn. This creature is the one possessing the Lord Soul, so make sure to stay alert when killing the Old Champion!
+After killing the Old Champion, it will drop the Draugr sword, `200 experience`, and then the Frenzied Shade will spawn. This creature is the one possessing the Lord Soul, so make sure to stay alert when killing the Old Champion!
 He can be re-summoned by right clicking the Old Moon Altar with the Draugr sword, this will not consume the weapon.
 
 Shield Up Attacks:
@@ -57,7 +57,7 @@ Shield Down Attacks:
 - Battle Cry: The champion slams his sword against his shield, affecting all nearby mobs with Slowness and Weakness, then brings up his guard.
 ## The Frenzied Shade
 ![night_shade](https://user-images.githubusercontent.com/125290169/218539249-edfa299b-89b0-44ac-b1b3-6106c412d8a5.png)
-The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It flies and can move through any block. At half health the shade duplicates itself, summoning 4 other Frenzied Shades with 1/4th of the originals health and only 35% damage, but other than the stats, their attacks and looks will still be the same.
+The Frenzied Shade is a cursed and powerful soul, banished from it's former body, who mistakenly possessed the Old Champion. It flies and can move through any block. At half health the shade duplicates itself, summoning 4 other Frenzied Shades with 1/4th of the originals health and only 35% damage, but other than the stats, their attacks and looks will still be the same. The main shade will drop `400 experience`.
 Attacks:
 - Lunar Swipes: The Frenzied Shade charges up and swipes twice, dealing hefty damage and slowing the target. `Damage: 20, Slowness: IV (2 seconds)`
 - Moon Wave: The shade throws a large vertical moonlight projectile at the target. `Damage: 25`
@@ -69,7 +69,7 @@ Attacks:
 ![returning_knight](https://user-images.githubusercontent.com/125290169/218540264-8b27ad25-4b31-4bb1-974f-6645767412c5.png)
 Once a respected champion of moonlight, turned to a darker power when he threw away his legendary blade, The Moonlight Greatsword. He coated himself in dark runes, making him both impenetrable and reflect any projectile away from his armor, but in doing so, his body and armor merged and his soul was rejected, turning into a dark, twisted creature, a mere husk of raw power, roaming the lands. His armor is now a prison for it's remaining forces of moonlight, a puppet being controlled by the dark power of the underworld the owner coated it with, and now, this behemoth wields the great mace Nightfall.
 
-The Returning Knight is a slow, but hard hitting boss with a few attacks up his sleeve. First of all, all projectiles around him will have no effect on him, and will rather be reflected back in the direction they came from, so be careful with that Hunter Cannon! At half health, he will use his last forces of moonlight to be Unbreakable, slamming his arm on his chest, gaining Resistance. After killing The Returning Knight, he will drop moonstone, Nightfall, a Lord Soul and the Arkenstone.
+The Returning Knight is a slow, but hard hitting boss with a few attacks up his sleeve. First of all, all projectiles around him will have no effect on him, and will rather be reflected back in the direction they came from, so be careful with that Hunter Cannon! At half health, he will use his last forces of moonlight to be Unbreakable, slamming his arm on his chest, gaining Resistance. After killing The Returning Knight, he will drop `500 experience`, moonstone, Nightfall, a Lord Soul and the Arkenstone.
 He can be summoned by using a Lost Soul on the Old Moon Altar.
 
 Attacks:
@@ -86,7 +86,7 @@ Attacks:
 
 ## The Fallen Icon
 ![fallen_icon](https://user-images.githubusercontent.com/125290169/218541592-0b0217cf-6e47-4146-aea4-c9de4dc3eb0e.png)
-By using the Essence of Eventide on the Old Moon Altar, you will return the true heir back to it's original body. This will result in the summoning of the Fallen Icon, a fierce empowered version of the Returning Knight with a fast and dangerous second phase. When summoned, Unbreakable will be used right away, affecting all nearby players with Weakness, Nausea and Slowness. The boss does not get any bonus Resistance unlike Returning Knight, and since the true soul has been returned to the vessel, some of the dark power has been slightly suppressed, making the boss unable to reflect projectiles, but it is still immune to them! Upon it's death, it will drop the Essence of Luminescence, the crafting recipe for creating the Pure Moonlight Greatsword.
+By using the Essence of Eventide on the Old Moon Altar, you will return the true heir back to it's original body. This will result in the summoning of the Fallen Icon, a fierce empowered version of the Returning Knight with a fast and dangerous second phase. When summoned, Unbreakable will be used right away, affecting all nearby players with Weakness, Nausea and Slowness. The boss does not get any bonus Resistance unlike Returning Knight, and since the true soul has been returned to the vessel, some of the dark power has been slightly suppressed, making the boss unable to reflect projectiles, but it is still immune to them! Upon it's death, it will drop `600 experience` and the Essence of Luminescence, the crafting recipe for creating the Pure Moonlight Greatsword.
 
 Changes to Phase 1:
 
@@ -116,7 +116,7 @@ When entering the second phase, the Icon will go back to ol' reliable, dragging 
 
 # The Monarch of Chaos
 ![chaos_monarch](https://user-images.githubusercontent.com/125290169/218543063-cd78db1b-6121-4769-adf5-8e8830030ebc.png)
-The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered Wabbajack. Additionally, it wears both the Crown of Chaos and the Cape of Chaos, two items that that will be dropped upon it's death with the Withered Wabbajack. It can be summoned by using the Shard of Uncertainty (which is dropped by the Wither) on the Blackstone Pedestal block. The Monarch of Chaos is a fast attacking and chaotic boss, hence it's name, being immune to lightning and having it's attack cooldown reduced lower and lower based on it's missing health. Thanks to the Cape of Chaos, it turns all Grass Blocks around it into Withered Grass Blocks, which will continuously inflict the Decay status effect on all entities standing on them. On non-player entities, they will also take high Wither damage, while players will have their armor quickly deteriorate and fall apart, meanwhile thanks to the Crown of Chaos, the boss itself will heal small amounts on this zone. Only Grass Blocks will be turned into Withered Grass Blocks. Now, onto it's chaotic move-set:
+The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered Wabbajack. Additionally, it wears both the Crown of Chaos and the Cape of Chaos, two items that that will be dropped upon it's death with the Withered Wabbajack and `500 experience`. It can be summoned by using the Shard of Uncertainty (which is dropped by the Wither) on the Blackstone Pedestal block. The Monarch of Chaos is a fast attacking and chaotic boss, hence it's name, being immune to lightning and having it's attack cooldown reduced lower and lower based on it's missing health. Thanks to the Cape of Chaos, it turns all Grass Blocks around it into Withered Grass Blocks, which will continuously inflict the Decay status effect on all entities standing on them. On non-player entities, they will also take high Wither damage, while players will have their armor quickly deteriorate and fall apart, meanwhile thanks to the Crown of Chaos, the boss itself will heal small amounts on this zone. Only Grass Blocks will be turned into Withered Grass Blocks. Now, onto it's chaotic move-set:
 
 - Cripple: The Monarch of Chaos will swing it's staff left to right, then thrust it's staff forward, with a following smash attack right after. It will deal more and more damage with each combo, while having the hitbox reduced in size. 
 
@@ -133,7 +133,7 @@ The Monarch of Chaos is a powerful mage wielding the accursed wand, the Withered
 # Day Stalker & Night Prowler
 ![image](https://github.com/mariumbacchus/Soulslike-Weaponry/assets/125290169/2342a0e3-5e77-4897-b5d3-c827fce59432)
 
-Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered, entering phase two and gaining new attacks. They can be summoned by throwing the Chaos Orb into the sky. They will only drop their soul if they were in phase two.
+Two deities representing day and night, light and dark. Once prayed to by the ancient kind, these two gods will each be empowered based on the time of day, and will switch between flying above the target and staying on the ground. Once one of them dies, the other will be enraged, being permanently empowered, entering phase two and gaining new attacks. They can be summoned by throwing the Chaos Orb into the sky. They will only drop their soul if they were in phase two. They both will drop `500 experience` by default.
 
 _An homage to Carpenter Brut's banger songs._
 ***
