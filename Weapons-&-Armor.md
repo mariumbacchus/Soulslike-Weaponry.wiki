@@ -13,6 +13,8 @@ Based on the weapon from League of Legends, it is a sword made out of [Demon Hea
 - **Life Steal**: Heal `2 + ceil(x / 2) = 5 at max level` where `x = damage_enchant_level` if the item is not on cooldown, then set it on cooldown.
 - **Overheal**: At full health, gain Absorption `(1 if healing <= 0 else healing - 4) = 2 at max level` if the item is not on cooldown, then set it on cooldown.
 
+**Repaired with:** Crimson Ingots
+
 ## Bluemoon Greatsword/Shortsword
 ![bluemoon_greatsword](https://user-images.githubusercontent.com/125290169/218557256-c76325e4-69b1-4b57-a5b6-79c4527ea8b5.png)
 ![bluemoon_shortsword](https://user-images.githubusercontent.com/125290169/218557264-2e63b6ad-015e-40de-9229-2882be0c8832.png)
