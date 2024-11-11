@@ -126,7 +126,7 @@ Based on the legendary sword from Norse mythology. `Damage: 7` `Attack speed: 1.
 ## Frostmourne
 ![image](https://github.com/user-attachments/assets/459155aa-2009-4f01-9e3d-43a198d5afa6)
 
-Can only be crafted in 1.1.4 or later. `Damage: 11` `Attack speed: 1.6`
+Can only be crafted in 1.1.4 or later. Can only be made with the soul of the [Night Prowler](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#night-prowler) and the soul of the [Day Stalker](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Bosses#day-stalker). `Damage: 11` `Attack speed: 1.6`
 - **Frost Runes**: Apply [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) post hit. `effect_level = ceil(damage_enchant_level)`
 - **Icicle Explosion**: Entities that die with [Permafrost](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#permafrost) damage and spread it to nearby entities. `Damage: (effect_level + 1) * 1.5)`
 - **Soul Trap**: Killing mobs harvests their soul. If you have summons nearby, press (V by default) to consume nearby summons to fill the weapon with their souls.
