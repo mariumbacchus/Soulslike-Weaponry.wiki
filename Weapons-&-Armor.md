@@ -21,7 +21,9 @@ Based on the weapon from League of Legends, it is a sword made out of [Demon Hea
 
 Based on the weapon from Dark Souls 2. It is a key ingredient in creating the Moonlight Greatsword/Shortsword.
 - **Greatsword**: `Damage: 8` `Attack speed: 1.2`
+    - Attacking mobs grants stacks of _potential_. At max stacks, the color of the sword changes, and it can then be used to shoot out a Moonlight Projectile, consuming all stacks.
 - **Shortsword**: `Damage: 7` `Attack speed: 1.6`
+    - Attack to shoot out a small Moonlight Projectile, with longer cooldown compared to the Moonlight Shortsword.
 
 **Repaired with:** Verglas or Moonstone
 
