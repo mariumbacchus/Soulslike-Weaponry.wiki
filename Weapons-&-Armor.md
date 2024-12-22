@@ -31,7 +31,7 @@ Based on the weapon from Dark Souls 2. It is a key ingredient in creating the Mo
 ![comet_spear](https://user-images.githubusercontent.com/125290169/218557777-229e7ab5-0420-4b96-b4f6-611087e573c7.png)
 
 Based on the weapon of Pantheon from League of Legends. You can use it to throw comet spears at enemies. `Damage: 8` `Attack speed: 1.4`
-- **Grand Skyfall**: Use in off-hand to fly far in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius, knockup and damage based on distance fallen. `Radius: x / 5` `Knockup: x / 35` `Damage: 10 + x / 5` where `x = fall_distance`.
+- **Grand Skyfall**: Use in off-hand to fly far in a direction and grant yourself [Calculated Fall](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Enchants-&-Effects#calculated-fall). Upon landing, create a shock-wave with radius, knockup and damage based on distance fallen. `Radius: x / 5` `Knockup: x / 35` `Damage: 10 + x / 5` where `x = fall_distance`. The flight distance is increased by `damage_enchant_level`.
 - **Infinity**: Item is not lost when thrown.
 - **Mortal Will**: Throw spear damage is **doubled** against enemies with only `20%` health left.
 
@@ -258,7 +258,7 @@ Based on the legendary hammer from Norse Mythology. Can be thrown like a trident
 - **Lightning Call**: Use while sneaking to smash the ground, damaging nearby mobs, while summoning lightning in a circle round that spreads out 3 times. `Damage: 8 + 2 * bonus_enchant_damage`
 - **Divine Instrument**: When thrown at an entity, summon lightning on them if the skies are clear.
 - **Soulbound**: Call back the weapon any time after thrown to return it to your hand. The weapon will still collide and apply it's effects on the way back. Default keybind to press is N.
-- **Off-hand Flight**: Use in off-hand to Riptide into the skies.
+- **Off-hand Flight**: Use in off-hand to Riptide into the skies. The flight distance is increased by `damage_enchant_level`.
 - **Weatherborn**: This weapons is empowered when it's raining. `**Off-hand Flight** cooldown: 300 -> 0 (ticks)` `Attack damage: 9 -> 11`
 - _Immovable Object: Throwing the hammer at the Leviathan Axe will cause a massive explosion._
 
