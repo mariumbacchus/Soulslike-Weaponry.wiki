@@ -31,6 +31,8 @@ Will disable all healing for the affected mob.
 Will damage the mob over time.
 ## Calculated Fall
 Will negate all fall damage for the next fall, trigger a shockwave based on the strength of the effect and [Ultra Heavy Weapon](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Mechanics#ultra-heavy-weapons) or weapons that granted the effect held and then will be removed.
+
+Only some weapons give this effect, such as the [Darkin Blade](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#darkin-blade) and [Comet Spear](https://github.com/mariumbacchus/Soulslike-Weaponry/wiki/Weapons-&-Armor#comet-spear).
 ## Veil of Fire
 Grants Fire Resistance while setting yourself ablaze, dealing `2 + effect level` fire damage to all nearby mobs each tick.
 ## Blight
