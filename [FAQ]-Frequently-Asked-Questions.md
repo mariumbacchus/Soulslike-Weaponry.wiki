@@ -6,6 +6,10 @@ _No, the config does not update on it's own. After updating the mod, you should 
 
 _Some config lines only accept whole numbers, meaning they are set to be integers. This means that if you try to change them to floats (like changing 3 to 3.5), the config treats it like a broken value and reset (this also happens if you have a typo anywhere in it too). You can look into the [file itself](https://github.com/mariumbacchus/Soulslike-Weaponry/blob/1.20-1.20.1/src/main/java/net/soulsweaponry/config/ConfigConstructor.java) to see if it resets because of it being an int instead of float._
 
+_As a rule of thumb, values that already have a .0 after them are floats already and can be changed without trouble, but values without that are treated as integers (typically lines for cooldowns or ticks) and may cause problems if you change them to be a float._
+![image](https://github.com/user-attachments/assets/1cd9fbd3-ac1c-4359-8464-cd932ddf01a3)
+
+
 **I am having a specific issue that breaks my game! (or just a general bug)**
 
 _Make sure you are on the newest release of the mod. If you are and the issue persists, make an issue post here on github and I'll see what I can do about the problem._
