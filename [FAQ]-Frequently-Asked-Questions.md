@@ -3,6 +3,7 @@
 _No, the config does not update on it's own. After updating the mod, you should delete it and re-launch minecraft to generate a new and fresh one which contains all the new config lines you were previously missing._
 
 **The config resets when I try to change a value in it!**
+
 _Some config lines only accept whole numbers, meaning they are set to be integers. This means that if you try to change them to floats (like 3.5), the config treats it like a broken value and reset (this also happens if you have a ty anywhere in it too). You can look into the [file itself](https://github.com/mariumbacchus/Soulslike-Weaponry/blob/1.20-1.20.1/src/main/java/net/soulsweaponry/config/ConfigConstructor.java) to see if it resets because of it being an int instead of float._
 
 **I am having a specific issue that breaks my game! (or just a general bug)**
